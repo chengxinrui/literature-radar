@@ -1,7 +1,7 @@
 # Awesome 文献雷达｜2026-05 至 2026-11
 
-更新日期：2026-11-28（Asia/Shanghai）。滚动窗口：最近 183 天。
-共收录精选论文/预印本 638 篇；其中正式 venue 精选 35 篇，预印本观察 603 篇。
+更新日期：2026-11-29（Asia/Shanghai）。滚动窗口：最近 183 天。
+共收录精选论文/预印本 637 篇；其中正式 venue 精选 35 篇，预印本观察 602 篇。
 滚动窗口内另有 307 条已归档候选未命中主题锚点：仅保留在 `papers.json` 供审计，不进入精选页或 CSV。
 > 正式发表区仅显示 CCF-A 或配置中的跨领域强 venue；已知 CCF-B/C 和未进入白名单的正式 venue 不进入本 Markdown。预印本单列且不等于质量已验证。
 > 主题类别还需命中 `relevance_policy` 中的标题/摘要锚点；单独命中宽泛检索词不够。偏高精度规则可能漏掉措辞不同的相关论文，可在配置中补充锚点。
@@ -9095,23 +9095,3 @@
 - **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Vision-Language-Action%20and%20Vision%20Language%20Models%20for%20Robot%20Manipulation%3A%20A%20Comprehensive%20Review%20Towards%20Real-World%20Applications&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
 - **DOI：**[10.20944/preprints202606.0400.v1](https://doi.org/10.20944/preprints202606.0400.v1)
 - **摘要：**The convergence of vision, language, and action modeling has catalyzed a paradigm shift in robotic manipulation, enabling robots to interpret natural language commands and execute complex tasks through learned sensorimotor policies. This comprehensive review synthesizes recent advances in Vision-Language-Action (VLA) models and Vision-Language Models (VLMs) for robotic manipulation, establishing a systematic taxonomy…
-
-## 2026-05
-
-### PDE、Neural Operators、谱方法与最优控制
-
-#### 前沿预印本｜未经过正式 venue 验证
-
-#### 1. [A trust-region algorithm for PDE-constrained optimization with bound constraints using reduced-order modeling](https://doi.org/10.31224/7218)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 2026-05-29；预印本首发 —；收录月份 2026-05
-- **类别：**PDE、Neural Operators、谱方法与最优控制
-- **主题锚点：**PDE、PDE-constrained
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Miguel Aguilo
-- **机构：**未提供/未识别
-- **元数据来源：**Crossref
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=A%20trust-region%20algorithm%20for%20PDE-constrained%20optimization%20with%20bound%20constraints%20using%20reduced-order%20modeling&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **DOI：**[10.31224/7218](https://doi.org/10.31224/7218)
-- **摘要：**We present a trust-region algorithm for large-scale PDE-constrained optimization with bound constraints that uses proper orthogonal decomposition (POD) to accelerate the iterative solution. The algorithm samples high-fidelity state and Lagrange-multiplier data along the optimization trajectory and automatically computes and updates the POD basis used to construct reduced-order models, which replace computationally in…
