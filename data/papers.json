@@ -2467,6 +2467,75 @@
     ]
   },
   {
+    "uid": "doi:10.1016/j.camwa.2026.11.029",
+    "title": "HYCO: Hybrid-cooperative learning for data-driven PDE modeling",
+    "abstract": "",
+    "authors": [
+      "Lorenzo Liverani",
+      "Enrique Zuazua"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "Computers & Mathematics with Applications",
+    "publication_status": "已发表/有期刊或会议记录（建议核验）",
+    "status_evidence": [
+      "Crossref：journal-article；Computers & Mathematics with Applications；日期 2027-02-01"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2027-02-01",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "10.1016/j.camwa.2026.11.029",
+    "work_type": "journal-article",
+    "citation_count": null,
+    "topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "search_topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "PDE"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "PDE、Neural Operators、谱方法与最优控制",
+        "role": "adjacent",
+        "weight": 0.8,
+        "query_term": "PDE-driven world model"
+      }
+    ],
+    "source_names": [
+      "Crossref"
+    ],
+    "source_urls": [
+      "https://doi.org/10.1016/j.camwa.2026.11.029"
+    ],
+    "paper_url": "https://doi.org/10.1016/j.camwa.2026.11.029",
+    "open_access_url": "",
+    "is_open_access": null,
+    "status_signals": [
+      {
+        "source": "Crossref",
+        "work_type": "journal-article",
+        "venue": "Computers & Mathematics with Applications",
+        "venue_type": "",
+        "date": "2027-02-01",
+        "doi": "10.1016/j.camwa.2026.11.029"
+      }
+    ],
+    "first_seen": "2026-12-06",
+    "last_status_checked": "",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
     "uid": "doi:10.1016/j.epsr.2026.113741",
     "title": "AC dynamics-aware trajectory optimization with binary enforcement for adaptive UFLS design",
     "abstract": "",
@@ -9756,6 +9825,191 @@
     "my_notes": ""
   },
   {
+    "uid": "doi:10.1137/26m1853623",
+    "title": "Second-Order Conditions for Bang-Bang Control of Elliptic Equations in Arbitrary Dimensions",
+    "abstract": "We consider an optimal control problem governed by a semilinear PDE in cases where the optimal control is of bang-bang type. By utilizing the theory of Bessel potential spaces, we characterize quadratic growth of the objective via a second-order optimality condition. In contrast to previous contributions, our method of proof works in arbitrary spatial dimensions.",
+    "authors": [
+      "Gerd Wachsmuth"
+    ],
+    "institutions": [
+      {
+        "name": "Brandenburg University of Technology Cottbus-Senftenberg",
+        "country_code": "DE",
+        "sources": [
+          "OpenAlex"
+        ]
+      }
+    ],
+    "affiliations": [
+      {
+        "author": "Gerd Wachsmuth",
+        "institution": "Brandenburg University of Technology Cottbus-Senftenberg",
+        "country_code": "DE",
+        "source": "OpenAlex"
+      }
+    ],
+    "institution_countries": [
+      "DE"
+    ],
+    "home_scope": "国外",
+    "venue": "SIAM Journal on Control and Optimization",
+    "publication_status": "已发表/有期刊或会议记录（建议核验）",
+    "status_evidence": [
+      "OpenAlex：journal 来源 SIAM Journal on Control and Optimization；日期 2026-12-04"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2026-12-04",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "10.1137/26m1853623",
+    "work_type": "article",
+    "citation_count": 3,
+    "topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "search_topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "PDE",
+      "optimal control"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "PDE、Neural Operators、谱方法与最优控制",
+        "role": "adjacent",
+        "weight": 0.8,
+        "query_term": "PDE-constrained optimal control"
+      }
+    ],
+    "source_names": [
+      "OpenAlex"
+    ],
+    "source_urls": [
+      "https://doi.org/10.1137/26m1853623"
+    ],
+    "paper_url": "https://doi.org/10.1137/26m1853623",
+    "open_access_url": "https://arxiv.org/pdf/2602.14632",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "OpenAlex",
+        "work_type": "article",
+        "venue": "SIAM Journal on Control and Optimization",
+        "venue_type": "journal",
+        "date": "2026-12-04",
+        "doi": "10.1137/26m1853623"
+      }
+    ],
+    "first_seen": "2026-12-06",
+    "last_status_checked": "",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "doi:10.1137/26m1889473",
+    "title": "Optimal Investment with Quadratic Transaction Costs in a Multifactor and Stochastic Interest Rate Environment",
+    "abstract": "We study an optimal investment problem in a comprehensive market environment featuring geometric Brownian motion–type asset dynamics, stochastic interest rates, return and volatility factors, and time-varying, state-dependent quadratic transaction costs. Under a finite-horizon mean–quadratic variation objective, we derive a semianalytical solution for the value function and optimal trading strategy and establish the well-posedness of the associated system of nonlinear PDEs along with the verification theorem. The optimal strategy retains a tractable structure that echoes the core economic principle of trading gradually toward an aim portfolio as proposed in Gârleanu and Pedersen [ J. Finance, 68 (2013), pp. 2309–2340]. Specifically, the aim portfolio is adjusted for hedging demands against the interest rate risk, and the trading speed reflects an intertemporal trade-off between immediate rebalancing costs and future market liquidity. Additionally, we propose a deep learning scheme to enable efficient implementation in high-dimensional settings based on observable market data and estimated factor models.",
+    "authors": [
+      "Lingfei Li",
+      "Qianyu Liu",
+      "Chen Yang"
+    ],
+    "institutions": [
+      {
+        "name": "Chinese University of Hong Kong",
+        "country_code": "HK",
+        "sources": [
+          "OpenAlex"
+        ]
+      }
+    ],
+    "affiliations": [
+      {
+        "author": "Lingfei Li",
+        "institution": "Chinese University of Hong Kong",
+        "country_code": "HK",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Qianyu Liu",
+        "institution": "Chinese University of Hong Kong",
+        "country_code": "HK",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Chen Yang",
+        "institution": "Chinese University of Hong Kong",
+        "country_code": "HK",
+        "source": "OpenAlex"
+      }
+    ],
+    "institution_countries": [
+      "HK"
+    ],
+    "home_scope": "国外",
+    "venue": "SIAM Journal on Financial Mathematics",
+    "publication_status": "已发表/有期刊或会议记录（建议核验）",
+    "status_evidence": [
+      "OpenAlex：journal 来源 SIAM Journal on Financial Mathematics；日期 2026-12-04"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2026-12-04",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "10.1137/26m1889473",
+    "work_type": "article",
+    "citation_count": 0,
+    "topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "search_topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "PDE"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "PDE、Neural Operators、谱方法与最优控制",
+        "role": "adjacent",
+        "weight": 0.8,
+        "query_term": "learning PDE dynamics"
+      }
+    ],
+    "source_names": [
+      "OpenAlex"
+    ],
+    "source_urls": [
+      "https://doi.org/10.1137/26m1889473"
+    ],
+    "paper_url": "https://doi.org/10.1137/26m1889473",
+    "open_access_url": "https://doi.org/10.2139/ssrn.5652190",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "OpenAlex",
+        "work_type": "article",
+        "venue": "SIAM Journal on Financial Mathematics",
+        "venue_type": "journal",
+        "date": "2026-12-04",
+        "doi": "10.1137/26m1889473"
+      }
+    ],
+    "first_seen": "2026-12-06",
+    "last_status_checked": "",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
     "uid": "arxiv:2612.04822",
     "title": "UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains",
     "abstract": "Legged robots require accurate perception of both their internal states and surrounding environments to traverse challenging terrains. Recent end-to-end perceptive locomotion approaches leverage world models to encode high-dimensional visual observations into compact latent representations. However, these latent representations are incorporated into the policy input without an explicit estimate of perceptual reliability, which may degrade locomotion performance under ambiguous or temporally inconsistent depth observations. In this work, we propose Uncertainty-Aware World Model-based Perception (UA-WMP), which incorporates perceptual reliability into world-model representation and temporal aggregation. A spatial depth uncertainty representation and posterior--prior latent disagreement are incorporated into the policy features, while historical recurrent states are aggregated through confidence-dependent weighting to reduce the influence of unreliable temporal information. We further use the estimated uncertainty to compute a risk score, which is incorporated into a speed-dependent penalty during policy optimization. Simulation experiments with a quadrupedal robot show improved performance across diverse terrains, with particularly large reductions in velocity tracking error on the challenging Tilt and Crawl terrains. Evaluation in simulation environments reconstructed from real-world scenes using 3D Gaussian Splatting further shows higher average locomotion performance than the state-of-the-art baseline. Further analysis of the relationships among estimated uncertainty, depth prediction error, and velocity tracking error indicates that the uncertainty estimate reflects perceptual reliability relevant to locomotion performance.",
@@ -10030,7 +10284,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10104,7 +10358,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10184,7 +10438,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10259,7 +10513,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10333,7 +10587,119 @@
       }
     ],
     "first_seen": "2026-12-04",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "doi:10.1049/cit2.70205",
+    "title": "Structured Task Solving via Modular Embodied‐Agent Harness: A Case Study on Rubik's Cube",
+    "abstract": "This paper presents Auto‐RubikAI, a modular embodied‐agent harness that integrates a symbolic Knowledge Base (KB), a Vision‐Language Model (VLM), and a Large Language Model (LLM) to solve structured manipulation tasks exemplified by Rubik's Cube restoration. Unlike traditional robot systems based on predefined scripts, or modern approaches relying on pretrained networks and large‐scale demonstration data, Auto‐RubikAI enables interpretable, multi‐step task execution with minimal data requirements and no prior demonstrations. The proposed system employs a KB module to solve group‐theoretic restoration steps, overcoming LLMs' limitations in symbolic reasoning. A VLM parses RGB‐D input to construct a semantic 3D scene representation, while the LLM generates structured robotic control code via prompt chaining. This tri‐module architecture enables robust performance under spatial uncertainty. We deploy Auto‐RubikAI in both simulation and real‐world settings using a 7‐DOF robotic arm, demonstrating effective Sim‐to‐Real adaptation without retraining. Experiments show a 79% end‐to‐end task success rate across randomized configurations. Compared to CFOP, DeepCubeA, and Two‐Phase baselines, our KB‐enhanced method reduces average solution steps while maintaining interpretability and safety. Auto‐RubikAI provides a cost‐effective, modular agent harness for embodied task planning in structured, rule‐governed domains. Code, prompts, and hardware modules will be released upon publication.",
+    "authors": [
+      "Chongshan Fan",
+      "Shenghai Yuan"
+    ],
+    "institutions": [
+      {
+        "name": "Nankai University",
+        "country_code": "CN",
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "name": "Nanyang Technological University",
+        "country_code": "SG",
+        "sources": [
+          "OpenAlex"
+        ]
+      }
+    ],
+    "affiliations": [
+      {
+        "author": "Chongshan Fan",
+        "institution": "Nankai University",
+        "country_code": "CN",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Shenghai Yuan",
+        "institution": "Nanyang Technological University",
+        "country_code": "SG",
+        "source": "OpenAlex"
+      }
+    ],
+    "institution_countries": [
+      "CN",
+      "SG"
+    ],
+    "home_scope": "国内+国外合作",
+    "venue": "CAAI Transactions on Intelligence Technology",
+    "publication_status": "已发表/有期刊或会议记录（建议核验）",
+    "status_evidence": [
+      "OpenAlex：journal 来源 CAAI Transactions on Intelligence Technology；日期 2026-12-03"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2026-12-03",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "10.1049/cit2.70205",
+    "work_type": "article",
+    "citation_count": 5,
+    "topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "search_topics": [
+      "Neural Combinatorial Optimization 与神经搜索",
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "language model",
+      "large language model",
+      "LLM",
+      "vision-language model",
+      "planning",
+      "control"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "Neural Combinatorial Optimization 与神经搜索",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "autoregressive combinatorial optimization"
+      },
+      {
+        "topic": "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）",
+        "role": "exploratory",
+        "weight": 0.5,
+        "query_term": "transformer combinatorial optimization"
+      }
+    ],
+    "source_names": [
+      "OpenAlex"
+    ],
+    "source_urls": [
+      "https://doi.org/10.1049/cit2.70205"
+    ],
+    "paper_url": "https://doi.org/10.1049/cit2.70205",
+    "open_access_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/cit2.70205",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "OpenAlex",
+        "work_type": "article",
+        "venue": "CAAI Transactions on Intelligence Technology",
+        "venue_type": "journal",
+        "date": "2026-12-03",
+        "doi": "10.1049/cit2.70205"
+      }
+    ],
+    "first_seen": "2026-12-06",
+    "last_status_checked": "",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10504,7 +10870,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10582,7 +10948,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11386,7 +11752,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11621,7 +11987,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11700,7 +12066,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11777,7 +12143,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11854,7 +12220,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12145,7 +12511,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12222,7 +12588,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12457,7 +12823,7 @@
       }
     ],
     "first_seen": "2026-12-05",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12650,7 +13016,7 @@
       }
     ],
     "first_seen": "2026-12-04",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -15858,7 +16224,7 @@
       }
     ],
     "first_seen": "2026-12-03",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -19397,7 +19763,7 @@
       }
     ],
     "first_seen": "2026-12-02",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -19542,7 +19908,7 @@
       }
     ],
     "first_seen": "2026-12-02",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -19617,7 +19983,7 @@
       }
     ],
     "first_seen": "2026-12-02",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -19766,7 +20132,7 @@
       }
     ],
     "first_seen": "2026-12-02",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -21076,7 +21442,7 @@
       }
     ],
     "first_seen": "2026-12-02",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -21221,7 +21587,7 @@
       }
     ],
     "first_seen": "2026-12-02",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -21447,7 +21813,7 @@
       }
     ],
     "first_seen": "2026-12-02",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -22944,7 +23310,7 @@
       }
     ],
     "first_seen": "2026-11-30",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -29658,7 +30024,7 @@
       }
     ],
     "first_seen": "2026-11-21",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -36776,7 +37142,7 @@
       }
     ],
     "first_seen": "2026-11-17",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -45939,7 +46305,7 @@
       }
     ],
     "first_seen": "2026-11-10",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -47549,7 +47915,7 @@
       }
     ],
     "first_seen": "2026-11-10",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -66345,7 +66711,7 @@
       }
     ],
     "first_seen": "2026-11-03",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -85576,7 +85942,7 @@
       }
     ],
     "first_seen": "2026-10-21",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -88560,7 +88926,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -93440,7 +93806,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -106190,7 +106556,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-12-05",
+    "last_status_checked": "2026-12-06",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -140452,7 +140818,7 @@
       "https://doi.org/10.1088/2632-2153/aeb34b/v1/decision1",
       "https://doi.org/10.1088/2632-2153/aeb34b/v2/decision1"
     ],
-    "paper_url": "https://doi.org/10.1088/2632-2153/aeb34b/v1/decision1",
+    "paper_url": "https://doi.org/10.1088/2632-2153/aeb34b/v2/decision1",
     "open_access_url": "",
     "is_open_access": null,
     "status_signals": [
@@ -147445,7 +147811,7 @@
       "https://doi.org/10.31234/osf.io/98ktg_v3",
       "https://doi.org/10.31234/osf.io/98ktg_v1"
     ],
-    "paper_url": "https://doi.org/10.31234/osf.io/98ktg_v1",
+    "paper_url": "https://doi.org/10.31234/osf.io/98ktg_v3",
     "open_access_url": "",
     "is_open_access": null,
     "status_signals": [
@@ -149991,6 +150357,77 @@
     ],
     "relevance_status": "in_scope",
     "relevance_exclusion_reasons": []
+  },
+  {
+    "uid": "doi:10.1201/9781003743262",
+    "title": "Time-Varying Constrained Optimization and Robot Optimal Control",
+    "abstract": "",
+    "authors": [
+      "Weibing Li",
+      "Yehui Li",
+      "Kai Huang",
+      "Yongping Pan"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "未知（元数据不足）",
+    "status_evidence": [
+      "当前来源没有提供足以判断发表状态的信息。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2026-06-26",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "10.1201/9781003743262",
+    "work_type": "monograph",
+    "citation_count": null,
+    "topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "search_topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "optimal control"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "PDE、Neural Operators、谱方法与最优控制",
+        "role": "adjacent",
+        "weight": 0.8,
+        "query_term": "PDE-constrained optimal control"
+      }
+    ],
+    "source_names": [
+      "Crossref"
+    ],
+    "source_urls": [
+      "https://doi.org/10.1201/9781003743262"
+    ],
+    "paper_url": "https://doi.org/10.1201/9781003743262",
+    "open_access_url": "",
+    "is_open_access": null,
+    "status_signals": [
+      {
+        "source": "Crossref",
+        "work_type": "monograph",
+        "venue": "",
+        "venue_type": "",
+        "date": "2026-06-26",
+        "doi": "10.1201/9781003743262"
+      }
+    ],
+    "first_seen": "2026-12-06",
+    "last_status_checked": "",
+    "reading_status": "未读",
+    "my_notes": ""
   },
   {
     "uid": "doi:10.7554/elife.106032.3.sa0",

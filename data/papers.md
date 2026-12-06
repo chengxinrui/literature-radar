@@ -1,7 +1,7 @@
 # Awesome 文献雷达｜2026-06 至 2026-12
 
-更新日期：2026-12-05（Asia/Shanghai）。滚动窗口：最近 183 天。
-共收录精选论文/预印本 732 篇；其中正式 venue 精选 37 篇，预印本观察 695 篇。
+更新日期：2026-12-06（Asia/Shanghai）。滚动窗口：最近 183 天。
+共收录精选论文/预印本 733 篇；其中正式 venue 精选 38 篇，预印本观察 695 篇。
 滚动窗口内另有 317 条已归档候选未命中主题锚点：仅保留在 `papers.json` 供审计，不进入精选页或 CSV。
 > 正式发表区仅显示 CCF-A 或配置中的跨领域强 venue；已知 CCF-B/C 和未进入白名单的正式 venue 不进入本 Markdown。预印本单列且不等于质量已验证。
 > 主题类别还需命中 `relevance_policy` 中的标题/摘要锚点；单独命中宽泛检索词不够。偏高精度规则可能漏掉措辞不同的相关论文，可在配置中补充锚点。
@@ -61,7 +61,22 @@
 - **开放获取：**[查看链接](https://arxiv.org/pdf/2506.11641)
 - **摘要：**Deep autoencoders have become a fundamental tool in various machine learning applications, ranging from dimensionality reduction and reduced order modeling of partial differential equations to anomaly detection and neural machine translation. Despite their empirical success, a solid theoretical foundation for their expressiveness remains elusive, particularly when compared to classical projection-based techniques. In…
 
-#### 2. [Structure-preserving uncertainty quantification for GENERIC dynamics](https://doi.org/10.1016/j.cma.2026.119628)
+#### 2. [Second-Order Conditions for Bang-Bang Control of Elliptic Equations in Arbitrary Dimensions](https://doi.org/10.1137/26m1853623)
+- **质量/状态：**领域强 venue：SIAM Journal on Control and Optimization；已发表/有期刊或会议记录（建议核验）
+- **状态依据：**OpenAlex：journal 来源 SIAM Journal on Control and Optimization；日期 2026-12-04
+- **日期：**发表 2026-12-04；预印本首发 —；收录月份 2026-12
+- **类别：**PDE、Neural Operators、谱方法与最优控制
+- **主题锚点：**PDE、optimal control
+- **引用：**3（约 3.0/月，OpenAlex）
+- **venue：**SIAM Journal on Control and Optimization　**作者：**Gerd Wachsmuth
+- **机构：**Brandenburg University of Technology Cottbus-Senftenberg (德国 (DE))
+- **元数据来源：**OpenAlex
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Second-Order%20Conditions%20for%20Bang-Bang%20Control%20of%20Elliptic%20Equations%20in%20Arbitrary%20Dimensions&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **DOI：**[10.1137/26m1853623](https://doi.org/10.1137/26m1853623)
+- **开放获取：**[查看链接](https://arxiv.org/pdf/2602.14632)
+- **摘要：**We consider an optimal control problem governed by a semilinear PDE in cases where the optimal control is of bang-bang type. By utilizing the theory of Bessel potential spaces, we characterize quadratic growth of the objective via a second-order optimality condition. In contrast to previous contributions, our method of proof works in arbitrary spatial dimensions.
+
+#### 3. [Structure-preserving uncertainty quantification for GENERIC dynamics](https://doi.org/10.1016/j.cma.2026.119628)
 - **质量/状态：**领域强 venue：Computer Methods in Applied Mechanics and Engineering；已发表/有期刊或会议记录（建议核验）
 - **状态依据：**OpenAlex：journal 来源 Computer Methods in Applied Mechanics and Engineering；日期 2026-12-03
 - **日期：**发表 2026-12-03；预印本首发 —；收录月份 2026-12
@@ -2183,7 +2198,7 @@
 - **日期：**发表 2026-11-03；预印本首发 —；收录月份 2026-11
 - **类别：**World Models 与连续时间/潜变量动力学
 - **主题锚点：**latent dynamics、state-space model、state space model
-- **引用：**1（约 1.0/月，OpenAlex）
+- **引用：**1（约 0.9/月，OpenAlex）
 - **venue：**SIAM Journal on Scientific Computing　**作者：**Xin T. Tong、Yanyan Wang、Liang Yan
 - **机构：**National University of Singapore (新加坡 (SG))；Southeast University (中国 (CN))
 - **元数据来源：**OpenAlex
@@ -10265,7 +10280,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2607.14169)　[PDF](https://arxiv.org/pdf/2607.14169)
 - **摘要：**Large language models can synthesize a game's rules as executable code - a Code World Model (CWM) - which a classical planner then searches over. Such models are typically accepted when they reach high transition accuracy on sampled trajectories. We argue this is the wrong notion of adequacy for planning. We show four things. (1) An LLM-synthesized CWM can pass a sampling gate at 100% transition accuracy and be $\geq…
 
-#### 3. [From task models to world models: A person-specific computational psychology of anxiety](https://doi.org/10.31234/osf.io/98ktg_v1)
+#### 3. [From task models to world models: A person-specific computational psychology of anxiety](https://doi.org/10.31234/osf.io/98ktg_v3)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 2026-07-10；预印本首发 —；收录月份 2026-07
