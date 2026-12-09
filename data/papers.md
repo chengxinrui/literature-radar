@@ -1,8 +1,8 @@
 # Awesome 文献雷达｜2026-06 至 2026-12
 
-更新日期：2026-12-08（Asia/Shanghai）。滚动窗口：最近 183 天。
-共收录精选论文/预印本 774 篇；其中正式 venue 精选 38 篇，预印本观察 736 篇。
-滚动窗口内另有 317 条已归档候选未命中主题锚点：仅保留在 `papers.json` 供审计，不进入精选页或 CSV。
+更新日期：2026-12-09（Asia/Shanghai）。滚动窗口：最近 183 天。
+共收录精选论文/预印本 794 篇；其中正式 venue 精选 38 篇，预印本观察 756 篇。
+滚动窗口内另有 315 条已归档候选未命中主题锚点：仅保留在 `papers.json` 供审计，不进入精选页或 CSV。
 > 正式发表区仅显示 CCF-A 或配置中的跨领域强 venue；已知 CCF-B/C 和未进入白名单的正式 venue 不进入本 Markdown。预印本单列且不等于质量已验证。
 > 主题类别还需命中 `relevance_policy` 中的标题/摘要锚点；单独命中宽泛检索词不够。偏高精度规则可能漏掉措辞不同的相关论文，可在配置中补充锚点。
 > 同一月份/类别内按引用量优先，并显示按论文年龄折算的月均引用；预印本优先展示机构信号，再参考引用与日期。引用量会滞后，不能单独代表质量。
@@ -13,7 +13,21 @@
 
 #### 前沿预印本｜未经过正式 venue 验证
 
-#### 1. [QUBO Optimization Method for Fault Location in Distribution Networks and Application to Coherent Ising Machine](https://arxiv.org/abs/2612.05067)
+#### 1. [Self-Certifying Hybrid Optimization for Industrial Operations: A Bibliometric Map of Seven Mathematical Identities and Combinatorial Search, and Learned Dual Bounds Tested on Public Benchmarks](https://doi.org/10.20944/preprints202612.0953.v1)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 2026-12-09；预印本首发 —；收录月份 2026-12
+- **类别：**Neural Combinatorial Optimization 与神经搜索
+- **主题锚点：**combinatorial search
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Luis Rojas-Valdivia
+- **机构：**未提供/未识别
+- **元数据来源：**Crossref
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Self-Certifying%20Hybrid%20Optimization%20for%20Industrial%20Operations%3A%20A%20Bibliometric%20Map%20of%20Seven%20Mathematical%20Identities%20and%20Combinatorial%20Search%2C%20and%20Learned%20Dual%20Bounds%20Tested%20on%20Public%20Benchmarks&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **DOI：**[10.20944/preprints202612.0953.v1](https://doi.org/10.20944/preprints202612.0953.v1)
+- **摘要：**Industrial operations combine discrete decisions with nonlinear physics and need, with every decision, a statement of how far it lies from the optimum. We map 310 documents (2010–2026, all DOIs resolved) on seven mathematical identities used in optimization (Karush–Kuhn–Tucker conditions, Sherman–Morrison–Woodbury, Moreau decomposition, Fenchel–Rockafellar duality, Bellman, Bregman divergences and trust-region Taylor…
+
+#### 2. [QUBO Optimization Method for Fault Location in Distribution Networks and Application to Coherent Ising Machine](https://arxiv.org/abs/2612.05067)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 2026-12-03；预印本首发 —；收录月份 2026-12
@@ -27,7 +41,7 @@
 - **开放获取：**[查看链接](https://arxiv.org/pdf/2612.05067)
 - **摘要：**Accurate and rapid fault location in distribution networks is crucial for grid reliability. However, the combinatorial optimization problem in large-scale systems poses significant computational challenges for traditional methods. This paper proposes a unified Quadratic Unconstrained Binary Optimization (QUBO) model to ensure compatibility with exact mathematical solvers. Furthermore, to overcome the prohibitive comp…
 
-#### 2. [Revisiting Autoregressive GCNs for Vehicle Routing Problems](https://arxiv.org/abs/2612.02972)
+#### 3. [Revisiting Autoregressive GCNs for Vehicle Routing Problems](https://arxiv.org/abs/2612.02972)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 2026-12-02；预印本首发 —；收录月份 2026-12
@@ -93,7 +107,77 @@
 
 #### 前沿预印本｜未经过正式 venue 验证
 
-#### 1. [VFNO: A Tensorized Volterra-Fourier Framework for Nonlinear Neural Operator Learning](https://arxiv.org/abs/2612.11041)
+#### 1. [Two-level preconditioning with Matrix-free NGOs](https://arxiv.org/abs/2612.13032)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**PDE、Neural Operators、谱方法与最优控制
+- **主题锚点：**neural operator、partial differential equation、PDE
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Hugo Melchers、Michael Abdelmalik、Barry Koren
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Two-level%20preconditioning%20with%20Matrix-free%20NGOs&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.13032)　[PDF](https://arxiv.org/pdf/2612.13032)
+- **摘要：**This work considers the use of neural operators as preconditioners for discretised linear partial differential equations. We present a neural operator architecture that is based on the Neural Green's Operator (NGO), but is computationally more efficient. The operator architecture can be restricted to be symmetric, positive-definite, or both, allowing for effective use in preconditioned Krylov methods that place such…
+
+#### 2. [Resolvent-memory learning for neural operators](https://arxiv.org/abs/2612.12568)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**PDE、Neural Operators、谱方法与最优控制
+- **主题锚点：**neural operator
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Zhizhong Zhang、Xianan Zhu、Fenglin Zhu、Zhiteng Chen、Yue Zhang、Yuze Xie、Maotong Cui、Yu Sun 等
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Resolvent-memory%20learning%20for%20neural%20operators&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.12568)　[PDF](https://arxiv.org/pdf/2612.12568)
+- **摘要：**Neural operators accelerate scientific simulation, yet heterogeneous coefficients, long-horizon prediction and unseen dynamical regimes challenge reliability because solution-map fitting leaves the generating response structure implicit. We introduce resolvent-memory learning (RML), which turns learned spatial generators into an explicit response mechanism for memory-dependent field evolution. Resolvent residuals dri…
+
+#### 3. [Observation-Guided Test-Time Refinement in Singularity Space](https://arxiv.org/abs/2612.12979)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**PDE、Neural Operators、谱方法与最优控制
+- **主题锚点：**neural operator、fourier neural operator、partial differential equation
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Eli Bar-Yosef、Eli Turkel、Amir Averbuch
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Observation-Guided%20Test-Time%20Refinement%20in%20Singularity%20Space&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.12979)　[PDF](https://arxiv.org/pdf/2612.12979)
+- **摘要：**Representation choice plays a crucial role in learning-based systems, from training to prediction. Yet more attention is given to the model's architecture than to the representation of its predictions. Deep learning-based systems often generate predictions that are difficult for humans to interpret and correct without retraining or introducing additional learned modules. In this work, we ask two questions: Can a pred…
+
+#### 4. [Neural Operator-Assisted Full Waveform Inversion With Auxiliary Consistency Constraints and Its Application](https://arxiv.org/abs/2612.13261)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**PDE、Neural Operators、谱方法与最优控制
+- **主题锚点：**neural operator、operator learning
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Fansheng Xiong、Jiawei Liu、Jie Yan
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Neural%20Operator-Assisted%20Full%20Waveform%20Inversion%20With%20Auxiliary%20Consistency%20Constraints%20and%20Its%20Application&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.13261)　[PDF](https://arxiv.org/pdf/2612.13261)
+- **摘要：**Full waveform inversion (FWI) provides high-resolution estimates of subsurface structures, while its performance remains strongly dependent on the initial model and the constraints provided by seismic observations. This study presents a neural operator-assisted FWI framework in which operator learning is integrated with physics-based iterative inversion through neural network reparameterization. A pretrained neural o…
+
+#### 5. [Fast and Physically Validated Fourier Neural Operator Surrogate for Skyrmion Breathing Dynamics](https://arxiv.org/abs/2612.12522)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**PDE、Neural Operators、谱方法与最优控制
+- **主题锚点：**neural operator、fourier neural operator
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Saadi Sabyasachi、Md Mahadi Rajib、Jayasimha Atulasimha
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Fast%20and%20Physically%20Validated%20Fourier%20Neural%20Operator%20Surrogate%20for%20Skyrmion%20Breathing%20Dynamics&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.12522)　[PDF](https://arxiv.org/pdf/2612.12522)
+- **摘要：**Micromagnetic simulations based on the Landau-Lifshitz-Gilbert (LLG) equation are essential for modeling the magnetization dynamics of spintronic devices. However, these simulations are computationally expensive, which limits rapid device modeling. Machine learning approaches are increasingly explored to accelerate micromagnetic simulations. Nevertheless, complex full-field magnetization prediction in response to tim…
+
+#### 6. [VFNO: A Tensorized Volterra-Fourier Framework for Nonlinear Neural Operator Learning](https://arxiv.org/abs/2612.11041)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -107,7 +191,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.11041)　[PDF](https://arxiv.org/pdf/2612.11041)
 - **摘要：**Learning solution operators for nonlinear partial differential equations (PDEs) requires simultaneously capturing non-local spatial dependencies and complex multi-modal interactions. Although Fourier Neural Operators (FNOs) have achieved remarkable success via global spectral convolutions, their spectral transformation remains strictly linear within each layer, delegating nonlinear modal interactions entirely to impl…
 
-#### 2. [MoE-DeepMONet: A mixture-of-experts deep operator network for multi-operator learning of partial differential equations with conformalized uncertainty quantification](https://arxiv.org/abs/2612.10672)
+#### 7. [MoE-DeepMONet: A mixture-of-experts deep operator network for multi-operator learning of partial differential equations with conformalized uncertainty quantification](https://arxiv.org/abs/2612.10672)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -121,7 +205,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.10672)　[PDF](https://arxiv.org/pdf/2612.10672)
 - **摘要：**Many engineering workflows require fast surrogate predictions for several governing equations at once, for example diffusion, transport, and reaction models that act on the same initial field. Training one deep operator network (DeepONet) per equation is the standard practice, but the number of parameters grows linearly with the number of equations and no learned features are shared between them. We propose MoE-DeepM…
 
-#### 3. [A Machine-Checked Proof of White-Box/Black-Box Equivalence for PDE Solvers—The Three-Layer Algebraic World Model Framework in Lean 4: Convection, Heat, Burgers and Fisher Equations](https://doi.org/10.20944/preprints202612.0587.v1)
+#### 8. [A Machine-Checked Proof of White-Box/Black-Box Equivalence for PDE Solvers—The Three-Layer Algebraic World Model Framework in Lean 4: Convection, Heat, Burgers and Fisher Equations](https://doi.org/10.20944/preprints202612.0587.v1)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 2026-12-07；预印本首发 —；收录月份 2026-12
@@ -135,7 +219,7 @@
 - **DOI：**[10.20944/preprints202612.0587.v1](https://doi.org/10.20944/preprints202612.0587.v1)
 - **摘要：**This paper upgrades the engineering claim that “a white-box finite-difference solver is equivalent to its black-box neural-network encapsulation” from “the two agree on a handful of inputs under torch.allclose” to theorems checked by the Lean 4 kernel. We first set out the verification framework itself as normative content (Section 8: the behavioural, structural and formal layers, and five verification requirements),…
 
-#### 4. [PSyncNet-2D: Parameter-Conditioned FNO Experts with Self-Attention Fusion for Two-Dimensional Reservoir Flow Prediction](https://arxiv.org/abs/2612.09346)
+#### 9. [PSyncNet-2D: Parameter-Conditioned FNO Experts with Self-Attention Fusion for Two-Dimensional Reservoir Flow Prediction](https://arxiv.org/abs/2612.09346)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-06；收录月份 2026-12
@@ -149,7 +233,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.09346)　[PDF](https://arxiv.org/pdf/2612.09346)
 - **摘要：**We present PSyncNet-2D, a modular surrogate framework for predicting two-phase flow in two-dimensional reservoirs across multiple physical parameters. It extends the ParameterMelody/Expert-Attention paradigm from one-dimensional scalar fields to full spatial grids. We train three Fourier Neural Operator (FNO2d) experts, each on a sweep of one parameter: permeability ($K$), the water Corey exponent ($n_w$), or the mob…
 
-#### 5. [Learning Dynamics to Observe Noise: Goal-Oriented Reconstruction of Stochastic PDEs](https://arxiv.org/abs/2612.09571)
+#### 10. [Learning Dynamics to Observe Noise: Goal-Oriented Reconstruction of Stochastic PDEs](https://arxiv.org/abs/2612.09571)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-06；收录月份 2026-12
@@ -163,7 +247,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.09571)　[PDF](https://arxiv.org/pdf/2612.09571)
 - **摘要：**Reconstructing trajectories of stochastic partial differential equations (SPDEs) requires capturing how stochastic forcing shapes each realization. While existing neural operators primarily focus on solution approximation, relatively little attention has been devoted to identifying which stochastic information is relevant to the solution dynamics. Here, we propose a tangent-aware noise compression and operator learni…
 
-#### 6. [Bridging Geometry and Parameters: Asymmetric Prior Distillation for Aerodynamic Operator Learning](https://arxiv.org/abs/2612.09491)
+#### 11. [Bridging Geometry and Parameters: Asymmetric Prior Distillation for Aerodynamic Operator Learning](https://arxiv.org/abs/2612.09491)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-06；收录月份 2026-12
@@ -177,7 +261,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.09491)　[PDF](https://arxiv.org/pdf/2612.09491)
 - **摘要：**Predicting high-fidelity physical fields over complex 3D geometries is critical for engineering design. Existing methods mainly rely on point clouds or meshes, leaving parameters such as dimensions and angles underused. Geometry describes what an object looks like, while these parameters directly indicate how its design changes. Processing the two sources in the same way can obscure the small but important signal car…
 
-#### 7. [Where local geometry matters: a curvature-gated neighbourhood switch for transformer neural operators on complex geometries](https://arxiv.org/abs/2612.07394)
+#### 12. [Where local geometry matters: a curvature-gated neighbourhood switch for transformer neural operators on complex geometries](https://arxiv.org/abs/2612.07394)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -191,7 +275,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07394)　[PDF](https://arxiv.org/pdf/2612.07394)
 - **摘要：**Geometry-aware transformer neural operators such as GeoTransolver, increasingly used as fast flow surrogates on complex geometries, encode local geometry at fixed radii, identically at every point, and so overlook where the prediction actually fails. We show that the error concentrates where the wall bends: on DrivAerNet++ cars, the 44% of surface points marked by a bending indicator carry 84-87% of the validation sq…
 
-#### 8. [Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks](https://arxiv.org/abs/2612.07839)
+#### 13. [Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks](https://arxiv.org/abs/2612.07839)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -205,7 +289,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07839)　[PDF](https://arxiv.org/pdf/2612.07839)
 - **摘要：**We present Stochastic-LegONet, a rank-adaptive, structure-preserving method for time-dependent partial differential equations with random inputs. The equation is assembled from reusable blocks: scalar generators, learned once and then frozen, act through coefficient ports that carry the random input, so that the same generators serve different equations and probability laws without retraining. All blocks advance one…
 
-#### 9. [Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction](https://arxiv.org/abs/2612.07765)
+#### 14. [Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction](https://arxiv.org/abs/2612.07765)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -219,7 +303,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07765)　[PDF](https://arxiv.org/pdf/2612.07765)
 - **摘要：**Retention analysis of ferroelectric field-effect transistors (FeFETs) requires repeated, computationally expensive technology computer-aided design (TCAD) simulations. We develop a physics-informed neural operator (PINO) surrogate for ferroelectric NAND (FeNAND) with a gate stack of hafnium zirconium oxide (HZO)/Al$_2$O$_3$/HZO. PINO predicts trap occupancies and polarization fields after retention, using TCAD-derive…
 
-#### 10. [Differentiation-Fourier Duality:Frequency-Resident Training for Fourier Neural Operators](https://arxiv.org/abs/2612.06640)
+#### 15. [Differentiation-Fourier Duality:Frequency-Resident Training for Fourier Neural Operators](https://arxiv.org/abs/2612.06640)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -233,7 +317,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06640)　[PDF](https://arxiv.org/pdf/2612.06640)
 - **摘要：**Fourier neural operators (FNOs) are a standard tool for learning surrogates of partial differential equations, yet training them is limited by GPU memory and memory bandwidth rather than arithmetic. Every spectral layer moves several full-resolution tensors through high-bandwidth memory (HBM), and automatic differentiation keeps full-resolution activations of every layer until the backward pass. We observe that the g…
 
-#### 11. [Bridging the Training-Inference Gap in Steady-State Solar Wind Neural Surrogates](https://arxiv.org/abs/2612.06461)
+#### 16. [Bridging the Training-Inference Gap in Steady-State Solar Wind Neural Surrogates](https://arxiv.org/abs/2612.06461)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -247,7 +331,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06461)　[PDF](https://arxiv.org/pdf/2612.06461)
 - **摘要：**Machine learning surrogates offer a computationally efficient alternative to physics-based solar wind simulations. However, autoregressive models can accumulate errors because their predictions become inputs to subsequent steps. In this work, we investigate push-forward training for an autoregressive Spherical Fourier Neural Operator (SFNO) that propagates steady-state solar wind radial velocity from $30\,R_{\odot}$…
 
-#### 12. [What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization](https://arxiv.org/abs/2612.03173)
+#### 17. [What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization](https://arxiv.org/abs/2612.03173)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -261,7 +345,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.03173)　[PDF](https://arxiv.org/pdf/2612.03173)
 - **摘要：**Physics-informed neural network (PINN) and physics-informed neural operator (PINO) surrogates have been developed for cure-cycle optimization of thick carbon-epoxy aerospace laminates, where each candidate cycle otherwise needs a finite element method (FEM) solve to check temperature and degree-of-cure limits. They are cited as up to 500 times faster than FEM, with training cost amortized over many runs at fixed phys…
 
-#### 13. [Operator Learning for Data Assimilation and Unique Continuation in PDEs](https://arxiv.org/abs/2612.02102)
+#### 18. [Operator Learning for Data Assimilation and Unique Continuation in PDEs](https://arxiv.org/abs/2612.02102)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -295,7 +379,147 @@
 
 #### 前沿预印本｜未经过正式 venue 验证
 
-#### 1. [W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts](https://arxiv.org/abs/2612.11015)
+#### 1. [WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis](https://arxiv.org/abs/2612.13258)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**world model、world models、vision-language action、foundation model
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Junshu Pan、Zhixiang Zhou、Xingyu Hu、Wenhan Wang、Kejia Bian、Xiaoyang Yuan、Ji Zhao、Yuanshi Wang 等
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=WorldAA%3A%20A%20Unified%20Framework%20for%20World%20Model%20Evaluation%20and%20Capability%20Analysis&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.13258)　[PDF](https://arxiv.org/pdf/2612.13258)
+- **摘要：**World modeling is increasingly pursued across diverse model paradigms, including general world models, world action models, vision-language-action policies, video generation models, and foundation models. However, heterogeneity in evaluation protocols, model interfaces, and execution environments hinders systematic comparison across these paradigms. To address this challenge, we introduce World Artificial Analysis (W…
+
+#### 2. [What Memory Do World Models Need?](https://arxiv.org/abs/2612.13504)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学
+- **主题锚点：**world model、world models
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Mingxuan Cui、Shihua Zhang、Haiquan Lu、Xinchao Wang
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=What%20Memory%20Do%20World%20Models%20Need%3F&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.13504)　[PDF](https://arxiv.org/pdf/2612.13504)
+- **摘要：**Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may disc…
+
+#### 3. [VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models](https://arxiv.org/abs/2612.13611)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**world model、world models、language model、vision-language model
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Zijing Hu、Fengda Zhang、Kesen Zhao、Jiachun Pan、Mingze Zhou、Weijia Wu、Kun Kuang
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=VAGA%3A%20Towards%20Scalable%20Subtask%20Supervision%20for%20Robot%20Foundation%20Models&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.13611)　[PDF](https://arxiv.org/pdf/2612.13611)
+- **摘要：**Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approach…
+
+#### 4. [RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model](https://arxiv.org/abs/2612.12818)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**world model、vision-language action
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Zhiyuan Zhang、Jiaming Liang、Yuxin He、Junyu Shi、Zhengjie Zhang、Yong Sun、Yiqin MA、Danqi Yan 等
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=RoboAct-WorldVLA%3A%20Reinforcing%20Action%20Generation%20with%20a%20Latent%20Action-Understanding%20World%20Model&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.12818)　[PDF](https://arxiv.org/pdf/2612.12818)
+- **摘要：**Vision-Language-Action (VLA) models have shown strong potential in robotic manipulation, but imitation-based training primarily encourages them to reproduce demonstrated actions. Such supervision does not explicitly require a model to capture the underlying action dynamics and interaction semantics. A policy may therefore lack intrinsic physical action understanding, generating motions that resemble demonstrations wi…
+
+#### 5. [RayMem: Ray-Indexed Memory for Consistent Video World Models](https://arxiv.org/abs/2612.13043)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学
+- **主题锚点：**world model、world models
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Leyan Chen、Li Ding、Yang Hu、Xuanming Shang、Yuhang Han、Zequn Yang
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=RayMem%3A%20Ray-Indexed%20Memory%20for%20Consistent%20Video%20World%20Models&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.13043)　[PDF](https://arxiv.org/pdf/2612.13043)
+- **摘要：**Video world models rely on memory to keep the scenes they generate consistent. Addressable memories, which store past content under an address, are particularly effective for this purpose, but what they store grows with the length of the video. Controlling this growth requires merging the addresses that hold the same content. 2D memories take the camera pose of a whole frame as the address and merge at frame granular…
+
+#### 6. [OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](https://arxiv.org/abs/2612.13675)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**world model、foundation model
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Yaoyin Zhang、Chongjun Tu、Zhibo Wang、Wei Cheng、Shuang Li、Difan Zou、Gang Yu
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=OSCP%3A%20Ordered%20State-Change%20Prediction%20for%20Reinforcement%20Learning%20of%20Agents&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.13675)　[PDF](https://arxiv.org/pdf/2612.13675)
+- **摘要：**As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task…
+
+#### 7. [Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization](https://arxiv.org/abs/2612.12812)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 2026-12-08；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学
+- **主题锚点：**world model、world models
+- **引用：**0（约 0.0/月，OpenAlex）
+- **venue：**arXiv　**作者：**Sungjin Park、Woojin Lee、Junho Lee、Changjoo Nam
+- **机构：**Sogang University (韩国 (KR))
+- **元数据来源：**arXiv、OpenAlex
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Integrating%20Symbolic%20and%20World%20Model%20Planning%20via%20Learned%20Abstraction%20and%20Concretization&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.12812)　[PDF](https://arxiv.org/pdf/2612.12812)
+- **摘要：**We propose a planning framework for multi-stage robotic manipulation using latent world models. We consider tasks in which some operations must be performed before others can succeed. Solving such tasks requires both task planning (i.e., which operations to perform and in what order) and continuous action planning (i.e., how to execute each operation). Existing world model planners either plan directly toward the goa…
+
+#### 8. [GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling](https://arxiv.org/abs/2612.13192)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**world model、vision-language action、planning
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Xin Long、Yue Cao、Ziyue Zhang、Guanqiu Guo、Chuan Yan、Haojia Gao、Zhuo Zou、Xueqian Wang 等
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=GraphGit%3A%20A%20Robotic%20Manipulation%20System%20with%20Scene-Graph%20Memory%20and%20Checkable%20World%20Modeling&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.13192)　[PDF](https://arxiv.org/pdf/2612.13192)
+- **摘要：**Many manipulation tasks depend on things the robot can no longer see, such as how many blocks are already inside an opaque bin, which cube was highlighted a moment ago, or whether an object was moved by the robot or by a person. Vision-language-action policies act on what is currently in view and fail once the view no longer tells the whole story, and existing memories kept as text, keyframes, or predicted images mak…
+
+#### 9. [ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models](https://arxiv.org/abs/2612.13170)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学
+- **主题锚点：**world model、world models、action-conditioned
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Changhao Ju、Donghai Hong、Yangbo Bian、Yaodong Yang、Juntao Dai、Jiaming Ji、Boyuan Chen
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=ActRefiner%3A%20Spatially%20Grounded%20Action%20Conditioning%20for%20Precise%20Action%20Following%20in%20World%20Models&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.13170)　[PDF](https://arxiv.org/pdf/2612.13170)
+- **摘要：**World models learn real-world causal dynamics from action-conditioned videos. Applications in robotic data generation, motion planning, and policy evaluation require faithful action-conditioned visual predictions. However, existing methods largely prioritize visual quality over modeling the causal consequences of input actions. As a result, these models may generate visually plausible futures that do not faithfully f…
+
+#### 10. [A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games](https://arxiv.org/abs/2612.13376)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学
+- **主题锚点：**world model
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Francesco Petri、Charlotte Primiceri、Emanuele Musumeci、Vincenzo Suriani、Aldo Gangemi
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=A%20Non-Visual%2C%20Ego-Centric%20Predictive%20World%20Model%20for%20RoboCup%20Soccer%20Games&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.13376)　[PDF](https://arxiv.org/pdf/2612.13376)
+- **摘要：**Robots in the real world need to make decisions in a chaotic environment, sometimes so quickly that they cannot afford the processing time of a large or remote reasoner. In this work, we present a small predictive world model that works on Cartesian coordinates rather than raw images, which significantly lowers its requirements for running locally on robot hardware. We apply this model to the domain of RoboCup Humano…
+
+#### 11. [W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts](https://arxiv.org/abs/2612.11015)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -309,7 +533,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.11015)　[PDF](https://arxiv.org/pdf/2612.11015)
 - **摘要：**Action chunking amortizes inference in vision-language-action policies, but during long-horizon manipulation a single chunk can span several skills. A policy must therefore decide which positions within a chunk need correction and how much of the chunk to execute before replanning. We introduce W-MoE (World-Model-Grounded Mixture of Experts), which makes both decisions from the predicted consequences of a shared nomi…
 
-#### 2. [UniWAVE: Unifying World as Video for Embodied Intelligence](https://arxiv.org/abs/2612.11656)
+#### 12. [UniWAVE: Unifying World as Video for Embodied Intelligence](https://arxiv.org/abs/2612.11656)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -323,7 +547,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.11656)　[PDF](https://arxiv.org/pdf/2612.11656)
 - **摘要：**World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation gap between video and robot actions often requires additional inverse dynamics models (IDMs) or action experts to translate generated videos into executable actions, leaving visual prediction and robot control loosely co…
 
-#### 3. [Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models](https://arxiv.org/abs/2612.11606)
+#### 13. [Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models](https://arxiv.org/abs/2612.11606)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -337,7 +561,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.11606)　[PDF](https://arxiv.org/pdf/2612.11606)
 - **摘要：**JEPA world models plan well from pixels at the short horizon of their benchmarks. We reproduce Hamiltonian JEPA and find its success on PushT drops from 92% to 31% and 17% (500 test episodes) when the goal is moved from 25 to 50 and 75 environment steps away. The simulator reveals two failures. With the standard short horizon, the planner makes little progress toward a distant goal, even with the true simulator as it…
 
-#### 4. [RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play](https://arxiv.org/abs/2612.11069)
+#### 14. [RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play](https://arxiv.org/abs/2612.11069)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -351,7 +575,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.11069)　[PDF](https://arxiv.org/pdf/2612.11069)
 - **摘要：**Action-conditioned world models promise learned simulators for robot policy evaluation and reinforcement learning, but must capture physical interactions beyond the execution patterns of individual tasks. Task-relevant play broadens interaction coverage beyond prescribed solutions, yet existing play datasets remain limited in task, robot platform, and observation diversity. We introduce RoboWorld100, a framework and…
 
-#### 5. [Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors](https://arxiv.org/abs/2612.11367)
+#### 15. [Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors](https://arxiv.org/abs/2612.11367)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -365,7 +589,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.11367)　[PDF](https://arxiv.org/pdf/2612.11367)
 - **摘要：**We evaluate how accurately learned world models predict the effects of an agent's actions on other actors. Three simulator runs share an initial state and noise sequence. Comparing a planned action with a null action gives its total effect. Repeating the plan with other actors' decisions fixed at their null values gives the direct effect relative to the null run. The remaining effect is the reaction. Across 1107 mode…
 
-#### 6. [Placing the Bottleneck: Spatial Latent Scene Representations for World Models](https://arxiv.org/abs/2612.11483)
+#### 16. [Placing the Bottleneck: Spatial Latent Scene Representations for World Models](https://arxiv.org/abs/2612.11483)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -379,7 +603,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.11483)　[PDF](https://arxiv.org/pdf/2612.11483)
 - **摘要：**Reliable models of the physical world must preserve geometric structure as they predict scenes across viewpoints. In novel view synthesis, highway architectures preserve observation-derived features and their camera provenance, achieving strong reconstruction quality at the cost of decoder-visible context that grows with the number of observations. Fixed bottlenecks compress observations into a bounded, reusable scen…
 
-#### 7. [NFL-World: A Multimodal World Model for Understanding American Football Plays](https://arxiv.org/abs/2612.10827)
+#### 17. [NFL-World: A Multimodal World Model for Understanding American Football Plays](https://arxiv.org/abs/2612.10827)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -393,7 +617,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.10827)　[PDF](https://arxiv.org/pdf/2612.10827)
 - **摘要：**We introduce NFL-World, a multimodal world model for American football that learns compact, predictive game-state representations from synchronized video and player tracking. NFL-World first learns modality-specific representations through temporal prediction and compresses them into latent tokens. It then interleaves these tokens in a causal transformer trained to predict successive modality representations, integra…
 
-#### 8. [Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy](https://arxiv.org/abs/2612.11204)
+#### 18. [Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy](https://arxiv.org/abs/2612.11204)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -407,7 +631,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.11204)　[PDF](https://arxiv.org/pdf/2612.11204)
 - **摘要：**Learning-based driving policies are commonly trained offline on expert demonstrations. Yet in closed-loop deployment, small action errors at each step will accumulate and eventually lead to states outside the expert data distribution. As such offline demonstrations cannot provide the policy with corrective labels in learner-induced states, a direct remedy is training the final policy online. However, training under s…
 
-#### 9. [ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model](https://arxiv.org/abs/2612.11705)
+#### 19. [ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model](https://arxiv.org/abs/2612.11705)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -421,7 +645,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.11705)　[PDF](https://arxiv.org/pdf/2612.11705)
 - **摘要：**Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. Our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. Motivat…
 
-#### 10. [AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion](https://arxiv.org/abs/2612.11135)
+#### 20. [AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion](https://arxiv.org/abs/2612.11135)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -435,7 +659,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.11135)　[PDF](https://arxiv.org/pdf/2612.11135)
 - **摘要：**When a ball rolls into a tunnel, a person does not wait for it to come out, but reaches for the exit. Vision-language-action (VLA) models, despite rapid progress in general-purpose manipulation, still struggle with such objects that keep moving while temporarily out of sight. The robot must infer the object's motion before it disappears, move in advance to where it will reappear, and grasp it the moment it does. We p…
 
-#### 11. [AnyContrast: Representing Anything with General-Purpose Contrastive Supervision](https://arxiv.org/abs/2612.11604)
+#### 21. [AnyContrast: Representing Anything with General-Purpose Contrastive Supervision](https://arxiv.org/abs/2612.11604)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -449,7 +673,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.11604)　[PDF](https://arxiv.org/pdf/2612.11604)
 - **摘要：**Recent Universal Multimodal Embedding (UME) models have extended representation learning to diverse, instruction-following retrieval tasks. However, existing models still behave like specialists: they rely on a fixed instruction per task and perform well on certain benchmarks and instructions while lagging on others. We introduce AnyContrast, a general-purpose Mixture-of-Experts (MoE) embedder that, following the ins…
 
-#### 12. [Reasoning in the Wild: A Survey on Adaptive LLM-Based Robotic Planning through Grounded Reasoning](https://doi.org/10.5281/zenodo.24842482)
+#### 22. [Reasoning in the Wild: A Survey on Adaptive LLM-Based Robotic Planning through Grounded Reasoning](https://doi.org/10.5281/zenodo.24842482)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 2026-12-04；预印本首发 —；收录月份 2026-12
@@ -464,7 +688,7 @@
 - **开放获取：**[查看链接](https://zenodo.org/records/24842483/files/Certo_et_al_2026_Reasoning_in_the_Wild.pdf)
 - **摘要：**Large Language Models (LLMs) offer a flexible interface for translating natural language instructions into complex robotic behaviors, yet physical deployment requires reasoning that is grounded in the environment and responsive to real-world constraints. While existing surveys examine specific robotic applications or individual system components, they rarely categorize methods by their underlying reasoning mechanisms…
 
-#### 13. [PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game](https://arxiv.org/abs/2612.07628)
+#### 23. [PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game](https://arxiv.org/abs/2612.07628)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -478,7 +702,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07628)　[PDF](https://arxiv.org/pdf/2612.07628)
 - **摘要：**Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program st…
 
-#### 14. [Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models](https://arxiv.org/abs/2612.07779)
+#### 24. [Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models](https://arxiv.org/abs/2612.07779)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -492,7 +716,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07779)　[PDF](https://arxiv.org/pdf/2612.07779)
 - **摘要：**Action-conditioned joint-embedding predictive architectures (JEPAs) plan by comparing predicted latent outcomes with a goal embedding. Yet visual motion outside the agent's control can change latent costs without changing the physical effects of an action. We examine this mismatch in JEPA world models and find two failures. In a controlled testbed, predictable distractors can displace control-state information from t…
 
-#### 15. [FieldProbe: Evidence-Grounded Composition of Hidden Force Fields in World Models](https://arxiv.org/abs/2612.07343)
+#### 25. [FieldProbe: Evidence-Grounded Composition of Hidden Force Fields in World Models](https://arxiv.org/abs/2612.07343)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -506,7 +730,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07343)　[PDF](https://arxiv.org/pdf/2612.07343)
 - **摘要：**Video and world models observe moving objects but not the invisible fields, such as gravity or electric fields, that move them at a distance. We introduce FieldProbe, which makes such fields readable to a world model. A reader turns a short probe video, in which a few probes move through the field, into acceleration maps. We compose these maps with the known physical law for each object's coupling, the strength and s…
 
-#### 16. [ExAbs-JEPA: Learning Execution-Aware Abstractions for Hierarchical World Models](https://arxiv.org/abs/2612.07358)
+#### 26. [ExAbs-JEPA: Learning Execution-Aware Abstractions for Hierarchical World Models](https://arxiv.org/abs/2612.07358)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -520,7 +744,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07358)　[PDF](https://arxiv.org/pdf/2612.07358)
 - **摘要：**Hierarchical world models extend planning horizons by letting a high-level model propose waypoints for a short-horizon controller to reach. Their temporal abstractions, however, are typically learned from offline trajectories without regard to the controller that must realize them: a transition that is easy to predict may be infeasible for the controller within its budget, and similarity between full latent states ca…
 
-#### 17. [Detection Is Free, Diagnosis Is Not:Externally Validated Failure Characterization for Latent World Models](https://arxiv.org/abs/2612.07580)
+#### 27. [Detection Is Free, Diagnosis Is Not:Externally Validated Failure Characterization for Latent World Models](https://arxiv.org/abs/2612.07580)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -534,7 +758,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07580)　[PDF](https://arxiv.org/pdf/2612.07580)
 - **摘要：**A world model that plans in a learned latent space relies on two representations: the latent its encoder produces from a frame (encoded) and the latent its predictor produces for a candidate plan (predicted). When the world changes and planning fails, task success alone does not say which of the two stopped serving the planner. We propose a five-step procedure for JEPA world models that take images as input and learn…
 
-#### 18. [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941)
+#### 28. [Denoising Predictive Coding: End-to-End Generative World Models](https://arxiv.org/abs/2612.07941)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -548,7 +772,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07941)　[PDF](https://arxiv.org/pdf/2612.07941)
 - **摘要：**World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixe…
 
-#### 19. [Compositional Embodied World Models via Implicit Coupling](https://arxiv.org/abs/2612.07233)
+#### 29. [Compositional Embodied World Models via Implicit Coupling](https://arxiv.org/abs/2612.07233)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 2026-12-04；预印本首发 2026-12-04；收录月份 2026-12
@@ -562,7 +786,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07233)　[PDF](https://arxiv.org/pdf/2612.07233)
 - **摘要：**This paper proposes a compositional world modeling approach via differentiable implicit coupling. The proposed method consists of three parts: two world models trained independently, a six-dimensional spatial wrench interface designed, and a gradient-recomputation scheme to accelerate execution. First, an external payload response world model for the nominal robot model and a payload world model are trained in indepe…
 
-#### 20. [Beyond Pixels: Grounding Video World Models with State-Centric Information](https://arxiv.org/abs/2612.07837)
+#### 30. [Beyond Pixels: Grounding Video World Models with State-Centric Information](https://arxiv.org/abs/2612.07837)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -576,7 +800,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07837)　[PDF](https://arxiv.org/pdf/2612.07837)
 - **摘要：**Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or control, and is not built…
 
-#### 21. [A Simple World Action Model](https://arxiv.org/abs/2612.07966)
+#### 31. [A Simple World Action Model](https://arxiv.org/abs/2612.07966)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -590,7 +814,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07966)　[PDF](https://arxiv.org/pdf/2612.07966)
 - **摘要：**World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good pretrained visual fea…
 
-#### 22. [UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains](https://arxiv.org/abs/2612.04822)
+#### 32. [UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains](https://arxiv.org/abs/2612.04822)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -604,7 +828,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04822)　[PDF](https://arxiv.org/pdf/2612.04822)
 - **摘要：**Legged robots require accurate perception of both their internal states and surrounding environments to traverse challenging terrains. Recent end-to-end perceptive locomotion approaches leverage world models to encode high-dimensional visual observations into compact latent representations. However, these latent representations are incorporated into the policy input without an explicit estimate of perceptual reliabil…
 
-#### 23. [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](https://arxiv.org/abs/2612.06312)
+#### 33. [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](https://arxiv.org/abs/2612.06312)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -618,7 +842,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06312)　[PDF](https://arxiv.org/pdf/2612.06312)
 - **摘要：**Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a co…
 
-#### 24. [Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients](https://arxiv.org/abs/2612.06199)
+#### 34. [Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients](https://arxiv.org/abs/2612.06199)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -632,7 +856,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06199)　[PDF](https://arxiv.org/pdf/2612.06199)
 - **摘要：**Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. We introduce Toccata, a generalist dexterous hand-object tracking policy learned through world-model gradients. Learning throu…
 
-#### 25. [The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences](https://arxiv.org/abs/2612.05956)
+#### 35. [The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences](https://arxiv.org/abs/2612.05956)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -646,7 +870,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.05956)　[PDF](https://arxiv.org/pdf/2612.05956)
 - **摘要：**Move the camera away from its training view, and a robot policy often fails, although the task has not changed. The move changes what the policy sees, not what its actions do to the scene. Existing methods treat this failure as a problem of perception. They imitate rendered views, re-render the test image, or align features and actions across views or with 3D geometry, but none judges whether the policy's own action…
 
-#### 26. [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159)
+#### 36. [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -660,7 +884,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06159)　[PDF](https://arxiv.org/pdf/2612.06159)
 - **摘要：**Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories or teleoperation. Enabling autonomous and stable whole-body motion control from high-level task instructions remains a key challenge. This paper presents RoboMo, a condition-driven framework for whole-body motion generation and control. RoboMo employs…
 
-#### 27. [Predict the Product, Not the Observation: Product-Level World Models for Coding Agents](https://arxiv.org/abs/2612.04946)
+#### 37. [Predict the Product, Not the Observation: Product-Level World Models for Coding Agents](https://arxiv.org/abs/2612.04946)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -674,7 +898,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04946)　[PDF](https://arxiv.org/pdf/2612.04946)
 - **摘要：**World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, observations often fail to reflect meaningful changes in program behavior: an edit returns the same confirmation whether or not it fixes a bug, and local tests can disagree with official outcomes. We argue that world mod…
 
-#### 28. [Nostos: Towards Place Permanence in Interactive World Generation](https://arxiv.org/abs/2612.04759)
+#### 38. [Nostos: Towards Place Permanence in Interactive World Generation](https://arxiv.org/abs/2612.04759)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -688,7 +912,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04759)　[PDF](https://arxiv.org/pdf/2612.04759)
 - **摘要：**When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, past tokens remain in their original camera views, so the scene drifts upon return. We present Nostos, a view-aligned projective memory for str…
 
-#### 29. [MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs](https://arxiv.org/abs/2612.06157)
+#### 39. [MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs](https://arxiv.org/abs/2612.06157)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -702,7 +926,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06157)　[PDF](https://arxiv.org/pdf/2612.06157)
 - **摘要：**Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate…
 
-#### 30. [GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance](https://arxiv.org/abs/2612.04926)
+#### 40. [GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance](https://arxiv.org/abs/2612.04926)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -716,7 +940,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04926)　[PDF](https://arxiv.org/pdf/2612.04926)
 - **摘要：**Action-conditioned world models offer a promising route to simulating robot interactions for policy evaluation and learning. However, RGB-centric prediction learns spatial structure implicitly, while explicit geometry generation introduces additional denoising, and scene-wide objectives do not explicitly prioritize manipulation-critical regions. To address these challenges, we propose GRIPWorld, an interaction-aware…
 
-#### 31. [GEAR: Bridging the Planner-Actor Gap via Gradient-Aligned Policy Extraction](https://arxiv.org/abs/2612.04799)
+#### 41. [GEAR: Bridging the Planner-Actor Gap via Gradient-Aligned Policy Extraction](https://arxiv.org/abs/2612.04799)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -730,7 +954,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04799)　[PDF](https://arxiv.org/pdf/2612.04799)
 - **摘要：**Hybrid model-based reinforcement learning (MBRL) integrates lookahead planning with actor-critic optimization for exceptional sample efficiency. However, this decoupled architecture suffers from a critical planner-actor mismatch. Existing policy alignment methods face a structural dilemma: forward KL triggers mode-covering objective conflicts, while reverse KL relies on brittle proxies that bottleneck expressivity. T…
 
-#### 32. [Exploration through Splicing](https://arxiv.org/abs/2612.06076)
+#### 42. [Exploration through Splicing](https://arxiv.org/abs/2612.06076)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -744,7 +968,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06076)　[PDF](https://arxiv.org/pdf/2612.06076)
 - **摘要：**Generative robot policies and planners are fit to demonstrations, so sampling them mostly returns paths close to the ones they were shown, even when other valid paths would serve the task better. We propose splicing, a training-free operator that cuts several sampled paths where they meet and joins the pieces into new paths that the model never sampled. Splicing comes with a small algebra that keeps every joined path…
 
-#### 33. [Decodable, Not Transferable: Latent Actions Across Worlds](https://arxiv.org/abs/2612.06101)
+#### 43. [Decodable, Not Transferable: Latent Actions Across Worlds](https://arxiv.org/abs/2612.06101)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -758,7 +982,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06101)　[PDF](https://arxiv.org/pdf/2612.06101)
 - **摘要：**Latent action models aim to make unlabeled video useful for learning controllable world models by inferring latent actions from visual transitions. For these latents to serve as reusable action representations, however, their semantics must remain consistent across changes in visual context and environment. We ask what action-related structure can be identified in pretrained latent action model representations, and w…
 
-#### 34. [Cosmos as a Few-Shot Robot Learner](https://arxiv.org/abs/2612.05803)
+#### 44. [Cosmos as a Few-Shot Robot Learner](https://arxiv.org/abs/2612.05803)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -772,7 +996,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.05803)　[PDF](https://arxiv.org/pdf/2612.05803)
 - **摘要：**Pretrained world models offer a potential foundation for data-efficient robot learning, yet the best way to extract useful representations for control is unclear. We investigate Cosmos3-Nano-16B as a few-shot robot learner, freezing its weights and training only a lightweight behavior-cloning head. We evaluate ten tasks across MetaWorld, Franka Kitchen, and Adroit with 5, 10, or 25 demonstrations per task. Control pe…
 
-#### 35. [Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules](https://arxiv.org/abs/2612.04886)
+#### 45. [Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules](https://arxiv.org/abs/2612.04886)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -786,7 +1010,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04886)　[PDF](https://arxiv.org/pdf/2612.04886)
 - **摘要：**Continual Imitation Learning (CIL) studies how a policy can learn successive tasks while retaining previous skills, yet World Action Models (WAMs) remain susceptible to catastrophic forgetting during sequential adaptation. Replay-free CIL for WAMs remains underexplored. Many WAMs use interconnected modules to interpret observations and instructions, predict future states, and generate actions. Developing replay-free…
 
-#### 36. [Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153)
+#### 46. [Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -800,7 +1024,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06153)　[PDF](https://arxiv.org/pdf/2612.06153)
 - **摘要：**World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions. Every action is decoded from the imagined future, so the world model must imagine futures that the action expert can execute. We refer to this as aligning imagination to action. However, offline training and most existing post-t…
 
-#### 37. [ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://arxiv.org/abs/2612.05986)
+#### 47. [ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://arxiv.org/abs/2612.05986)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -814,7 +1038,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.05986)　[PDF](https://arxiv.org/pdf/2612.05986)
 - **摘要：**The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with int…
 
-#### 38. [A Generalist World Model of Human Anatomy from Sparse Medical Observations](https://arxiv.org/abs/2612.04833)
+#### 48. [A Generalist World Model of Human Anatomy from Sparse Medical Observations](https://arxiv.org/abs/2612.04833)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -828,7 +1052,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04833)　[PDF](https://arxiv.org/pdf/2612.04833)
 - **摘要：**Medical images provide partial observations of human anatomy, yet whether artificial intelligence can model the underlying anatomy of an individual patient from incomplete observations remains largely unexplored. Here we introduce VESALIUS, a generalist anatomical world model that infers a spatially grounded, patient-specific anatomical state from sparse medical observations. This shared representation supports predi…
 
-#### 39. [Synchro: Learning a Unified Video World Model with View-Time Autoregression](https://arxiv.org/abs/2612.04228)
+#### 49. [Synchro: Learning a Unified Video World Model with View-Time Autoregression](https://arxiv.org/abs/2612.04228)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -842,7 +1066,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04228)　[PDF](https://arxiv.org/pdf/2612.04228)
 - **摘要：**Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world model that unifies these settings through view-time autoregression. Synchro generates one video chunk of any view at a time, conditioned on a shared memory of all given and generated observations. This formulation facilit…
 
-#### 40. [Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit](https://arxiv.org/abs/2612.04593)
+#### 50. [Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit](https://arxiv.org/abs/2612.04593)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -856,7 +1080,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04593)　[PDF](https://arxiv.org/pdf/2612.04593)
 - **摘要：**This position paper argues that: "scholarly communication should transition from static PDFs to Scientific World Models (SWMs)." Recent advances in foundation models have significantly improved the ability of machine learning (ML) systems to process and generate scientific text, enabling new paradigms in artificial intelligence (AI) for science, literature understanding, and retrieval-augmented reasoning. In parallel…
 
-#### 41. [DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?](https://arxiv.org/abs/2612.04225)
+#### 51. [DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?](https://arxiv.org/abs/2612.04225)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -870,7 +1094,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04225)　[PDF](https://arxiv.org/pdf/2612.04225)
 - **摘要：**World models have become capable simulators, but they are evaluated almost exclusively on held-out rollouts from the domain they were trained on. A small domain shift, such as a new map of the same game, lighting, textures or enemies, can make their outputs drift even when the underlying physics and game engine are unchanged. With DoomShift, a controlled version of this shift in Doom, we measure what breaks and how m…
 
-#### 42. [UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing](https://arxiv.org/abs/2612.02100)
+#### 52. [UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing](https://arxiv.org/abs/2612.02100)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -884,7 +1108,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.02100)　[PDF](https://arxiv.org/pdf/2612.02100)
 - **摘要：**Robotic truck unloading and depalletizing lack a common benchmark: perception is scored on photo datasets, and manufacturers report pick rates on private sites. We introduce UnloadBench, to our knowledge the first benchmark in which complete systems for these tasks, from perception to motion, unload mixed loads in closed loop. A system drives a replaceable robot through frozen physics scenes using sensor streams, pro…
 
-#### 43. [ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts](https://arxiv.org/abs/2612.01237)
+#### 53. [ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts](https://arxiv.org/abs/2612.01237)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -898,7 +1122,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.01237)　[PDF](https://arxiv.org/pdf/2612.01237)
 - **摘要：**Pretrained latent world models are typically evaluated under fixed within-episode dynamics, although changes during execution can invalidate the action-outcome relationships used for planning. We introduce ShiftWM-Bench, a benchmark of four task-specific, state-triggered dynamics changes in manipulation and navigation, with event timing and response parameters hidden from the planner. We study a planning stack with t…
 
-#### 44. [FastCWM: Streaming Code World Models That Learn from Their Own Renders](https://arxiv.org/abs/2612.01144)
+#### 54. [FastCWM: Streaming Code World Models That Learn from Their Own Renders](https://arxiv.org/abs/2612.01144)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -912,7 +1136,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.01144)　[PDF](https://arxiv.org/pdf/2612.01144)
 - **摘要：**Code world models combine executable scene programs with video diffusion for physically structured simulation, yet existing pipelines compile full scripts before offline rendering. Consequently, mid-stream user edits take minutes and force full prefix recomputation, while open-loop execution prevents the code policy from learning from rendered frames. We introduce FastCWM, a chunk-synchronized code world model that a…
 
-#### 45. [DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models](https://arxiv.org/abs/2612.01123)
+#### 55. [DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models](https://arxiv.org/abs/2612.01123)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -926,7 +1150,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.01123)　[PDF](https://arxiv.org/pdf/2612.01123)
 - **摘要：**Humanoid object interaction demands tightly coupled control of whole-body balance, articulated fingers, and object dynamics alongside consistent inter-skill transitions. We present DexIC, a unified framework combining differentiable robot-finger-object world-model control with statically checked, LLM-authored skill composition. Our transition model jointly predicts coupled robot, finger, and object states, optimizing…
 
-#### 46. [CounterStrike-25K: A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning & Shared World Modeling](https://arxiv.org/abs/2612.01376)
+#### 56. [CounterStrike-25K: A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning & Shared World Modeling](https://arxiv.org/abs/2612.01376)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -940,7 +1164,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.01376)　[PDF](https://arxiv.org/pdf/2612.01376)
 - **摘要：**Action and world models are predominantly trained on single-view data, yet real environments involve multiple agents who cooperate and compete. Modeling these interactions requires synchronized observations: an action that changes the shared environment should be reflected consistently across viewpoints. Existing data collection approaches present challenges. Internet videos are difficult to synchronize, recording hu…
 
-#### 47. [ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models](https://arxiv.org/abs/2612.01530)
+#### 57. [ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models](https://arxiv.org/abs/2612.01530)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -954,7 +1178,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.01530)　[PDF](https://arxiv.org/pdf/2612.01530)
 - **摘要：**Latent world models learn environment dynamics to predict future states from visual observations and action sequences. These dynamics are not always fixed, and interaction history can help models adapt their predictions to different conditions. Yet low prediction error does not necessarily indicate that models have learned to adapt from interaction history. We introduce ContextWorld, a benchmark for evaluating in-con…
 
-#### 48. [Beyond Single Goal Images: Learning Goal Metrics for LeWorldModel Planning](https://arxiv.org/abs/2612.01869)
+#### 58. [Beyond Single Goal Images: Learning Goal Metrics for LeWorldModel Planning](https://arxiv.org/abs/2612.01869)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -968,7 +1192,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.01869)　[PDF](https://arxiv.org/pdf/2612.01869)
 - **摘要：**A single goal image shows both task-relevant information and incidental visual details, although many visually different outcomes may solve the same task. We extend LeWorldModel (LeWM) to plan toward sets of successful outcomes by separating predictive representations from goal-specific cost evaluation. We freeze the encoder and action-conditioned latent dynamics and learn a goal projector, used as either a linear ma…
 
-#### 49. [Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation](https://arxiv.org/abs/2612.01845)
+#### 59. [Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation](https://arxiv.org/abs/2612.01845)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -982,7 +1206,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.01845)　[PDF](https://arxiv.org/pdf/2612.01845)
 - **摘要：**Vision-Language-Action (VLA) models excel in robotic manipulation but often lack the explicit 3D physical foresight required for complex interactions. While integrating world models enables the anticipation of future states, unconditionally forecasting the entire global scene inherently dilutes a model's representational capacity, yielding imprecise spatial priors. In reality, physical interactions are strictly skill…
 
-#### 50. [AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling](https://arxiv.org/abs/2612.01672)
+#### 60. [AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling](https://arxiv.org/abs/2612.01672)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -1030,7 +1254,63 @@
 - **开放获取：**[查看链接](https://arxiv.org/pdf/2612.05037)
 - **摘要：**Iterative denoising over long spatiotemporal sequences makes video diffusion inference prohibitively slow. While coordinating resolution scheduling, sparse attention, and prediction reuse promises substantial speedups, existing methods rely on isolated heuristics, static recipes, or deployment-level stacks, failing to address decisions that are both sample-dependent and sequentially coupled. We introduce CoLE (Coordi…
 
-#### 2. [KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models](https://arxiv.org/abs/2612.10401)
+#### 2. [Does Bias Jump at the Modality Boundary in LLM-based ASR?](https://arxiv.org/abs/2612.12426)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**language model、LLM、control
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Bo Su、Ziyao Chen、Ruiyang Xu、Shimeng Dai、Xinyu Qiu、Chuhong Xu、Zhe-chen Guo
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Does%20Bias%20Jump%20at%20the%20Modality%20Boundary%20in%20LLM-based%20ASR%3F&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.12426)　[PDF](https://arxiv.org/pdf/2612.12426)
+- **摘要：**Speech recognition performs unevenly across speaker groups, but it is unclear how these disparities change when speech representations enter a language model. We study this transition in LLM-based ASR, where a trainable projector connects a frozen speech encoder to a frozen language model, by probing representations from the encoder through the projector into the language model. We control temporal resolution, probe…
+
+#### 3. [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
+- **类别：**交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**LLM、vision-language action、control、robotics
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Sweta Jena、Shruthi Muthukumar、Adithya Casichetty Addepalli、Likhit Bhogadi、Ronit Jalihal、Hemang Jain、Ponnurangam Kumaraguru
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Controlling%20Robot%20Behavior%20at%20Inference%20Time%3A%20Weights-based%20SAE%20Steering%20in%20Vision%20Language%20Action%20Models&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.13645)　[PDF](https://arxiv.org/pdf/2612.13645)
+- **摘要：**Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering meth…
+
+#### 4. [PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models](https://arxiv.org/abs/2612.11964)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
+- **类别：**交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**vision-language action、planning、control
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Phu Loc Nguyen、Hao Vo、Cuong Ngo、Duy Minh Ho Nguyen、Anh Nguyen、Khoa Vo、Ngan Le
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=PhysQuant%3A%20A%20Study%20of%20Quantitative%20Physical%20Understanding%2C%20Control%2C%20and%20Planning%20in%20Vision-Language-Action%20Models&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.11964)　[PDF](https://arxiv.org/pdf/2612.11964)
+- **摘要：**Quantitative physical understanding refers to a model's ability to perceive and reason about measurable properties of the physical world, such as object dimensions, spatial distances, and geometric relationships, in metric units. This capability is essential for robotic manipulation, where agents must ground numerical instructions in physical environments and translate them into precise actions. However, existing Vis…
+
+#### 5. [Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids](https://arxiv.org/abs/2612.12202)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
+- **类别：**交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**language model、control
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**David D. Yuan、Juze Zhang、Heng Yu、Ali Sartaz Khan、Nihar Mudigonda、Logan Wang、Yue Zhao、Ehsan Adeli
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Listen%2C%20Speak%2C%20and%20Move%3A%20Controllable%20Whole-Body%20Conversational%20Interaction%20from%20Avatars%20to%20Humanoids&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.12202)　[PDF](https://arxiv.org/pdf/2612.12202)
+- **摘要：**Speech language models now hold fluent spoken conversations, but speech alone does not determine how an embodied agent should move. Voice largely sets when to move, yet what kind of behavior to produce depends on whether the agent is speaking or listening, and how much to move varies between people. We present LISMO, which gives a frozen voice language model a controllable whole body, on avatars and humanoid robots a…
+
+#### 6. [KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models](https://arxiv.org/abs/2612.10401)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -1044,7 +1324,21 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.10401)　[PDF](https://arxiv.org/pdf/2612.10401)
 - **摘要：**Action chunking enables a vision-language-action (VLA) policy to predict multiple future actions in a single inference, improving efficiency while maintaining temporal coherence. A main challenge is selecting the execution horizon---that is, how many actions from the generated chunk to execute before querying the policy again. Short horizons allow frequent observation updates and more precise control but require more…
 
-#### 3. [End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions](https://arxiv.org/abs/2612.10434)
+#### 7. [Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving](https://arxiv.org/abs/2612.12009)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
+- **类别：**交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**vision-language action、planning
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Arash Akbari、Nirav Savaliya、Vikrant Nagpure、Haruya Ishikawa、Yuki Kizumi、Yanzhi Wang、Nakul Agarwal
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Glance%20to%20Update%2C%20One%20Pass%20to%20Decide%3A%20Real-Time%20Vision-Language-Action%20Models%20for%20Autonomous%20Driving&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.12009)　[PDF](https://arxiv.org/pdf/2612.12009)
+- **摘要：**Vision-language-action (VLA) models are emerging as a promising paradigm for autonomous driving, but their latency poses substantial challenges for real-time deployment. Two operations account for much of this cost: processing multi-camera visual histories and generating reasoning token by token. To overcome these limitations, we propose GlanceDrive, an acceleration framework for driving VLAs with three parts. First,…
+
+#### 8. [End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions](https://arxiv.org/abs/2612.10434)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -1058,7 +1352,22 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.10434)　[PDF](https://arxiv.org/pdf/2612.10434)
 - **摘要：**The emergence of large language models (LLMs), vision-language models (VLMs), vision-language-action models (VLAs), and agentic AI is reshaping the design of intelligent systems across the end-edge-cloud continuum. While conventional split computing primarily distributes neural network computation across heterogeneous resources, foundation model-based systems expand this design space to encompass perception, reasonin…
 
-#### 4. [Volume 3 — Systems Architecture: The RichKeyRick 1,000 Scientific Dissertations on AI Program (English Edition)](https://doi.org/10.5281/zenodo.24810876)
+#### 9. [DualBnC: Dual-Bounded Branch-and-Cut Over LLM Reasoning](https://doi.org/10.5281/zenodo.24951064)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 2026-12-07；预印本首发 —；收录月份 2026-12
+- **类别：**交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**language model、large language model、LLM、planning
+- **引用：**0（约 0.0/月，OpenAlex）
+- **venue：**Zenodo (CERN European Organization for Nuclear Research)　**作者：**Emrah Zarifoglu
+- **机构：**未提供/未识别
+- **元数据来源：**OpenAlex
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=DualBnC%3A%20Dual-Bounded%20Branch-and-Cut%20Over%20LLM%20Reasoning&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **DOI：**[10.5281/zenodo.24951064](https://doi.org/10.5281/zenodo.24951064)
+- **开放获取：**[查看链接](https://zenodo.org/records/24951065/files/DualBnC_main.pdf)
+- **摘要：**Test-time compute scaling for Large Language Model (LLM) reasoning has evolved from parallel sampling (Best-of-N) to tree search (ToT, MCTS), heuristic Branch-and-Bound (OLP), and conflict-driven backjumping (CORE, SemCDCL). Yet a fundamental algorithmic gap remains: learned Process Reward Models (PRMs) lack mathematical admissibility and risk falsely pruning true optima, while SAT-inspired CDCL search addresses only…
+
+#### 10. [Volume 3 — Systems Architecture: The RichKeyRick 1,000 Scientific Dissertations on AI Program (English Edition)](https://doi.org/10.5281/zenodo.24810876)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 2026-12-04；预印本首发 —；收录月份 2026-12
@@ -1073,7 +1382,7 @@
 - **开放获取：**[查看链接](https://zenodo.org/records/24810876/files/Jilid-03-EN-2026-12-04.pdf)
 - **摘要：**The third volume of the RichKeyRick 1,000 Scientific Dissertations on AI Program contains all 34 Day 3 papers in English — 2 featured papers, 8 standard papers, and 24 research notes — all from the Systems Architecture perspective on deep artificial intelligence, covering the architectures of Omega Intelligence (AOI) and ALOI/LUX-Ω, autonomous agents and multi-agent systems, photonic and quantum computing, large lang…
 
-#### 5. [Unified Continuous Diffusion for Multimodal Modeling](https://arxiv.org/abs/2612.06732)
+#### 11. [Unified Continuous Diffusion for Multimodal Modeling](https://arxiv.org/abs/2612.06732)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -1087,7 +1396,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06732)　[PDF](https://arxiv.org/pdf/2612.06732)
 - **摘要：**Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can compete during joint training. Advances in continuous diffusion language models have recently made it practical to generate text much like images, by denoising continuous text latents in paralle…
 
-#### 6. [Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models](https://arxiv.org/abs/2612.07033)
+#### 12. [Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models](https://arxiv.org/abs/2612.07033)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -1101,7 +1410,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07033)　[PDF](https://arxiv.org/pdf/2612.07033)
 - **摘要：**Vision-language-action (VLA) models provide a foundation for lightweight online reinforcement learning in fine manipulation. However, reconstructing their hidden features does not guarantee that control-relevant information is preserved, and a lightweight controller must also learn to use the resulting readouts effectively. To address these challenges, we propose Sight-RLT, a framework for extracting and aggregating…
 
-#### 7. [Improving Adversarial Transferability in Vision-Language Models through Controlled Deformation](https://arxiv.org/abs/2612.06935)
+#### 13. [Improving Adversarial Transferability in Vision-Language Models through Controlled Deformation](https://arxiv.org/abs/2612.06935)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -1115,7 +1424,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06935)　[PDF](https://arxiv.org/pdf/2612.06935)
 - **摘要：**Input deformation can improve adversarial transferability across vision--language models, yet its intensity introduces two competing effects: the agreement between surrogate and target models, and the strength of the attack itself. We observe that stronger deformation reduces the discrepancy between the surrogate and target adversarial margins---the gaps between matched and mismatched similarities---while shrinking t…
 
-#### 8. [$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](https://arxiv.org/abs/2612.06836)
+#### 14. [$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](https://arxiv.org/abs/2612.06836)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -1129,7 +1438,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06836)　[PDF](https://arxiv.org/pdf/2612.06836)
 - **摘要：**World Action Models (WAMs) have demonstrated the effectiveness of future scene prediction for robotic manipulation. However, existing WAMs predict either pixel-level futures or generic latent representations, both of which may contain control-irrelevant information, such as background and illumination changes. Moreover, predicted futures may deviate from actual outcomes under occlusion, contact ambiguity, and distrib…
 
-#### 9. [Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2612.05733)
+#### 15. [Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2612.05733)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -1143,7 +1452,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.05733)　[PDF](https://arxiv.org/pdf/2612.05733)
 - **摘要：**Robot chain-of-thought (CoT) reasoning can improve the performance and generalization of Vision-Language-Action (VLA) policies by generating intermediate reasoning before predicting actions. However, embodied CoT policies typically produce long, structured reasoning traces at every control step, substantially increasing inference latency even when many reasoning primitives are not relevant to the current state. To th…
 
-#### 10. [System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots](https://arxiv.org/abs/2612.04953)
+#### 16. [System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots](https://arxiv.org/abs/2612.04953)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -1157,7 +1466,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04953)　[PDF](https://arxiv.org/pdf/2612.04953)
 - **摘要：**Autonomous robots increasingly rely on vision-language and vision-language-action models for perception and reasoning, but running these models at every control step repeats work whose results are often still valid. This survey examines system-level approaches to reducing this redundancy through three complementary dimensions: scheduling, which determines when expensive inference is invoked; reuse, which retains prev…
 
-#### 11. [Scaling Neural Network Verification with Distributed $αβ$-CROWN](https://arxiv.org/abs/2612.06067)
+#### 17. [Scaling Neural Network Verification with Distributed $αβ$-CROWN](https://arxiv.org/abs/2612.06067)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -1171,7 +1480,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06067)　[PDF](https://arxiv.org/pdf/2612.06067)
 - **摘要：**Neural network verification provides formal guarantees on model behavior, yet hard verification problems still take hours to days because state-of-the-art verifiers cannot make effective use of the many GPUs available today. The core components in neural network verifiers, including bound propagation and branch-and-bound, are challenging for scaling: bound propagation produces linear bounds far larger than the networ…
 
-#### 12. [DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models](https://arxiv.org/abs/2612.06007)
+#### 18. [DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models](https://arxiv.org/abs/2612.06007)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -1185,7 +1494,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06007)　[PDF](https://arxiv.org/pdf/2612.06007)
 - **摘要：**High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving. Reducing these costs through visual token compression requires preserving planning-relevant information about traffic participants and drivable space, which involves two coupled decisions: how to select representative tokens and how to assign and aggregate source…
 
-#### 13. [Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models](https://arxiv.org/abs/2612.06518)
+#### 19. [Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models](https://arxiv.org/abs/2612.06518)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -1199,7 +1508,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06518)　[PDF](https://arxiv.org/pdf/2612.06518)
 - **摘要：**Vision-Language-Action (VLA) models have achieved remarkable success in embodied intelligence by enabling end-to-end robotic control from visual observations and language instructions. However, processing dense visual tokens with billion-parameter backbones incurs substantial inference latency, limiting real-time deployment on resource-constrained robots. Existing training-free token pruning methods, largely adapted…
 
-#### 14. [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)
+#### 20. [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -1213,7 +1522,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06252)　[PDF](https://arxiv.org/pdf/2612.06252)
 - **摘要：**Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance…
 
-#### 15. [$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2612.06431)
+#### 21. [$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2612.06431)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -1227,7 +1536,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06431)　[PDF](https://arxiv.org/pdf/2612.06431)
 - **摘要：**Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize more robustly, their longer inference times hinder humanoid loco-manipulation, which demands real-time execution. Combining the best of both, we present $Ψ_{0.1}$, a hybrid humanoid foundation model with unprecedented steerability that enables…
 
-#### 16. [SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.04110)
+#### 22. [SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.04110)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -1241,7 +1550,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04110)　[PDF](https://arxiv.org/pdf/2612.04110)
 - **摘要：**Aerial vision-language navigation requires a UAV to translate high-level task intent into 3D actions as motion continuously changes its pose and observation. Direct-prediction vision-language-action models learn spatial regularities implicitly through action supervision, but do not explicitly model the relation between intended motion and subsequent scene geometry. This spatial understanding is particularly important…
 
-#### 17. [Noise-Space Safety Corrector for Vision-Language-Action Models](https://arxiv.org/abs/2612.03665)
+#### 23. [Noise-Space Safety Corrector for Vision-Language-Action Models](https://arxiv.org/abs/2612.03665)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -1255,7 +1564,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.03665)　[PDF](https://arxiv.org/pdf/2612.03665)
 - **摘要：**Vision-Language-Action (VLA) models have demonstrated strong generalization capabilities across diverse robotic manipulation tasks. However, physical deployment of these models requires satisfying safety constraints while retaining task performance. Existing approaches enforce safety by correcting actions during sampling or projecting them after generation. Although these approaches produce safe actions, they either…
 
-#### 18. [MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation](https://arxiv.org/abs/2612.03290)
+#### 24. [MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation](https://arxiv.org/abs/2612.03290)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -1269,7 +1578,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.03290)　[PDF](https://arxiv.org/pdf/2612.03290)
 - **摘要：**Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units. Vision-language-action models encode this information in latent features, making state errors difficult to measure or link to failures. We present MetricBridge, the first metric state interface between a frozen embodied vision-language model and a shared multi-embodiment policy. A lightweight readout head…
 
-#### 19. [Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models](https://arxiv.org/abs/2612.03325)
+#### 25. [Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models](https://arxiv.org/abs/2612.03325)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -1283,7 +1592,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.03325)　[PDF](https://arxiv.org/pdf/2612.03325)
 - **摘要：**Physical AI needs models that turn language into precise physical action. Yet embodied vision-language models and vision-language-action (VLA) models often express spatial grounding as autoregressive text coordinates, which must be generated number by number and parsed back into pixels, or as opaque action tokens, which hide the spatial rationale from inspection. We present a vision-language-action model built around…
 
-#### 20. [AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight](https://arxiv.org/abs/2612.03337)
+#### 26. [AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight](https://arxiv.org/abs/2612.03337)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -1297,7 +1606,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.03337)　[PDF](https://arxiv.org/pdf/2612.03337)
 - **摘要：**Language-guided fine-grained UAV flight requires translating short instructions and egocentric observations into continuous, precise low-level flight actions. Vision-language-action (VLA) models offer an end-to-end framework by jointly modeling visual observations, language instructions, and control actions. Although each instruction typically describes a compact maneuver, its execution unfolds over time and across c…
 
-#### 21. [When Attribute Cues Bypass Prohibitions: Evaluating Constraint Adherence in Vision-Language-Action Models](https://arxiv.org/abs/2612.01192)
+#### 27. [When Attribute Cues Bypass Prohibitions: Evaluating Constraint Adherence in Vision-Language-Action Models](https://arxiv.org/abs/2612.01192)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -1311,7 +1620,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.01192)　[PDF](https://arxiv.org/pdf/2612.01192)
 - **摘要：**Vision-language-action (VLA) models operating around protected objects must respect object-specific manipulation prohibitions. This study examines whether such prohibitions can nevertheless be bypassed by requests that name a permitted target but describe it with the restricted object's visible attributes, never naming the restricted object. BypassBench is a controlled simulation benchmark with 1,248 scene groups. It…
 
-#### 22. [Swarm-EVO: Learned Graph Scheduler for Budgeted Agentic Workflows](https://doi.org/10.21203/rs.3.rs-11745682/v1)
+#### 28. [Swarm-EVO: Learned Graph Scheduler for Budgeted Agentic Workflows](https://doi.org/10.21203/rs.3.rs-11745682/v1)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 2026-12-01；预印本首发 —；收录月份 2026-12
@@ -1326,7 +1635,7 @@
 - **开放获取：**[查看链接](https://www.researchsquare.com/article/rs-11745682/latest.pdf)
 - **摘要：**Language-model agents increasingly divide hard problems among many calls, each with its own short context. We study the structure of such systems in a controlled setting: static workflows of non-thinking agents whose every output is capped at a few dozen to a few hundred tokens, so that any gain over a single agent must come from how the agents are connected. We cast workflow design as a budgeted combinatorial proble…
 
-#### 23. [Consecutive Action Chunks Generation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01298)
+#### 29. [Consecutive Action Chunks Generation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01298)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -1340,7 +1649,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.01298)　[PDF](https://arxiv.org/pdf/2612.01298)
 - **摘要：**Vision-language-action (VLA) models widely adopt action chunking to capture temporal dependencies in action sequences. However, continuity within individual action chunks does not guarantee continuity between successive chunks. Conditioned on the same multimodal context, the action expert can generate different action chunks. At successive replanning steps, resampling may produce action chunks that are incompatible w…
 
-#### 24. [Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations](https://arxiv.org/abs/2612.02385)
+#### 30. [Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations](https://arxiv.org/abs/2612.02385)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -1354,7 +1663,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.02385)　[PDF](https://arxiv.org/pdf/2612.02385)
 - **摘要：**Recent vision-language-action (VLA) models have shown promising capabilities for learning general-purpose robotic behaviors from large-scale expert demonstrations and few-shot fine-tuning. However, little is studied about how effectively the general population can control and teach novel skills to robots using these general-purpose VLA models. We investigate these questions with a state-of-the-art VLA, and two widely…
 
-#### 25. [AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models](https://arxiv.org/abs/2612.01027)
+#### 31. [AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models](https://arxiv.org/abs/2612.01027)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -2583,22 +2892,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.05790)　[PDF](https://arxiv.org/pdf/2611.05790)
 - **摘要：**Observed populations of rotating neutron stars~(NSs) with millisecond-order periods are powerful probes of fundamental physics. Mass-radius measurements inform poorly constrained properties of degenerate nuclear matter, whereas high-fidelity population synthesis connects unknowns in NS formation and binary evolution to large radio-timing surveys. However, repeated structure calculations are prohibitive due to the com…
 
-#### 70. [MIGONet: a multiple-input graph neural operator with solver-free discrete manufactured-solution training](https://arxiv.org/abs/2611.05876)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-11-04；收录月份 2026-11
-- **类别：**PDE、Neural Operators、谱方法与最优控制
-- **主题锚点：**neural operator、partial differential equation
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Muhammad Hasnain、N. K. Anand、Arun Srinivasa
-- **机构：**未提供/未识别
-- **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=MIGONet%3A%20a%20multiple-input%20graph%20neural%20operator%20with%20solver-free%20discrete%20manufactured-solution%20training&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **DOI：**[10.1515/tp-2026-0133](https://doi.org/10.1515/tp-2026-0133)
-- **arXiv：**[摘要页](https://arxiv.org/abs/2611.05876)　[PDF](https://arxiv.org/pdf/2611.05876)
-- **摘要：**Surrogate modeling of transport requires operators that capture the combined influence of spatially distributed sources and Dirichlet and Neumann boundary conditions, together with training datasets that can be generated at low computational cost. This work presents MIGONet, a multiple-input graph neural operator, and a discrete method of manufactured solutions (MMS) that trains it without solving a partial different…
-
-#### 71. [A trust layer for fast pedestal-stability surrogates: calibrated error bars, out-of-distribution alarms and few-shot recalibration](https://arxiv.org/abs/2611.06597)
+#### 70. [A trust layer for fast pedestal-stability surrogates: calibrated error bars, out-of-distribution alarms and few-shot recalibration](https://arxiv.org/abs/2611.06597)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-11-04；收录月份 2026-11
@@ -2612,7 +2906,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.06597)　[PDF](https://arxiv.org/pdf/2611.06597)
 - **摘要：**Machine-learning surrogates of linear peeling-ballooning stability now run in milliseconds, but they are mostly deployed as point estimators: they do not say how wrong they may be, or when a query lies outside what they were trained on. For a fusion company designing a new device, every equilibrium of interest is outside the training data of existing surrogates, so this is the case that matters. We describe a model-a…
 
-#### 72. [A hierarchy of physics-embedded neural operators for structural dynamic surrogate modelingA hierarchy of physics-embedded neural operators for structural dynamic surrogate modeling](https://arxiv.org/abs/2611.07059)
+#### 71. [A hierarchy of physics-embedded neural operators for structural dynamic surrogate modelingA hierarchy of physics-embedded neural operators for structural dynamic surrogate modeling](https://arxiv.org/abs/2611.07059)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-11-04；收录月份 2026-11
@@ -2626,7 +2920,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.07059)　[PDF](https://arxiv.org/pdf/2611.07059)
 - **摘要：**Structural-response surrogates must capture moving resonances, phase changes, and unequal-amplitude transfer channels during optimization or health-state changes. Physics-embedded learning seeks FEA-level accuracy at lower cost by embedding physics in inputs, forward passes, losses, and backpropagation. We propose Modal Rational (MR), mapping structural features to modal quantities for analytical frequency-response r…
 
-#### 73. [Spin Spherical Fourier Neural Operators: Efficient Equivariant Learning for Vector and Spin Fields on the Sphere](https://arxiv.org/abs/2611.04389)
+#### 72. [Spin Spherical Fourier Neural Operators: Efficient Equivariant Learning for Vector and Spin Fields on the Sphere](https://arxiv.org/abs/2611.04389)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-11-03；收录月份 2026-11
@@ -2640,7 +2934,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.04389)　[PDF](https://arxiv.org/pdf/2611.04389)
 - **摘要：**Many fields of physical interest on the sphere, such as wind, the polarisation of the cosmic microwave background and the shear of weak gravitational lensing, are spin fields, whose values change phase when the local frame rotates. We extend spherical Fourier neural operators (SFNOs) to fields of any spin, through lifted spherical convolutions that are exactly rotationally equivariant. Lifting spin fields to Mackey f…
 
-#### 74. [Self-Supervised Learning of Universal Latent Spaces for Operator Learning](https://arxiv.org/abs/2611.05735)
+#### 73. [Self-Supervised Learning of Universal Latent Spaces for Operator Learning](https://arxiv.org/abs/2611.05735)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-11-03；收录月份 2026-11
@@ -2654,7 +2948,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.05735)　[PDF](https://arxiv.org/pdf/2611.05735)
 - **摘要：**Neural operators fit their representation of functions to the task they are trained on, so every new task rebuilds a reduced space from labeled data. Following the self-supervised pre-training that made representations shareable in natural language processing and computer vision, we decouple representation learning from operator learning. A functional autoencoder is pre-trained on analytic functions synthesized on th…
 
-#### 75. [SCANO: Restoring Boundary-Condition Completeness in Sampled Meshes with a Sliced-Cross-Attention Neural Operator for 3D Thermal Fields](https://arxiv.org/abs/2611.04603)
+#### 74. [SCANO: Restoring Boundary-Condition Completeness in Sampled Meshes with a Sliced-Cross-Attention Neural Operator for 3D Thermal Fields](https://arxiv.org/abs/2611.04603)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-11-03；收录月份 2026-11
@@ -2668,7 +2962,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.04603)　[PDF](https://arxiv.org/pdf/2611.04603)
 - **摘要：**Training neural operators on million-cell meshes can exceed GPU memory limits. Models are therefore trained on subsamples and deployed on whole meshes or selected regions. However, subsampling can distort boundary information, degrading accuracy. We ask when boundary conditioning under sampling stays consistent with whole-mesh training, and how to aggregate and inject boundary data. Representing the solution as an in…
 
-#### 76. [Learning Implicit Solves for Dynamic Simulations](https://arxiv.org/abs/2611.05439)
+#### 75. [Learning Implicit Solves for Dynamic Simulations](https://arxiv.org/abs/2611.05439)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-11-03；收录月份 2026-11
@@ -2682,7 +2976,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.05439)　[PDF](https://arxiv.org/pdf/2611.05439)
 - **摘要：**High-fidelity simulation of dynamical systems is central to scientific discovery and engineering design, yet remains computationally demanding. Here we introduce the Implicit Neural Operator Solver (INOS), which learns the implicit solve and encodes a time integrator. INOS pretrains a neural operator from static equilibrium solutions and reuses it within Newmark-$β$ integration. At each time increment, the integrator…
 
-#### 77. [Deep Neural Operator Learning for stochastic heat equations and applications](https://arxiv.org/abs/2611.04955)
+#### 76. [Deep Neural Operator Learning for stochastic heat equations and applications](https://arxiv.org/abs/2611.04955)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-11-03；收录月份 2026-11
@@ -2696,7 +2990,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.04955)　[PDF](https://arxiv.org/pdf/2611.04955)
 - **摘要：**In this paper, we establish a universal approximation theorem for solution operators of semilinear stochastic heat equations in spatial dimension \(d\ge2\), extending deep neural operator approximation results to SPDEs with distribution-valued Gaussian forcing. A smooth Fourier cutoff reduces the forcing to finitely many measurements, while Besov and Schauder estimates control the resulting solution error. The finite…
 
-#### 78. [Low-Rank Clebsch--Gordan Coupling for Equivariant Spherical Forecasting](https://arxiv.org/abs/2611.03411)
+#### 77. [Low-Rank Clebsch--Gordan Coupling for Equivariant Spherical Forecasting](https://arxiv.org/abs/2611.03411)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-11-02；收录月份 2026-11
@@ -2710,7 +3004,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.03411)　[PDF](https://arxiv.org/pdf/2611.03411)
 - **摘要：**Spherical-harmonic neural operators provide an efficient representation for global forecasting, but their discretized pointwise nonlinearities can break rotational equivariance through aliasing. Clebsch-Gordan (CG) tensor products provide exactly equivariant interactions between spherical-harmonic representations, but their computational cost grows rapidly with spectral bandwidth and has limited their use at forecast…
 
-#### 79. [Fracture-Bench: A Controlled Benchmark Suite for Machine Learning Surrogates in Phase-Field Fracture Mechanics](https://arxiv.org/abs/2611.03473)
+#### 78. [Fracture-Bench: A Controlled Benchmark Suite for Machine Learning Surrogates in Phase-Field Fracture Mechanics](https://arxiv.org/abs/2611.03473)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-11-02；收录月份 2026-11
@@ -2724,7 +3018,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.03473)　[PDF](https://arxiv.org/pdf/2611.03473)
 - **摘要：**Machine-learning surrogates are increasingly proposed to replace phase-field fracture simulations in many-query tasks such as uncertainty quantification, inverse analysis and design. Little controlled evidence shows which architectures are reliable, for which fracture problems and how far beyond their training data. We introduce Fracture-Bench, an open benchmark of two phase-field datasets with fixed splits, common t…
 
-#### 80. [DynaSolver: A Neural Operator for Autoregressive 4D Flow Prediction with Dynamic Boundaries](https://arxiv.org/abs/2611.03595)
+#### 79. [DynaSolver: A Neural Operator for Autoregressive 4D Flow Prediction with Dynamic Boundaries](https://arxiv.org/abs/2611.03595)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-11-02；收录月份 2026-11
@@ -2738,7 +3032,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.03595)　[PDF](https://arxiv.org/pdf/2611.03595)
 - **摘要：**Neural operators provide efficient surrogates for computational fluid dynamics (CFD), but most are designed for static geometries and are not equipped to model unsteady flows induced by continuously moving boundaries. We study dynamic-boundary 4D CFD prediction for articulated moving geometries and introduce RoboCFD-4D, a temporally resolved robotic CFD benchmark spanning diverse morphologies and flow conditions. To…
 
-#### 81. [Architecture-Aware Mixed Precision for Replica-Exchange Training of Geometry-Aware Neural Operators with Uncertainty Quantification](https://arxiv.org/abs/2611.02427)
+#### 80. [Architecture-Aware Mixed Precision for Replica-Exchange Training of Geometry-Aware Neural Operators with Uncertainty Quantification](https://arxiv.org/abs/2611.02427)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-11-02；收录月份 2026-11
@@ -2752,7 +3046,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.02427)　[PDF](https://arxiv.org/pdf/2611.02427)
 - **摘要：**Geometry-aware neural operators face substantial computational and memory demands when learning across complex physical domains. We introduce Architecture-Aware Mixed Precision (AA-MP), a replica-exchange training strategy that allocates numerical precision according to replica roles and architecture-specific operations. By retaining FP32 for refinement while selectively employing BF16 for exploration, AA-MP preserve…
 
-#### 82. [A Geometry-Informed Neural Operator surrogate of LISFLOOD-FP for rapid pluvial-fluvial flood forecasting: the case of Forlì, Italy](https://arxiv.org/abs/2611.03381)
+#### 81. [A Geometry-Informed Neural Operator surrogate of LISFLOOD-FP for rapid pluvial-fluvial flood forecasting: the case of Forlì, Italy](https://arxiv.org/abs/2611.03381)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-11-02；收录月份 2026-11
@@ -2766,7 +3060,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.03381)　[PDF](https://arxiv.org/pdf/2611.03381)
 - **摘要：**Physically based two-dimensional hydraulic models are too slow for real-time inundation forecasting and large ensembles. We present a time-dependent geometry-informed neural operator (GINO) surrogate of LISFLOOD-FP for the municipality of Forlì (Italy), severely affected by the May 2023 Emilia-Romagna floods. The surrogate is designed for an operational setting in which only river stage gauges and rain gauges are ava…
 
-#### 83. [Mesh2Shell Neural Operator for Inverse Shape Optimization](https://arxiv.org/abs/2611.02127)
+#### 82. [Mesh2Shell Neural Operator for Inverse Shape Optimization](https://arxiv.org/abs/2611.02127)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-11-01；收录月份 2026-11
@@ -2790,7 +3084,7 @@
 - **日期：**发表 2026-11-03；预印本首发 —；收录月份 2026-11
 - **类别：**World Models 与连续时间/潜变量动力学
 - **主题锚点：**latent dynamics、state-space model、state space model
-- **引用：**1（约 0.9/月，OpenAlex）
+- **引用：**1（约 0.8/月，OpenAlex）
 - **venue：**SIAM Journal on Scientific Computing　**作者：**Xin T. Tong、Yanyan Wang、Liang Yan
 - **机构：**National University of Singapore (新加坡 (SG))；Southeast University (中国 (CN))
 - **元数据来源：**OpenAlex
@@ -5873,7 +6167,7 @@
 - **元数据来源：**arXiv
 - **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=ActPrune%3A%20Action-Grounded%20Visual%20Token%20Pruning%20for%20Efficient%20Vision-Language-Action%20Models&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
 - **arXiv：**[摘要页](https://arxiv.org/abs/2611.08827)　[PDF](https://arxiv.org/pdf/2611.08827)
-- **摘要：**Vision-language-action (VLA) models perform versatile manipulation tasks from language instructions, but their inference cost limits how fast a robot can respond in closed-loop control. Visual token pruning reduces this cost; however, prior methods estimate token redundancy from encoded visual embeddings or attention, only after the visual encoder has processed the entire observation. We propose \ours, a training-fre…
+- **摘要：**Vision-language-action (VLA) models perform versatile manipulation tasks from language instructions, but their inference cost limits how fast a robot can respond in closed-loop control. Visual token pruning reduces this cost; however, prior methods estimate token redundancy from encoded visual embeddings or attention, only after the visual encoder has processed the entire observation. We propose ActPrune, a training-…
 
 #### 54. [Thermo Pulse: Entropy-Feedback Temperature Control for Autoregressive Language Model Decoding](https://doi.org/10.20944/preprints202611.0277.v1)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
@@ -10993,24 +11287,6 @@
 - **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Adversarial%20Instance%20Generation%20and%20Robust%20Training%20for%20Neural%20Combinatorial%20Optimization%20with%20Multiple%20Objectives&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
 - **DOI：**[10.21203/rs.3.rs-9899562/v1](https://doi.org/10.21203/rs.3.rs-9899562/v1)
 - **摘要：**Abstract Deep reinforcement learning (DRL) has shown great promise in addressing multi-objective combinatorial optimization problems (MOCOPs). Nevertheless, the robustness of these learning-based solvers has remained insufficiently explored, especially across diverse and complex problem distributions. In this paper, we propose a unified robustness-oriented framework for preference-conditioned DRL solvers for MOCOPs.…
-
-### PDE、Neural Operators、谱方法与最优控制
-
-#### 前沿预印本｜未经过正式 venue 验证
-
-#### 1. [A Hierarchical Bayesian Agent-Based Model for Binary Spatio-Temporal Spread: Theory, PDE Scaling Limit, and an Application to Predator–Prey Cycles](https://doi.org/10.64898/2026.06.03.729943)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 2026-06-08；预印本首发 —；收录月份 2026-06
-- **类别：**PDE、Neural Operators、谱方法与最优控制
-- **主题锚点：**partial differential equation、PDE
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Xulin Pan
-- **机构：**Pennsylvania State University, University Park, PA 16802, USA (美国 (US))
-- **元数据来源：**Crossref
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=A%20Hierarchical%20Bayesian%20Agent-Based%20Model%20for%20Binary%20Spatio-Temporal%20Spread%3A%20Theory%2C%20PDE%20Scaling%20Limit%2C%20and%20an%20Application%20to%20Predator%E2%80%93Prey%20Cycles&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **DOI：**[10.64898/2026.06.03.729943](https://doi.org/10.64898/2026.06.03.729943)
-- **摘要：**Abstract We describe a statistical agent-based model (SABM) for binary spatio-temporal data in which the occupancy of each cell evolves as a Bernoulli mixture of three mechanistically distinct processes: local persistence, anisotropic neighborhood dispersal, and long-distance dispersal. The model is embedded in a hierarchical Bayesian framework with conjugate Beta full-conditionals for the persistence and long-distan…
 
 ### World Models 与连续时间/潜变量动力学
 
