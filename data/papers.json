@@ -9313,7 +9313,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -9392,7 +9392,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -9468,7 +9468,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -9542,7 +9542,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10055,7 +10055,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10134,7 +10134,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10280,7 +10280,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10361,7 +10361,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10440,7 +10440,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10519,7 +10519,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10600,7 +10600,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10677,7 +10677,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10756,7 +10756,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10809,6 +10809,13 @@
       {
         "name": "Duke University",
         "country_code": "US",
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "name": "Université Paris Sciences et Lettres",
+        "country_code": "FR",
         "sources": [
           "OpenAlex"
         ]
@@ -10866,6 +10873,18 @@
       {
         "author": "Marylou Gabrié",
         "institution": "Laboratoire de Physique de l'Ecole Normale Supérieure",
+        "country_code": "FR",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Giulio Biroli",
+        "institution": "Université Paris Sciences et Lettres",
+        "country_code": "FR",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Marylou Gabrié",
+        "institution": "Université Paris Sciences et Lettres",
         "country_code": "FR",
         "source": "OpenAlex"
       }
@@ -11412,7 +11431,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11487,7 +11506,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11565,7 +11584,7 @@
       }
     ],
     "first_seen": "2026-12-12",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11962,7 +11981,7 @@
       }
     ],
     "first_seen": "2026-12-11",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12040,7 +12059,7 @@
       }
     ],
     "first_seen": "2026-12-11",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12351,7 +12370,7 @@
       }
     ],
     "first_seen": "2026-12-11",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12423,7 +12442,7 @@
       }
     ],
     "first_seen": "2026-12-11",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -13608,7 +13627,7 @@
       }
     ],
     "first_seen": "2026-12-09",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -13768,7 +13787,7 @@
       }
     ],
     "first_seen": "2026-12-09",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -14055,7 +14074,7 @@
       }
     ],
     "first_seen": "2026-12-09",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -14205,7 +14224,7 @@
       }
     ],
     "first_seen": "2026-12-09",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -14606,7 +14625,7 @@
       }
     ],
     "first_seen": "2026-12-09",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -15230,7 +15249,7 @@
       }
     ],
     "first_seen": "2026-12-08",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -15839,7 +15858,7 @@
       }
     ],
     "first_seen": "2026-12-08",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -32760,7 +32779,7 @@
       }
     ],
     "first_seen": "2026-11-30",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -39474,7 +39493,7 @@
       }
     ],
     "first_seen": "2026-11-21",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -46592,7 +46611,7 @@
       }
     ],
     "first_seen": "2026-11-17",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -55756,7 +55775,7 @@
       }
     ],
     "first_seen": "2026-11-10",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -57366,7 +57385,7 @@
       }
     ],
     "first_seen": "2026-11-10",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -76171,7 +76190,7 @@
       }
     ],
     "first_seen": "2026-11-03",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -78853,10 +78872,10 @@
       "PL"
     ],
     "home_scope": "国外",
-    "venue": "Research Square",
-    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "venue": "Artificial Intelligence Review",
+    "publication_status": "已发表/有期刊或会议记录（建议核验）",
     "status_evidence": [
-      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+      "Crossref：journal-article；Artificial Intelligence Review；日期 2026-12-12"
     ],
     "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
     "publication_date": "2026-10-29",
@@ -78983,7 +79002,8 @@
       "OpenAlex"
     ],
     "source_urls": [
-      "https://doi.org/10.21203/rs.3.rs-11327969/v1"
+      "https://doi.org/10.21203/rs.3.rs-11327969/v1",
+      "https://doi.org/10.1007/s10462-026-11783-4"
     ],
     "paper_url": "https://doi.org/10.21203/rs.3.rs-11327969/v1",
     "open_access_url": "https://www.researchsquare.com/article/rs-11327969/latest.pdf",
@@ -79004,6 +79024,14 @@
         "venue_type": "repository",
         "date": "2026-10-29",
         "doi": "10.21203/rs.3.rs-11327969/v1"
+      },
+      {
+        "source": "Crossref",
+        "work_type": "journal-article",
+        "venue": "Artificial Intelligence Review",
+        "venue_type": "",
+        "date": "2026-12-12",
+        "doi": "10.1007/s10462-026-11783-4"
       }
     ],
     "first_seen": "2026-10-29",
@@ -95402,7 +95430,7 @@
       }
     ],
     "first_seen": "2026-10-21",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -98386,7 +98414,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -103379,7 +103407,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -110709,7 +110737,7 @@
     "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
     "publication_date": "",
     "preprint_date": "2026-10-13",
-    "preprint_updated_date": "2026-10-24",
+    "preprint_updated_date": "2026-11-15",
     "arxiv_id": "2610.18826",
     "doi": "",
     "work_type": "preprint",
@@ -110758,7 +110786,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -110911,7 +110939,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -110996,7 +111024,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -111531,7 +111559,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -111706,7 +111734,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -111950,7 +111978,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -112224,7 +112252,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -112303,7 +112331,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -112616,7 +112644,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -112704,7 +112732,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -113337,7 +113365,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -114390,7 +114418,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -115088,7 +115116,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -115159,7 +115187,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -115481,7 +115509,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-11-13",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -116129,7 +116157,7 @@
       }
     ],
     "first_seen": "2026-10-14",
-    "last_status_checked": "2026-12-12",
+    "last_status_checked": "2026-12-13",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -135577,6 +135605,91 @@
     ]
   },
   {
+    "uid": "doi:10.1109/aiac72260.2026.11815304",
+    "title": "Vision Language Model Based Perception and Motion Planning Decision Method for Embodied Intelligent Robots",
+    "abstract": "",
+    "authors": [
+      "Hualin Li"
+    ],
+    "institutions": [
+      {
+        "name": "Shanghai University",
+        "country_code": "",
+        "sources": [
+          "Crossref"
+        ]
+      }
+    ],
+    "affiliations": [
+      {
+        "author": "Hualin Li",
+        "institution": "Shanghai University",
+        "country_code": "",
+        "source": "Crossref"
+      }
+    ],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "2026 4th International Conference on Artificial Intelligence and Automation Control (AIAC)",
+    "publication_status": "已发表/有期刊或会议记录（建议核验）",
+    "status_evidence": [
+      "Crossref：proceedings-article；2026 4th International Conference on Artificial Intelligence and Automation Control (AIAC)；日期 2026-10-01"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2026-10-01",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "10.1109/aiac72260.2026.11815304",
+    "work_type": "proceedings-article",
+    "citation_count": null,
+    "topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "search_topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "language model",
+      "vision-language model",
+      "planning"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）",
+        "role": "exploratory",
+        "weight": 0.5,
+        "query_term": "vision-language model planning"
+      }
+    ],
+    "source_names": [
+      "Crossref"
+    ],
+    "source_urls": [
+      "https://doi.org/10.1109/aiac72260.2026.11815304"
+    ],
+    "paper_url": "https://doi.org/10.1109/aiac72260.2026.11815304",
+    "open_access_url": "",
+    "is_open_access": null,
+    "status_signals": [
+      {
+        "source": "Crossref",
+        "work_type": "proceedings-article",
+        "venue": "2026 4th International Conference on Artificial Intelligence and Automation Control (AIAC)",
+        "venue_type": "",
+        "date": "2026-10-01",
+        "doi": "10.1109/aiac72260.2026.11815304"
+      }
+    ],
+    "first_seen": "2026-12-13",
+    "last_status_checked": "",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
     "uid": "doi:10.1016/j.neucom.2026.135345",
     "title": "Two-level acceleration for neural network formal verification: Objective-aware split ranking and verifier-agnostic learned routing",
     "abstract": "",
@@ -150638,7 +150751,7 @@
       "https://doi.org/10.1088/2632-2153/aeb34b/v1/decision1",
       "https://doi.org/10.1088/2632-2153/aeb34b/v2/decision1"
     ],
-    "paper_url": "https://doi.org/10.1088/2632-2153/aeb34b/v1/decision1",
+    "paper_url": "https://doi.org/10.1088/2632-2153/aeb34b/v2/decision1",
     "open_access_url": "",
     "is_open_access": null,
     "status_signals": [
@@ -157631,7 +157744,7 @@
       "https://doi.org/10.31234/osf.io/98ktg_v3",
       "https://doi.org/10.31234/osf.io/98ktg_v1"
     ],
-    "paper_url": "https://doi.org/10.31234/osf.io/98ktg_v1",
+    "paper_url": "https://doi.org/10.31234/osf.io/98ktg_v3",
     "open_access_url": "",
     "is_open_access": null,
     "status_signals": [
