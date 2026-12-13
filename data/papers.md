@@ -1,7 +1,7 @@
 # Awesome 文献雷达｜2026-06 至 2026-12
 
 更新日期：2026-12-13（Asia/Shanghai）。滚动窗口：最近 183 天。
-共收录精选论文/预印本 826 篇；其中正式 venue 精选 38 篇，预印本观察 788 篇。
+共收录精选论文/预印本 827 篇；其中正式 venue 精选 38 篇，预印本观察 789 篇。
 滚动窗口内另有 315 条已归档候选未命中主题锚点：仅保留在 `papers.json` 供审计，不进入精选页或 CSV。
 > 正式发表区仅显示 CCF-A 或配置中的跨领域强 venue；已知 CCF-B/C 和未进入白名单的正式 venue 不进入本 Markdown。预印本单列且不等于质量已验证。
 > 主题类别还需命中 `relevance_policy` 中的标题/摘要锚点；单独命中宽泛检索词不够。偏高精度规则可能漏掉措辞不同的相关论文，可在配置中补充锚点。
@@ -1591,7 +1591,21 @@
 - **开放获取：**[查看链接](https://arxiv.org/pdf/2612.05037)
 - **摘要：**Iterative denoising over long spatiotemporal sequences makes video diffusion inference prohibitively slow. While coordinating resolution scheduling, sparse attention, and prediction reuse promises substantial speedups, existing methods rely on isolated heuristics, static recipes, or deployment-level stacks, failing to address decisions that are both sample-dependent and sequentially coupled. We introduce CoLE (Coordi…
 
-#### 3. [Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206)
+#### 3. [Uncertainty Quantification for Vision-Language-Action Models: A Survey](https://doi.org/10.31224/9061)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 2026-12-12；预印本首发 —；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**world model、world models、vision-language action
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Yangming Lee
+- **机构：**未提供/未识别
+- **元数据来源：**Crossref
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Uncertainty%20Quantification%20for%20Vision-Language-Action%20Models%3A%20A%20Survey&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **DOI：**[10.31224/9061](https://doi.org/10.31224/9061)
+- **摘要：**A robot that knows when it is about to fail can stop, back off or ask for help, and the field has moved fast to give vision-language-action (VLA) models this self-knowledge: we find 157 papers on their uncertainty, 115 of them from 2026, spanning calibration, conformal prediction, failure detection, world models and asking for help. Many come with guarantees, and every guarantee is earned on rollouts of one policy. Y…
+
+#### 4. [Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-10；收录月份 2026-12
@@ -1605,7 +1619,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.17206)　[PDF](https://arxiv.org/pdf/2612.17206)
 - **摘要：**Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction under…
 
-#### 4. [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](https://arxiv.org/abs/2612.16918)
+#### 5. [MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos](https://arxiv.org/abs/2612.16918)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-10；收录月份 2026-12
@@ -1619,7 +1633,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.16918)　[PDF](https://arxiv.org/pdf/2612.16918)
 - **摘要：**Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed acr…
 
-#### 5. [IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets](https://arxiv.org/abs/2612.16212)
+#### 6. [IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets](https://arxiv.org/abs/2612.16212)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-10；收录月份 2026-12
@@ -1633,7 +1647,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.16212)　[PDF](https://arxiv.org/pdf/2612.16212)
 - **摘要：**Infrared small target detection (IRSTD) aims to accurately identify targets embedded in complex backgrounds from infrared images. However, existing IRSTD methods typically remain confined to perceiving target locations and morphology from visual inputs, with limited capability for semantic interpretation of the detected targets. Moreover, current perception paradigms generally follow a static output formulation, but…
 
-#### 6. [FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models](https://arxiv.org/abs/2612.16444)
+#### 7. [FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models](https://arxiv.org/abs/2612.16444)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-10；收录月份 2026-12
@@ -1647,7 +1661,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.16444)　[PDF](https://arxiv.org/pdf/2612.16444)
 - **摘要：**Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera views as a task unfolds. Vision-language-action (VLA) models typically pass dense visual tokens from every view to the policy backbone at each planning step, incurring computation for both task-relevant evidence and redundant regions. We present FocalRoute, a task-conditioned visual routing framewor…
 
-#### 7. [DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models](https://arxiv.org/abs/2612.17024)
+#### 8. [DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models](https://arxiv.org/abs/2612.17024)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-10；收录月份 2026-12
@@ -1661,7 +1675,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.17024)　[PDF](https://arxiv.org/pdf/2612.17024)
 - **摘要：**Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose Do…
 
-#### 8. [Steer-S1: Scaling World-Action Models via Steerability Pretraining](https://arxiv.org/abs/2612.15277)
+#### 9. [Steer-S1: Scaling World-Action Models via Steerability Pretraining](https://arxiv.org/abs/2612.15277)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-09；收录月份 2026-12
@@ -1675,7 +1689,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.15277)　[PDF](https://arxiv.org/pdf/2612.15277)
 - **摘要：**Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently through learned action priors, yet struggle to generalize to nove…
 
-#### 9. [PRESAGE: Predictive RErouting for Safe Action GEneration](https://arxiv.org/abs/2612.14886)
+#### 10. [PRESAGE: Predictive RErouting for Safe Action GEneration](https://arxiv.org/abs/2612.14886)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-09；收录月份 2026-12
@@ -1689,7 +1703,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.14886)　[PDF](https://arxiv.org/pdf/2612.14886)
 - **摘要：**From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations. However, they have no mechanism to avoid collisions with a previously unseen or moving obstacle. We present PRESAGE, a training-free safety layer that uses a single control barrier function specification to protect the whole arm of a robot under a frozen generative policy against collis…
 
-#### 10. [Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation](https://arxiv.org/abs/2612.14495)
+#### 11. [Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation](https://arxiv.org/abs/2612.14495)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-09；收录月份 2026-12
@@ -1703,7 +1717,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.14495)　[PDF](https://arxiv.org/pdf/2612.14495)
 - **摘要：**Vision-Language-Action (VLA) models have emerged as a powerful paradigm for closed-loop robot control, yet their limited memory remains a critical bottleneck for long-horizon embodied manipulation. Existing memory-augmented VLAs typically rely on short temporal windows, recurrent memory, or keyframe-based visual memories. These approaches either emphasize recent context, compress away long-range information, or commi…
 
-#### 11. [GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models](https://arxiv.org/abs/2612.14599)
+#### 12. [GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models](https://arxiv.org/abs/2612.14599)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-09；收录月份 2026-12
@@ -1717,7 +1731,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.14599)　[PDF](https://arxiv.org/pdf/2612.14599)
 - **摘要：**Vision-language-action (VLA) models provide an important foundation for generalist robot manipulation. Existing methods typically predict control commands conditioned on visual and language features. Although visual features retain information about changes in target position, the action expert must implicitly learn to translate this information into robot motion. Generated actions can therefore depend on demonstrati…
 
-#### 12. [FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models](https://arxiv.org/abs/2612.14847)
+#### 13. [FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models](https://arxiv.org/abs/2612.14847)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-09；收录月份 2026-12
@@ -1731,7 +1745,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.14847)　[PDF](https://arxiv.org/pdf/2612.14847)
 - **摘要：**Vision-Language-Action (VLA) models are commonly built on pretrained vision-language models (VLMs). However, the impact of robotics-specific adaptation on demographic fairness remains poorly understood. As robots move toward general-purpose operation in the real world, their alignment must be assessed not only through what they say, but also through what they do. Evaluating a VLM backbone through textual responses al…
 
-#### 13. [Does Bias Jump at the Modality Boundary in LLM-based ASR?](https://arxiv.org/abs/2612.12426)
+#### 14. [Does Bias Jump at the Modality Boundary in LLM-based ASR?](https://arxiv.org/abs/2612.12426)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
@@ -1745,7 +1759,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.12426)　[PDF](https://arxiv.org/pdf/2612.12426)
 - **摘要：**Speech recognition performs unevenly across speaker groups, but it is unclear how these disparities change when speech representations enter a language model. We study this transition in LLM-based ASR, where a trainable projector connects a frozen speech encoder to a frozen language model, by probing representations from the encoder through the projector into the language model. We control temporal resolution, probe…
 
-#### 14. [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645)
+#### 15. [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-08；收录月份 2026-12
@@ -1759,7 +1773,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.13645)　[PDF](https://arxiv.org/pdf/2612.13645)
 - **摘要：**Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering meth…
 
-#### 15. [PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models](https://arxiv.org/abs/2612.11964)
+#### 16. [PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models](https://arxiv.org/abs/2612.11964)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -1773,7 +1787,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.11964)　[PDF](https://arxiv.org/pdf/2612.11964)
 - **摘要：**Quantitative physical understanding refers to a model's ability to perceive and reason about measurable properties of the physical world, such as object dimensions, spatial distances, and geometric relationships, in metric units. This capability is essential for robotic manipulation, where agents must ground numerical instructions in physical environments and translate them into precise actions. However, existing Vis…
 
-#### 16. [Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids](https://arxiv.org/abs/2612.12202)
+#### 17. [Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids](https://arxiv.org/abs/2612.12202)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -1787,7 +1801,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.12202)　[PDF](https://arxiv.org/pdf/2612.12202)
 - **摘要：**Speech language models now hold fluent spoken conversations, but speech alone does not determine how an embodied agent should move. Voice largely sets when to move, yet what kind of behavior to produce depends on whether the agent is speaking or listening, and how much to move varies between people. We present LISMO, which gives a frozen voice language model a controllable whole body, on avatars and humanoid robots a…
 
-#### 17. [KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models](https://arxiv.org/abs/2612.10401)
+#### 18. [KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models](https://arxiv.org/abs/2612.10401)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -1801,7 +1815,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.10401)　[PDF](https://arxiv.org/pdf/2612.10401)
 - **摘要：**Action chunking enables a vision-language-action (VLA) policy to predict multiple future actions in a single inference, improving efficiency while maintaining temporal coherence. A main challenge is selecting the execution horizon---that is, how many actions from the generated chunk to execute before querying the policy again. Short horizons allow frequent observation updates and more precise control but require more…
 
-#### 18. [Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving](https://arxiv.org/abs/2612.12009)
+#### 19. [Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving](https://arxiv.org/abs/2612.12009)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -1815,7 +1829,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.12009)　[PDF](https://arxiv.org/pdf/2612.12009)
 - **摘要：**Vision-language-action (VLA) models are emerging as a promising paradigm for autonomous driving, but their latency poses substantial challenges for real-time deployment. Two operations account for much of this cost: processing multi-camera visual histories and generating reasoning token by token. To overcome these limitations, we propose GlanceDrive, an acceleration framework for driving VLAs with three parts. First,…
 
-#### 19. [End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions](https://arxiv.org/abs/2612.10434)
+#### 20. [End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions](https://arxiv.org/abs/2612.10434)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-07；收录月份 2026-12
@@ -1829,7 +1843,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.10434)　[PDF](https://arxiv.org/pdf/2612.10434)
 - **摘要：**The emergence of large language models (LLMs), vision-language models (VLMs), vision-language-action models (VLAs), and agentic AI is reshaping the design of intelligent systems across the end-edge-cloud continuum. While conventional split computing primarily distributes neural network computation across heterogeneous resources, foundation model-based systems expand this design space to encompass perception, reasonin…
 
-#### 20. [DualBnC: Dual-Bounded Branch-and-Cut Over LLM Reasoning](https://doi.org/10.5281/zenodo.24951064)
+#### 21. [DualBnC: Dual-Bounded Branch-and-Cut Over LLM Reasoning](https://doi.org/10.5281/zenodo.24951064)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 2026-12-07；预印本首发 —；收录月份 2026-12
@@ -1844,7 +1858,7 @@
 - **开放获取：**[查看链接](https://zenodo.org/records/24951065/files/DualBnC_main.pdf)
 - **摘要：**Test-time compute scaling for Large Language Model (LLM) reasoning has evolved from parallel sampling (Best-of-N) to tree search (ToT, MCTS), heuristic Branch-and-Bound (OLP), and conflict-driven backjumping (CORE, SemCDCL). Yet a fundamental algorithmic gap remains: learned Process Reward Models (PRMs) lack mathematical admissibility and risk falsely pruning true optima, while SAT-inspired CDCL search addresses only…
 
-#### 21. [Volume 3 — Systems Architecture: The RichKeyRick 1,000 Scientific Dissertations on AI Program (English Edition)](https://doi.org/10.5281/zenodo.24810876)
+#### 22. [Volume 3 — Systems Architecture: The RichKeyRick 1,000 Scientific Dissertations on AI Program (English Edition)](https://doi.org/10.5281/zenodo.24810876)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 2026-12-04；预印本首发 —；收录月份 2026-12
@@ -1859,7 +1873,7 @@
 - **开放获取：**[查看链接](https://zenodo.org/records/24810876/files/Jilid-03-EN-2026-12-04.pdf)
 - **摘要：**The third volume of the RichKeyRick 1,000 Scientific Dissertations on AI Program contains all 34 Day 3 papers in English — 2 featured papers, 8 standard papers, and 24 research notes — all from the Systems Architecture perspective on deep artificial intelligence, covering the architectures of Omega Intelligence (AOI) and ALOI/LUX-Ω, autonomous agents and multi-agent systems, photonic and quantum computing, large lang…
 
-#### 22. [Unified Continuous Diffusion for Multimodal Modeling](https://arxiv.org/abs/2612.06732)
+#### 23. [Unified Continuous Diffusion for Multimodal Modeling](https://arxiv.org/abs/2612.06732)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -1873,7 +1887,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06732)　[PDF](https://arxiv.org/pdf/2612.06732)
 - **摘要：**Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can compete during joint training. Advances in continuous diffusion language models have recently made it practical to generate text much like images, by denoising continuous text latents in paralle…
 
-#### 23. [Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models](https://arxiv.org/abs/2612.07033)
+#### 24. [Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models](https://arxiv.org/abs/2612.07033)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -1887,7 +1901,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.07033)　[PDF](https://arxiv.org/pdf/2612.07033)
 - **摘要：**Vision-language-action (VLA) models provide a foundation for lightweight online reinforcement learning in fine manipulation. However, reconstructing their hidden features does not guarantee that control-relevant information is preserved, and a lightweight controller must also learn to use the resulting readouts effectively. To address these challenges, we propose Sight-RLT, a framework for extracting and aggregating…
 
-#### 24. [Improving Adversarial Transferability in Vision-Language Models through Controlled Deformation](https://arxiv.org/abs/2612.06935)
+#### 25. [Improving Adversarial Transferability in Vision-Language Models through Controlled Deformation](https://arxiv.org/abs/2612.06935)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -1901,7 +1915,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06935)　[PDF](https://arxiv.org/pdf/2612.06935)
 - **摘要：**Input deformation can improve adversarial transferability across vision--language models, yet its intensity introduces two competing effects: the agreement between surrogate and target models, and the strength of the attack itself. We observe that stronger deformation reduces the discrepancy between the surrogate and target adversarial margins---the gaps between matched and mismatched similarities---while shrinking t…
 
-#### 25. [$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](https://arxiv.org/abs/2612.06836)
+#### 26. [$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation](https://arxiv.org/abs/2612.06836)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-04；收录月份 2026-12
@@ -1915,7 +1929,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06836)　[PDF](https://arxiv.org/pdf/2612.06836)
 - **摘要：**World Action Models (WAMs) have demonstrated the effectiveness of future scene prediction for robotic manipulation. However, existing WAMs predict either pixel-level futures or generic latent representations, both of which may contain control-irrelevant information, such as background and illumination changes. Moreover, predicted futures may deviate from actual outcomes under occlusion, contact ambiguity, and distrib…
 
-#### 26. [Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2612.05733)
+#### 27. [Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2612.05733)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -1929,7 +1943,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.05733)　[PDF](https://arxiv.org/pdf/2612.05733)
 - **摘要：**Robot chain-of-thought (CoT) reasoning can improve the performance and generalization of Vision-Language-Action (VLA) policies by generating intermediate reasoning before predicting actions. However, embodied CoT policies typically produce long, structured reasoning traces at every control step, substantially increasing inference latency even when many reasoning primitives are not relevant to the current state. To th…
 
-#### 27. [System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots](https://arxiv.org/abs/2612.04953)
+#### 28. [System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots](https://arxiv.org/abs/2612.04953)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -1943,7 +1957,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04953)　[PDF](https://arxiv.org/pdf/2612.04953)
 - **摘要：**Autonomous robots increasingly rely on vision-language and vision-language-action models for perception and reasoning, but running these models at every control step repeats work whose results are often still valid. This survey examines system-level approaches to reducing this redundancy through three complementary dimensions: scheduling, which determines when expensive inference is invoked; reuse, which retains prev…
 
-#### 28. [Scaling Neural Network Verification with Distributed $αβ$-CROWN](https://arxiv.org/abs/2612.06067)
+#### 29. [Scaling Neural Network Verification with Distributed $αβ$-CROWN](https://arxiv.org/abs/2612.06067)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -1957,7 +1971,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06067)　[PDF](https://arxiv.org/pdf/2612.06067)
 - **摘要：**Neural network verification provides formal guarantees on model behavior, yet hard verification problems still take hours to days because state-of-the-art verifiers cannot make effective use of the many GPUs available today. The core components in neural network verifiers, including bound propagation and branch-and-bound, are challenging for scaling: bound propagation produces linear bounds far larger than the networ…
 
-#### 29. [DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models](https://arxiv.org/abs/2612.06007)
+#### 30. [DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models](https://arxiv.org/abs/2612.06007)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -1971,7 +1985,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06007)　[PDF](https://arxiv.org/pdf/2612.06007)
 - **摘要：**High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving. Reducing these costs through visual token compression requires preserving planning-relevant information about traffic participants and drivable space, which involves two coupled decisions: how to select representative tokens and how to assign and aggregate source…
 
-#### 30. [Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models](https://arxiv.org/abs/2612.06518)
+#### 31. [Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models](https://arxiv.org/abs/2612.06518)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -1985,7 +1999,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06518)　[PDF](https://arxiv.org/pdf/2612.06518)
 - **摘要：**Vision-Language-Action (VLA) models have achieved remarkable success in embodied intelligence by enabling end-to-end robotic control from visual observations and language instructions. However, processing dense visual tokens with billion-parameter backbones incurs substantial inference latency, limiting real-time deployment on resource-constrained robots. Existing training-free token pruning methods, largely adapted…
 
-#### 31. [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)
+#### 32. [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -1999,7 +2013,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06252)　[PDF](https://arxiv.org/pdf/2612.06252)
 - **摘要：**Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance…
 
-#### 32. [$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2612.06431)
+#### 33. [$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2612.06431)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-03；收录月份 2026-12
@@ -2013,7 +2027,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.06431)　[PDF](https://arxiv.org/pdf/2612.06431)
 - **摘要：**Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize more robustly, their longer inference times hinder humanoid loco-manipulation, which demands real-time execution. Combining the best of both, we present $Ψ_{0.1}$, a hybrid humanoid foundation model with unprecedented steerability that enables…
 
-#### 33. [SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.04110)
+#### 34. [SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.04110)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -2027,7 +2041,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.04110)　[PDF](https://arxiv.org/pdf/2612.04110)
 - **摘要：**Aerial vision-language navigation requires a UAV to translate high-level task intent into 3D actions as motion continuously changes its pose and observation. Direct-prediction vision-language-action models learn spatial regularities implicitly through action supervision, but do not explicitly model the relation between intended motion and subsequent scene geometry. This spatial understanding is particularly important…
 
-#### 34. [Noise-Space Safety Corrector for Vision-Language-Action Models](https://arxiv.org/abs/2612.03665)
+#### 35. [Noise-Space Safety Corrector for Vision-Language-Action Models](https://arxiv.org/abs/2612.03665)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -2041,7 +2055,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.03665)　[PDF](https://arxiv.org/pdf/2612.03665)
 - **摘要：**Vision-Language-Action (VLA) models have demonstrated strong generalization capabilities across diverse robotic manipulation tasks. However, physical deployment of these models requires satisfying safety constraints while retaining task performance. Existing approaches enforce safety by correcting actions during sampling or projecting them after generation. Although these approaches produce safe actions, they either…
 
-#### 35. [MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation](https://arxiv.org/abs/2612.03290)
+#### 36. [MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation](https://arxiv.org/abs/2612.03290)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -2055,7 +2069,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.03290)　[PDF](https://arxiv.org/pdf/2612.03290)
 - **摘要：**Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units. Vision-language-action models encode this information in latent features, making state errors difficult to measure or link to failures. We present MetricBridge, the first metric state interface between a frozen embodied vision-language model and a shared multi-embodiment policy. A lightweight readout head…
 
-#### 36. [Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models](https://arxiv.org/abs/2612.03325)
+#### 37. [Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models](https://arxiv.org/abs/2612.03325)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -2069,7 +2083,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.03325)　[PDF](https://arxiv.org/pdf/2612.03325)
 - **摘要：**Physical AI needs models that turn language into precise physical action. Yet embodied vision-language models and vision-language-action (VLA) models often express spatial grounding as autoregressive text coordinates, which must be generated number by number and parsed back into pixels, or as opaque action tokens, which hide the spatial rationale from inspection. We present a vision-language-action model built around…
 
-#### 37. [AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight](https://arxiv.org/abs/2612.03337)
+#### 38. [AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight](https://arxiv.org/abs/2612.03337)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-02；收录月份 2026-12
@@ -2083,7 +2097,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.03337)　[PDF](https://arxiv.org/pdf/2612.03337)
 - **摘要：**Language-guided fine-grained UAV flight requires translating short instructions and egocentric observations into continuous, precise low-level flight actions. Vision-language-action (VLA) models offer an end-to-end framework by jointly modeling visual observations, language instructions, and control actions. Although each instruction typically describes a compact maneuver, its execution unfolds over time and across c…
 
-#### 38. [When Attribute Cues Bypass Prohibitions: Evaluating Constraint Adherence in Vision-Language-Action Models](https://arxiv.org/abs/2612.01192)
+#### 39. [When Attribute Cues Bypass Prohibitions: Evaluating Constraint Adherence in Vision-Language-Action Models](https://arxiv.org/abs/2612.01192)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -2097,7 +2111,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.01192)　[PDF](https://arxiv.org/pdf/2612.01192)
 - **摘要：**Vision-language-action (VLA) models operating around protected objects must respect object-specific manipulation prohibitions. This study examines whether such prohibitions can nevertheless be bypassed by requests that name a permitted target but describe it with the restricted object's visible attributes, never naming the restricted object. BypassBench is a controlled simulation benchmark with 1,248 scene groups. It…
 
-#### 39. [Swarm-EVO: Learned Graph Scheduler for Budgeted Agentic Workflows](https://doi.org/10.21203/rs.3.rs-11745682/v1)
+#### 40. [Swarm-EVO: Learned Graph Scheduler for Budgeted Agentic Workflows](https://doi.org/10.21203/rs.3.rs-11745682/v1)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 2026-12-01；预印本首发 —；收录月份 2026-12
@@ -2112,7 +2126,7 @@
 - **开放获取：**[查看链接](https://www.researchsquare.com/article/rs-11745682/latest.pdf)
 - **摘要：**Language-model agents increasingly divide hard problems among many calls, each with its own short context. We study the structure of such systems in a controlled setting: static workflows of non-thinking agents whose every output is capped at a few dozen to a few hundred tokens, so that any gain over a single agent must come from how the agents are connected. We cast workflow design as a budgeted combinatorial proble…
 
-#### 40. [Consecutive Action Chunks Generation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01298)
+#### 41. [Consecutive Action Chunks Generation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01298)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -2126,7 +2140,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.01298)　[PDF](https://arxiv.org/pdf/2612.01298)
 - **摘要：**Vision-language-action (VLA) models widely adopt action chunking to capture temporal dependencies in action sequences. However, continuity within individual action chunks does not guarantee continuity between successive chunks. Conditioned on the same multimodal context, the action expert can generate different action chunks. At successive replanning steps, resampling may produce action chunks that are incompatible w…
 
-#### 41. [Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations](https://arxiv.org/abs/2612.02385)
+#### 42. [Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations](https://arxiv.org/abs/2612.02385)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
@@ -2140,7 +2154,7 @@
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.02385)　[PDF](https://arxiv.org/pdf/2612.02385)
 - **摘要：**Recent vision-language-action (VLA) models have shown promising capabilities for learning general-purpose robotic behaviors from large-scale expert demonstrations and few-shot fine-tuning. However, little is studied about how effectively the general population can control and teach novel skills to robots using these general-purpose VLA models. We investigate these questions with a state-of-the-art VLA, and two widely…
 
-#### 42. [AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models](https://arxiv.org/abs/2612.01027)
+#### 43. [AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models](https://arxiv.org/abs/2612.01027)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
 - **日期：**发表 —；预印本首发 2026-12-01；收录月份 2026-12
