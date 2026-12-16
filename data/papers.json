@@ -2085,6 +2085,131 @@
     "my_notes": ""
   },
   {
+    "uid": "doi:10.1007/978-3-032-41624-7_10",
+    "title": "Hyco: A Formalism for Hybrid-Cooperative PDE Modelling",
+    "abstract": "",
+    "authors": [
+      "Lorenzo Liverani",
+      "Enrique Zuazua"
+    ],
+    "institutions": [
+      {
+        "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+        "country_code": "DE",
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "name": "Universidad de Deusto",
+        "country_code": "ES",
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "name": "Universidad Autónoma de Madrid",
+        "country_code": "ES",
+        "sources": [
+          "OpenAlex"
+        ]
+      }
+    ],
+    "affiliations": [
+      {
+        "author": "Lorenzo Liverani",
+        "institution": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+        "country_code": "DE",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Enrique Zuazua",
+        "institution": "Universidad de Deusto",
+        "country_code": "ES",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Enrique Zuazua",
+        "institution": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+        "country_code": "DE",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Enrique Zuazua",
+        "institution": "Universidad Autónoma de Madrid",
+        "country_code": "ES",
+        "source": "OpenAlex"
+      }
+    ],
+    "institution_countries": [
+      "DE",
+      "ES"
+    ],
+    "home_scope": "国外",
+    "venue": "Lecture notes in networks and systems",
+    "publication_status": "未知（元数据不足）",
+    "status_evidence": [
+      "当前来源没有提供足以判断发表状态的信息。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2027-02-02",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "10.1007/978-3-032-41624-7_10",
+    "work_type": "conference-paper",
+    "citation_count": 2,
+    "topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "search_topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "PDE"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "PDE、Neural Operators、谱方法与最优控制",
+        "role": "adjacent",
+        "weight": 0.8,
+        "query_term": "learning PDE dynamics"
+      },
+      {
+        "topic": "PDE、Neural Operators、谱方法与最优控制",
+        "role": "adjacent",
+        "weight": 0.8,
+        "query_term": "PDE-constrained optimal control"
+      }
+    ],
+    "source_names": [
+      "OpenAlex"
+    ],
+    "source_urls": [
+      "https://doi.org/10.1007/978-3-032-41624-7_10"
+    ],
+    "paper_url": "https://doi.org/10.1007/978-3-032-41624-7_10",
+    "open_access_url": "https://arxiv.org/pdf/2602.23859",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "OpenAlex",
+        "work_type": "conference-paper",
+        "venue": "Lecture notes in networks and systems",
+        "venue_type": "book series",
+        "date": "2027-02-02",
+        "doi": "10.1007/978-3-032-41624-7_10"
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
     "uid": "doi:10.1007/978-3-032-19919-5_20",
     "title": "A Neural Operator View on U-Nets for Inverse Imaging Problems",
     "abstract": "",
@@ -3163,6 +3288,116 @@
     "relevance_exclusion_reasons": [
       "标题/摘要未命中当前主题锚点"
     ]
+  },
+  {
+    "uid": "doi:10.1145/3861277.3861304",
+    "title": "Delay and Pressure aware Perception-aligned Reinforcement Learning-based Traffic Signal Control Optimization",
+    "abstract": "Rapid urbanization has intensified traffic congestion, making efficient traffic signal control (TSC) essential. Conventional fixed-time and model-based approaches have limited adaptability to dynamic traffic conditions, while reinforcement learning (RL)-based methods often rely on simulator specific observations, limiting their generalization to real-world environments. To address this challenge, we propose a perception-aligned RL framework that uses a pretrained vision-language model (VLM) to extract semantic representations from traffic observations. During RL training, simulator states are mapped into the same semantic space using a lightweight mapping module, enabling a consistent observation space without repeated VLM inference. A proximal policy optimization (PPO) agent then learns adaptive signal control under perception uncertainty. The proposed formulated problem jointly considers traffic delay, pressure, signal switching, and temporal delay variation, and is shown to be a combinatorial optimization problem. To improve robustness, stochastic environmental perturbations are introduced during training to emulate real-world perception uncertainty. The proposed perception-aligned RL-TSC training algorithm (PARL-TSCTA) and deployment algorithm (PARL-TSCDA) are applied for policy training and deployment, respectively. Experimental results demonstrate that the proposed approach outperforms baseline methods in terms of traffic efficiency, stability, and robustness under noisy perception.",
+    "authors": [
+      "Saurabh Kumar Mishra",
+      "Pushkar Kumar",
+      "Ajay Pratap"
+    ],
+    "institutions": [
+      {
+        "name": "Indian Institute of Technology BHU",
+        "country_code": "IN",
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "name": "Central University of South Bihar",
+        "country_code": "IN",
+        "sources": [
+          "OpenAlex"
+        ]
+      }
+    ],
+    "affiliations": [
+      {
+        "author": "Saurabh Kumar Mishra",
+        "institution": "Indian Institute of Technology BHU",
+        "country_code": "IN",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Pushkar Kumar",
+        "institution": "Central University of South Bihar",
+        "country_code": "IN",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Ajay Pratap",
+        "institution": "Indian Institute of Technology BHU",
+        "country_code": "IN",
+        "source": "OpenAlex"
+      }
+    ],
+    "institution_countries": [
+      "IN"
+    ],
+    "home_scope": "国外",
+    "venue": "International Conference on Distributed Computing and Networking (ICDCN)",
+    "publication_status": "已发表/有期刊或会议记录（建议核验）",
+    "status_evidence": [
+      "OpenAlex：conference 来源 International Conference on Distributed Computing and Networking (ICDCN)；日期 2027-01-03"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2027-01-03",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "10.1145/3861277.3861304",
+    "work_type": "conference-paper",
+    "citation_count": 0,
+    "topics": [
+      "Neural Combinatorial Optimization 与神经搜索",
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "search_topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "combinatorial optimization",
+      "language model",
+      "vision-language model",
+      "control"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）",
+        "role": "exploratory",
+        "weight": 0.5,
+        "query_term": "language model combinatorial optimization"
+      }
+    ],
+    "source_names": [
+      "OpenAlex"
+    ],
+    "source_urls": [
+      "https://doi.org/10.1145/3861277.3861304"
+    ],
+    "paper_url": "https://doi.org/10.1145/3861277.3861304",
+    "open_access_url": "https://doi.org/10.1145/3861277.3861304",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "OpenAlex",
+        "work_type": "conference-paper",
+        "venue": "International Conference on Distributed Computing and Networking (ICDCN)",
+        "venue_type": "conference",
+        "date": "2027-01-03",
+        "doi": "10.1145/3861277.3861304"
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "",
+    "reading_status": "未读",
+    "my_notes": ""
   },
   {
     "uid": "doi:10.1016/j.jspi.2026.106439",
@@ -9281,6 +9516,155 @@
     ]
   },
   {
+    "uid": "doi:10.1038/s44573-026-00051-9",
+    "title": "Credible oncology world models require action-conditioned dynamics and claim-matched evidence",
+    "abstract": "",
+    "authors": [
+      "Arturo Loaiza-Bonilla",
+      "Ron W. Alfa",
+      "Shivani Shukla",
+      "Daniel Bear"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "Scientific Reviews",
+    "publication_status": "已发表/有期刊或会议记录（建议核验）",
+    "status_evidence": [
+      "Crossref：journal-article；Scientific Reviews；日期 2026-12-16"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2026-12-16",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "10.1038/s44573-026-00051-9",
+    "work_type": "journal-article",
+    "citation_count": null,
+    "topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "search_topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "world model",
+      "world models",
+      "action-conditioned"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "World Models 与连续时间/潜变量动力学",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "action-conditioned world model"
+      }
+    ],
+    "source_names": [
+      "Crossref"
+    ],
+    "source_urls": [
+      "https://doi.org/10.1038/s44573-026-00051-9"
+    ],
+    "paper_url": "https://doi.org/10.1038/s44573-026-00051-9",
+    "open_access_url": "",
+    "is_open_access": null,
+    "status_signals": [
+      {
+        "source": "Crossref",
+        "work_type": "journal-article",
+        "venue": "Scientific Reviews",
+        "venue_type": "",
+        "date": "2026-12-16",
+        "doi": "10.1038/s44573-026-00051-9"
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.25117",
+    "title": "World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration",
+    "abstract": "Autonomous electric vehicles (AVs) offer zero dispatch delay for rapid critical load restoration during distribution outages. However, the dispatcher must operate under telemetry packet loss and delay while contending with reduced vehicle mobility from traffic signals darkened by outages and operational design domain (ODD) limits. We formulate AV dispatch on a coupled power, road, and fleet system as a partially observable Markov decision process (POMDP) and propose a world model planner grounded in network physics. A recurrent state-space model (RSSM) trained on logged episodes samples belief particles of the hidden system states from lossy telemetry. Candidate plans are scored across particles using a single step of network physics plus the continuation value from complete-information mixed-integer linear programming (MILP), while a trust region retains an expected-state MILP anchor unless most particles favor switching. On a coupled IEEE 33-bus and Sioux Falls testbed, the planner reduces weighted energy not served (wENS) by 52.9 kWh, or 14.7\\%, compared with rolling MILP on stale telemetry, outperforms learned filtering and recurrent multi-agent reinforcement learning (MARL), closes 56\\% of the gap to a complete-information oracle, and transfers to an IEEE 69-bus system without retuning. Further diagnostics confirm that physical plan scoring restores true decision rankings where purely neural value estimates rank nearly at random.",
+    "authors": [
+      "Taoyuan Yu",
+      "Kui Wang",
+      "Jian Zhong",
+      "Zongdian Li",
+      "Tao Yu",
+      "Chen Chen"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.25117",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "search_topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "world model",
+      "state-space model",
+      "state space model"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "eess.SY"
+    ],
+    "topic_matches": [
+      {
+        "topic": "World Models 与连续时间/潜变量动力学",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "OR: world models | action-conditioned world model | latent dynamics | continuous-time dynamics model | temporal frequency principle in world models | model-based reinforcement learning | ODE world model"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.25117"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.25117",
+    "open_access_url": "https://arxiv.org/pdf/2612.25117",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
     "uid": "doi:10.21203/rs.3.rs-11987467/v1",
     "title": "Rovibrational Two-Qubit Optimal Control in ¹⁴N¹⁶O with Neural- Network Layers",
     "abstract": "Abstract Rovibrational qubits in the open-shell molecule ¹⁴N¹⁶O support universal two-qubit gates under fields from multi-target optimal control theory, but these free-form fields are irregular and hard to synthesize. We recast control as neural-network optimization. A fourth-order Runge–Kutta propagation of a 20-level model is read as a deep residual network whose layers share the parameters of a smooth, multi-component field, and reverse-mode automatic differentiation gives the exact discrete-adjoint gradient. Carrier frequencies follow automatically from the dipole-coupling graph of the chosen states. We obtain 29 gates (16 basis-state transitions, four Bell, four Hadamard-type and five further superposition gates), each with a fidelity of at least 99.99% and a final leakage below 10⁻⁴, certified by re-propagation with a fourfold finer step. The strongest pulse lies about fifteen times below the ionization threshold. The method needs only a linear propagator and a parameterized drive, and may transfer to other quantum platforms.",
@@ -9367,6 +9751,316 @@
     ],
     "first_seen": "2026-12-16",
     "last_status_checked": "",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.24874",
+    "title": "Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors",
+    "abstract": "Joint-Embedding Predictive Architectures (JEPAs) learn latent world models, yet dense predictors and isotropic regularizers absorb arbitrary rotations, leaving physical factors entangled. Recovering one factor per coordinate therefore requires both the right subspace and basis. To fix the basis without adding parameters or raising linear predictive risk, we introduce a closed-form anisotropic predictor (AP-JEPA). Its loss provably splits into a rotation-invariant dense-predictor term that selects the subspace and a cross-talk term that aligns coordinates with factors of distinct timescales. However, nonlinear encoders can still fill this subspace with spurious features, such as squares of slow factors. We characterize when whitening and SIGReg prevent this and propose PairSIGReg to jointly regularize consecutive embeddings, recovering the factor subspace for any distinct timescale spectrum. Across six dynamical and image benchmarks, AP-JEPA with PairSIGReg raises average mean correlation coefficient (MCC) from $.636$ to $.778$ while achieving the highest linear readout ($R^2=.902$). Because cross-talk decouples from the subspace, minimizing it in closed form on frozen I-JEPA and V-JEPA preserves linear readout and lifts single-coordinate $R^2$ from~$.10$ to~$.81$. Finally, adding these terms to the LeWM world model improves both its native MCC and its goal-image planning success.",
+    "authors": [
+      "Carmen Wang",
+      "Xin Gao"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.24874",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "search_topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "world model",
+      "world models"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.LG"
+    ],
+    "topic_matches": [
+      {
+        "topic": "World Models 与连续时间/潜变量动力学",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "OR: world models | action-conditioned world model | latent dynamics | continuous-time dynamics model | temporal frequency principle in world models | model-based reinforcement learning | ODE world model"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.24874"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.24874",
+    "open_access_url": "https://arxiv.org/pdf/2612.24874",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.24777",
+    "title": "Predicting Semantic Latents for Robust and Efficient World-Action Models",
+    "abstract": "World-Action Models (WAMs) adapt pretrained video generative models for robot control by jointly predicting future pixels and actions. But pixel generation can be sensitive to nuisance factors such as lighting and appearance that are irrelevant to robot control. We argue that pixel generation is the right pre-training objective because it scales well and teaches models general priors about dynamics, but the wrong post-training objective because sensitivity to nuisance factors can reduce policy robustness. We introduce Semantic Latent Action Post-Training (SLAP), a pipeline for post-training video generation models to predict future semantic latents (e.g., encodings of future frames from a frozen DINO model) and actions. We explore design choices that enable post-training with limited robot data and real-time deployment on a robot. We design SLAP as an inverse dynamics model (IDM) that first regresses future semantic latents in a single forward pass, eliminating the need for expensive iterative video denoising during deployment. SLAP then conditions action denoising on the intermediate keys and values cached during semantic latent prediction. We further show that reading out features from intermediate layers of the video transformer and discarding the remaining layers improves both the accuracy and efficiency of action generation. On real-world manipulation tasks with 30 demonstrations per task, SLAP outperforms the vision-language-action model $π_{0.5}$, particularly under out-of-distribution perturbations. On LIBERO-Plus, a challenging out-of-distribution simulation benchmark, SLAP achieves near-state-of-the-art results, matching the performance of Flex-$π$ (joint) while running over twice as fast and using only 1/50 as much robot training data.",
+    "authors": [
+      "Yiming Gong",
+      "Peter Schaldenbrand",
+      "Sandeep Zachariah",
+      "Kaihua Chen",
+      "Tarasha Khurana",
+      "Deva Ramanan"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.24777",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "World Models 与连续时间/潜变量动力学",
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "search_topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "dynamics model",
+      "vision-language action",
+      "control"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.RO"
+    ],
+    "topic_matches": [
+      {
+        "topic": "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）",
+        "role": "exploratory",
+        "weight": 0.5,
+        "query_term": "OR: transformer world model | transformer dynamics model | transformer for planning | vision transformer world model | vision-language action model | vision-language model planning | language model for planning | language model for control | language model combinatorial optimization | transformer combinatorial optimization | diffusion model combinatorial optimization | graph neural network combinatorial optimization | transformer neural operator | foundation model for control | multimodal world model | planning with learned dynamics | planning in world models | model-based control with learned dynamics | action-conditioned predictive model | world models for optimization | dynamics-aware combinatorial optimization"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.24777"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.24777",
+    "open_access_url": "https://arxiv.org/pdf/2612.24777",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.23744",
+    "title": "Payoff-Lifted Physics-Informed Deep Operator Networks for Option Pricing under Jump-Diffusion and Stochastic-Volatility Models",
+    "abstract": "Can a unified physics-informed learning framework resolve payoff irregularities, capture nonlocal jump dynamics, and accurately price options across diverse market conditions? We propose a payoff-lifted physics-informed DeepONet (PI-DeepONet) that embeds analytical payoff structure into a parameter-conditioned solution operator. Rather than learning the entire pricing solution, it learns only the remaining correction from governing equations, without labelled solution data. The framework combines GELU activations, time-sliced trapezoidal quadrature, mixed-precision Adam, and on-device float64 L-BFGS optimization. Across six non-smooth benchmarks involving Merton, Kou, local-volatility, and nonlinear-volatility models, it achieves maximum errors of $1.8\\times10^{-9}$--$1.2\\times10^{-8}$, compared with $1.7\\times10^{-7}$ for a smooth benchmark. Greek mean squared errors remain below $10^{-12}$ on the non-smooth benchmarks and below $10^{-9}$ overall. Against a reproduced physics-informed neural network (PINN)~\\cite{bansal2026application} on identical GPU hardware, PI-DeepONet achieves up to $2.1\\times$ speedup with less than half the GPU memory consumption. For homogeneous pricing equations, a Black--Scholes lift reduces errors by factors of $8$--$31$, while parameter-conditioned operators enable millisecond-scale inference for unseen market regimes. Extending the framework to American puts under the Heston model using a European price lift and complementarity-based loss reduces pricing errors approximately sevenfold relative to a recent coupled-PINN approach. These results establish payoff-aware physics-informed operator learning as a promising framework for accurate, efficient, and reusable option pricing. Code and data: \\pideeprepo{}.",
+    "authors": [
+      "Alok Kumar",
+      "Biswanath Barman",
+      "Rajendra K. Ray"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.23744",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "search_topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "operator learning",
+      "physics-informed neural"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.LG",
+      "physics.flu-dyn"
+    ],
+    "topic_matches": [
+      {
+        "topic": "PDE、Neural Operators、谱方法与最优控制",
+        "role": "adjacent",
+        "weight": 0.8,
+        "query_term": "OR: neural operator | operator learning | PDE-driven world model | learning PDE dynamics | adaptive spectral method | neural spectral method | PDE-constrained optimal control | optimal control with neural operators"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.23744"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.23744",
+    "open_access_url": "https://arxiv.org/pdf/2612.23744",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.24283",
+    "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
+    "abstract": "Intelligent systems that operate in the real world, whether generating future predictions, executing embodied instructions, or interpreting complex visual scenes, share a common prerequisite: the ability to reason about when and why events occur. Despite this shared dependency, multimodal large language models (MLLMs), world models, and vision-language-action systems (VLAs) have historically been evaluated in isolation, with no unified framework for exposing their common limitations in temporal reasoning and event progression understanding. We introduce Orderbench, which identifies temporal ordering as a natural intersection across these model families and enables task-aligned evaluation under a shared event-centric data foundation. Orderbench adapts this foundation to each model family's strengths: frame ranking for MLLMs, task progress estimation for VLAs, and future-frame prediction for world models. The resulting benchmark contains 4,000 event sequences spanning the Daily Life and Robot domains. Extensive experiments show that even advanced models struggle substantially: in the two ordering-based protocols, the best performance remains below 40% accuracy, with gaps of approximately 10-20 percentage points between daily and robotic scenarios. We further investigate training-free contextual and reasoning strategies, together with supervised fine-tuning. The results show that structured context and explicit relational reasoning yield modest gains, while supervised adaptation more clearly improves complete-sequence recovery. We believe Orderbench will support future research on temporally robust and causally aware world models and embodied AI systems.",
+    "authors": [
+      "Wanfang Yang",
+      "Zechen Bai",
+      "Weiming Han",
+      "Zijian Zhang",
+      "Rui Yan",
+      "Fuwei Zhang",
+      "Min Li",
+      "Alex Jinpeng Wang"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.24283",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "World Models 与连续时间/潜变量动力学",
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "search_topics": [
+      "World Models 与连续时间/潜变量动力学",
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "world model",
+      "world models",
+      "language model",
+      "large language model",
+      "vision-language action",
+      "robotics"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.AI"
+    ],
+    "topic_matches": [
+      {
+        "topic": "World Models 与连续时间/潜变量动力学",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "OR: world models | action-conditioned world model | latent dynamics | continuous-time dynamics model | temporal frequency principle in world models | model-based reinforcement learning | ODE world model"
+      },
+      {
+        "topic": "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）",
+        "role": "exploratory",
+        "weight": 0.5,
+        "query_term": "OR: transformer world model | transformer dynamics model | transformer for planning | vision transformer world model | vision-language action model | vision-language model planning | language model for planning | language model for control | language model combinatorial optimization | transformer combinatorial optimization | diffusion model combinatorial optimization | graph neural network combinatorial optimization | transformer neural operator | foundation model for control | multimodal world model | planning with learned dynamics | planning in world models | model-based control with learned dynamics | action-conditioned predictive model | world models for optimization | dynamics-aware combinatorial optimization"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.24283"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.24283",
+    "open_access_url": "https://arxiv.org/pdf/2612.24283",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -9463,6 +10157,587 @@
     "my_notes": ""
   },
   {
+    "uid": "title:6a13c43e0b1b7b",
+    "title": "NLS: Native Local Search for Asymmetric Routing via Learned Guidance",
+    "abstract": "Many real-world routing settings are inherently asymmetric because travel cost depends on direction. However, high-quality local search solvers, most notably the Lin-Kernighan-Helsgaun (LKH) family, typically handle asymmetry through the Jonker-Volgenant transformation, which expands an $n$-node asymmetric instance into a $2n$-node symmetric one. The absence of a native asymmetric search framework has consequently limited most learning-guided local search research to symmetric Euclidean routing problems. We close this gap on the solver side by developing a native local search for constrained asymmetric routing that operates directly on the original $n$-node directed representation. Beyond the solver itself, we introduce a learning framework tailored to the information consumed by local search. First, row-column cross-entropy trains the model to rank expert tour edges highly among incoming and outgoing candidates, aligning the learning objective with the decisions made during the search. Second, a constraint-informative supervision pretest supports training set filtering by identifying candidate training sets whose expert tours provide meaningful supervision for learning constraint-aware guidance. To our knowledge, our method is among the first to integrate learned incoming and outgoing edge rankings into native $n$-node local search for constrained asymmetric routing. Across synthetic benchmarks and real-world instances, our learning-guided local search achieves consistent improvements over LKH's $α$-nearness candidate guidance on asymmetric routing problems.",
+    "authors": [
+      "Lejun Zhou",
+      "Yi Ju",
+      "Scott Jason Moura"
+    ],
+    "institutions": [
+      {
+        "name": "University of California, Berkeley",
+        "country_code": "US",
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "name": "Harvard University",
+        "country_code": "US",
+        "sources": [
+          "OpenAlex"
+        ]
+      }
+    ],
+    "affiliations": [
+      {
+        "author": "Lejun Zhou",
+        "institution": "University of California, Berkeley",
+        "country_code": "US",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Yi Ju",
+        "institution": "Harvard University",
+        "country_code": "US",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Yi Ju",
+        "institution": "University of California, Berkeley",
+        "country_code": "US",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Scott Jason Moura",
+        "institution": "University of California, Berkeley",
+        "country_code": "US",
+        "source": "OpenAlex"
+      }
+    ],
+    "institution_countries": [
+      "US"
+    ],
+    "home_scope": "国外",
+    "venue": "arXiv",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2026-12-15",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": 0,
+    "topics": [
+      "Neural Combinatorial Optimization 与神经搜索"
+    ],
+    "search_topics": [
+      "Neural Combinatorial Optimization 与神经搜索"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "routing problem"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "Neural Combinatorial Optimization 与神经搜索",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "autoregressive combinatorial optimization"
+      }
+    ],
+    "source_names": [
+      "OpenAlex"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.23542"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.23542",
+    "open_access_url": "https://arxiv.org/pdf/2612.23542",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "OpenAlex",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "venue_type": "repository",
+        "date": "2026-12-15",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.24638",
+    "title": "Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control",
+    "abstract": "Human-like path-conditioned humanoid locomotion presents two challenges. Local path commands underspecify whole-body coordination, and closed-loop policy adaptation can degrade motion priors learned from human demonstrations. We propose a three-stage framework that transfers human locomotion priors to path-conditioned whole-body control. First, a state-conditioned motion encoder and an auxiliary reconstruction objective learn a control-oriented representation that retains whole-body motion information. Second, cross-condition latent distillation transfers this representation to a path encoder. Third, differentiable world-model gradients jointly optimize the path encoder and action decoder on student-visited states, while teacher-student alignment on both offline and online state distributions helps preserve the learned motion prior. We further introduce bounded path augmentation derived from execution residuals to improve robustness to command perturbations. On 100 paired simulation trajectories, closed-loop optimization reduces planar velocity and whole-body position errors by approximately 49% and 58%, respectively, compared with offline distillation. The resulting policy supports multidirectional locomotion and continuous gait transitions without an online motion generator or explicit whole-body references. We deploy the policy on a 29-DoF A3 humanoid at 50 Hz with a mean onboard inference time of 2.286 ms.",
+    "authors": [
+      "Hang Zhou",
+      "Zhenqi Wei",
+      "Peiwen Lin",
+      "Chuang Wang"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.24638",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "search_topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "world model"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.RO"
+    ],
+    "topic_matches": [
+      {
+        "topic": "World Models 与连续时间/潜变量动力学",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "OR: world models | action-conditioned world model | latent dynamics | continuous-time dynamics model | temporal frequency principle in world models | model-based reinforcement learning | ODE world model"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.24638"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.24638",
+    "open_access_url": "https://arxiv.org/pdf/2612.24638",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.24933",
+    "title": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling",
+    "abstract": "Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied understanding, world prediction, and action prediction. By jointly modeling task semantics, visual dynamics, and shared task-space actions, HWM-0 learns from over 100,000 hours of human, robot, and simulated experience. A single checkpoint achieves competitive performance across five robot benchmarks without benchmark-specific post-training. Scaling egocentric experience improves action prediction and closed-loop robot execution. HWM-0 achieves leading performance across multiple robot benchmarks and demonstrates strong instruction following in understanding, prediction, and execution. Real-world experiments further demonstrate generalist manipulation, dexterous adaptation, and agent-guided execution. These results support unified world modeling as a scalable foundation for robot learning.",
+    "authors": [
+      "Xinjiang Wang",
+      "Xia Chen",
+      "Zhihao Sun",
+      "Taojun Ding",
+      "Wenhao Hu",
+      "Tingyang Xiao",
+      "Wei Feng",
+      "Yuhan Guo",
+      "Haoyi Jiang",
+      "Yu Zhong",
+      "Wenkang Hu",
+      "Jiawei Li",
+      "Yiwei Jin",
+      "Sicheng Yu",
+      "Mengao Zhao",
+      "Ziang Li",
+      "Chaodong Huang",
+      "Hongyu Xie",
+      "Xinjie Wang",
+      "Sen Wang",
+      "Mengchen Ma",
+      "Zihao Chen",
+      "Zhengmao Sun",
+      "Kun Wu",
+      "Haoran Wang",
+      "Jinchuan Zhang",
+      "Wei Xu",
+      "Ruigang Yang",
+      "Liu Liu",
+      "Zhizhong Su"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.24933",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "search_topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "world model"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.RO"
+    ],
+    "topic_matches": [
+      {
+        "topic": "World Models 与连续时间/潜变量动力学",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "OR: world models | action-conditioned world model | latent dynamics | continuous-time dynamics model | temporal frequency principle in world models | model-based reinforcement learning | ODE world model"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.24933"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.24933",
+    "open_access_url": "https://arxiv.org/pdf/2612.24933",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.23479",
+    "title": "GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance",
+    "abstract": "Helping a person hold a heavy load changes standard robot safety. Unlike tabletop tasks where idling is safe, pausing under a suspended battery tray or engine shield drops the part onto the human worker, while early motion pinches hands. Because people look at a fastener before reaching, wearable eye gaze signals when to brace and which arms must wait. We introduce GazeSafe, a physics-based benchmark for gaze-guided multi-arm safety across seven industrial workspaces (two to four arms, 5 to 34 kilogram loads) with 7,000 training demonstrations, 700 unseen trials, perturbations, and camera controls. Across eleven learned policies, wearable eye gaze improves Safe Success on every policy with little speed cost, while fixed head cameras match gaze-free baselines and task-only Success Rate misses many safety failures. Even with 1,000 demonstrations, multi-stage Safe Success stays low, larger vision-language-action models and online reinforcement learning trail top action-chunking and multi-arm policies, three- and four-arm scaling fails from lost load support and wrong arm choice, and most policies remain too slow for real-time closed-loop control.",
+    "authors": [
+      "Trong-Thang Pham",
+      "Phu Loc Nguyen",
+      "Hao Vo",
+      "Ngo Xuan Cuong",
+      "Anh Nguyen",
+      "Hien Van Nguyen",
+      "Ngan Le"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.23479",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "search_topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "vision-language action",
+      "control"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.RO"
+    ],
+    "topic_matches": [
+      {
+        "topic": "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）",
+        "role": "exploratory",
+        "weight": 0.5,
+        "query_term": "OR: transformer world model | transformer dynamics model | transformer for planning | vision transformer world model | vision-language action model | vision-language model planning | language model for planning | language model for control | language model combinatorial optimization | transformer combinatorial optimization | diffusion model combinatorial optimization | graph neural network combinatorial optimization | transformer neural operator | foundation model for control | multimodal world model | planning with learned dynamics | planning in world models | model-based control with learned dynamics | action-conditioned predictive model | world models for optimization | dynamics-aware combinatorial optimization"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.23479"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.23479",
+    "open_access_url": "https://arxiv.org/pdf/2612.23479",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.24987",
+    "title": "Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models",
+    "abstract": "Conventional atomistic simulations repeatedly \"open the box\": each femtosecond projects matter onto real-space coordinates, rebuilds graphs, and recomputes ground-state electrons or static descriptors. Here we evolve matter continuously in symmetry- and conservation-preserving latent manifolds, decoding coordinates, densities, bands, or vortices only on demand. At the electronic core, variational self-consistent electro-atomic descriptors minimize a strictly convex $O(3)$-equivariant multipole energy at inference--enforcing Hellmann-Feynman forces, Sternheimer adjoints, and phonon-softening Hessians--while a supply-demand loss prevents polar rank collapse. On deformed megabar hydrides, test-time relaxation cuts deformation-density error nearly fourfold (to $0.55\\%$) and lowers fixed-density near-Fermi band error from 52 to 8 meV. Across four regimes, device-resident adiabatic dynamics on $C^2$-blended charts removes switching jumps and accelerates crystal MD by 53--60$\\times$; electronic-bath coupling conserves non-adiabatic energy to 0.02 meV/atom and matches the ultrafast electron-diffraction plateau in laser-heated fcc Al; one-pass bidirectional inference proposes ion-migration and catalytic paths with 13--50$\\times$ fewer force calls than climbing-image NEB; and a $U(1)$ complex-symplectic field models superfluid $^4$He, conserving particle number to machine precision, recovering the roton minimum without dispersion labels, accelerating 3D dynamics by 68$\\times$, and capturing Ag dopants in quantized vortex cores. Decoupling symmetry-preserving evolution representations from on-demand real-space observation--while pairing internal invariants with external readouts to pinpoint physical boundaries--establishes a general blueprint for microscopic world models across condensed matter, chemical kinetics, and quantum fluids.",
+    "authors": [
+      "Xin Chen"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.24987",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "search_topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "world model",
+      "world models"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "physics.comp-ph",
+      "cond-mat.mtrl-sci",
+      "cond-mat.supr-con"
+    ],
+    "topic_matches": [
+      {
+        "topic": "World Models 与连续时间/潜变量动力学",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "OR: world models | action-conditioned world model | latent dynamics | continuous-time dynamics model | temporal frequency principle in world models | model-based reinforcement learning | ODE world model"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.24987"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.24987",
+    "open_access_url": "https://arxiv.org/pdf/2612.24987",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.24422",
+    "title": "CoFa-Plan: Compact Factorized World Models for Generative Visual Planning",
+    "abstract": "Visual goal-conditioned planning depends on the state used for subsequent prediction and action construction. We present CoFa-Plan, a factorized world model and generative planner that carries physical corrections and predicted action consequences into subsequent computation. Training uses physical labels for configuration, dynamics, and relations. At deployment,the planner uses RGB observations, a goal image, and executed actions. Correction writeback retains jointly adjusted configuration, relations, and dynamics offsets in the recurrent state. Predicted-state decoding constructs each action chunk from the preceding chunk's predicted arrival state toward the next generated waypoint. We derive a weighted error decomposition for physical projection and test writeback under both training and rollout interventions. On shared Reacher paths, decoding each action chunk from its predicted arrival state raised selected-candidate success from 70% to 96% across two additional planner initializations. The compact system achieves 98.43% mean success across four environments and three independent training runs with approximately 6.6 million deployed parameters. On 250 long-horizon Cube-double tasks, the Large configuration achieves 81.2% success with a 53.22ms median end-to-end latency of a warmed first planning call.",
+    "authors": [
+      "Yilun Wu",
+      "Yunjian Zhang",
+      "Aobo Li",
+      "Mu-Jiang-Shan Wang",
+      "Mikael Gidlund",
+      "Hong-Yu An"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.24422",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "search_topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "world model",
+      "world models"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.LG"
+    ],
+    "topic_matches": [
+      {
+        "topic": "World Models 与连续时间/潜变量动力学",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "OR: world models | action-conditioned world model | latent dynamics | continuous-time dynamics model | temporal frequency principle in world models | model-based reinforcement learning | ODE world model"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.24422"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.24422",
+    "open_access_url": "https://arxiv.org/pdf/2612.24422",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.24864",
+    "title": "Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors",
+    "abstract": "Vision-language-action models (VLAs) have become remarkably capable at visually guided manipulation, yet they still struggle with contact-rich tasks such as insertion and pressing, which depend on how hard the robot presses as well as where it moves. The usual remedy is to add force/torque sensors or tactile skins and feed their readings to the policy, adding cost and hardware. We argue that the force is already in the demonstrations. On a compliant arm, pressing means commanding a position the arm cannot reach, so the demonstrations record a small contact offset between the commanded and the reached position. We present ExTra (External-Torque Residual Adaptation), which uses this offset to decouple motion from contact: a VLA trained on reached positions predicts where to move from images and language, and a lightweight residual predicts the contact offset from external joint torque, estimated from the robot's own joint motion and motor effort. ExTra needs no force sensors, few demonstrations, and no change to the VLA architecture. On four real-robot contact-rich tasks, it more than doubles the success rate of $π_{0.5}$, from 40% to 85%, improves all three VLAs we tested, and carries over to a second robot with a different compliant controller.",
+    "authors": [
+      "Wenrui Xie",
+      "Ziyu Wan",
+      "Jialong Li",
+      "Davide Tateo",
+      "Maj Stenmark",
+      "Lin Zhao",
+      "Volker Krueger"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.24864",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "search_topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "vision-language action",
+      "control"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.RO"
+    ],
+    "topic_matches": [
+      {
+        "topic": "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）",
+        "role": "exploratory",
+        "weight": 0.5,
+        "query_term": "OR: transformer world model | transformer dynamics model | transformer for planning | vision transformer world model | vision-language action model | vision-language model planning | language model for planning | language model for control | language model combinatorial optimization | transformer combinatorial optimization | diffusion model combinatorial optimization | graph neural network combinatorial optimization | transformer neural operator | foundation model for control | multimodal world model | planning with learned dynamics | planning in world models | model-based control with learned dynamics | action-conditioned predictive model | world models for optimization | dynamics-aware combinatorial optimization"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.24864"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.24864",
+    "open_access_url": "https://arxiv.org/pdf/2612.24864",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
     "uid": "doi:10.5281/zenodo.18413682",
     "title": "CREATIVE LEADERSHIP AS A COGNITIVE-SOCIAL BUFFER AGAINST RUMINATION AND ORGANIZATIONAL ANOMIE: THE FULL MEDIATION ROLE OF EMOTIONAL INTELLIGENCE AND EMOTIONAL CAPACITY",
     "abstract": "Purpose – This study aims to investigate the full mediation effect of Creative Leadership (CL) in the relationship between employee Emotional Capacities (Emotional Contagion (EC), Emotional Intelligence (EI), and Emotion Regulation (ER)) and two critical forms of psychological strain: Rumination (R) and organizational Anomie (A). The research addresses the gap in understanding the specific psychological mechanism through which positive leadership prevents both individual cognitive dwelling and systemic organizational malaise. Design/methodology/approach – A quantitative, cross-sectional research design was employed using a structured, self-administered survey. Data were collected from $N=350$ working professionals. Hypotheses were tested using Structural Equation Modeling (SEM), with analysis conducted using SPSS and LISREL. Findings – The proposed structural model achieved an outstanding fit (RMSEA = 0.003). Emotional Contagion (beta = 1.42) was confirmed as the strongest positive predictor of perceived Creative Leadership. Crucially, CL acts as a significant negative buffer against both Anomie (beta = -0.34) and Rumination (beta = -0.29). The results confirmed that CL fully mediates the relationship between employee emotional capacities and strain outcomes. Research limitations/implications – The study's main limitation is its cross-sectional design, which restricts definitive causal inference. Practically, the findings imply that organizations should integrate emotional resonance into CL training to leverage the strong predictive power of Emotional Contagion. Future work should utilize longitudinal designs or test moderators to confirm the causal sequence and explore contextual variations. Originality/value – This paper provides a novel, empirically-validated framework quantifying CL’s role as a cognitive-social buffer against both individual (R) and organizational (A) strain. It uniquely establishes the paramount role of Emotional Contagion as the primary antecedent for effective Creative Leadership perception, refining leadership theory.",
@@ -9534,6 +10809,383 @@
     "relevance_exclusion_reasons": [
       "标题/摘要未命中当前主题锚点"
     ]
+  },
+  {
+    "uid": "arxiv:2612.24835",
+    "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+    "abstract": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. The generation tower regresses continuous 3D hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. Across ARCTIC, HOT3D, and EgoStandard, Anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation RPE with lightweight KLT bundle adjustment). We introduce AnnealBench (49 egocentric manipulation clips), where Anneal scores 69.33 overall (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with top 0.820 transition precision). Scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.",
+    "authors": [
+      "Pingxin Ku",
+      "Runze Lv",
+      "Siyuan Chen",
+      "Jiahong Zhang",
+      "Irvine Lu",
+      "Xinlei Yi"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.24835",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "search_topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "world model"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "topic_matches": [
+      {
+        "topic": "World Models 与连续时间/潜变量动力学",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "OR: world models | action-conditioned world model | latent dynamics | continuous-time dynamics model | temporal frequency principle in world models | model-based reinforcement learning | ODE world model"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.24835"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.24835",
+    "open_access_url": "https://arxiv.org/pdf/2612.24835",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.24279",
+    "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+    "abstract": "Autonomous driving is multimodal, and modern end-to-end planners, including vision-language-action (VLA) models that write plans as text, output trajectory distributions; yet a vehicle executes one plan, so the core problem is extracting the best one. Pointwise averaging is the natural start: the mean minimizes expected squared error, and averaging across diverse models cancels errors that extra samples from one model cannot. When samples split into distinct maneuvers, such as turning left or right, however, the mean is an unsafe compromise. A coding agent with tools judges such scenes well but writes slower, less human-like plans than the VLAs, so we average VLA samples within a mode and let the agent choose across modes: we pool 64 samples from each of five diverse VLA models, and where the mean is far from every sample, the agent investigates the scene via tool calls to pick one maneuver. This lifts test planning from 0.7845 (greedy) to 0.8292; with expanded VQA training (0.8373), our entry ranks 1st at 0.8312.",
+    "authors": [
+      "Weicheng Zheng",
+      "Qiao Sun",
+      "Bin Zhang",
+      "Baoyun Wang",
+      "Wenbo Wang",
+      "Fei Su",
+      "Yin Zhou",
+      "Hang Zhao"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.24279",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "search_topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "vision-language action",
+      "planning"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "topic_matches": [
+      {
+        "topic": "World Models 与连续时间/潜变量动力学",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "OR: world models | action-conditioned world model | latent dynamics | continuous-time dynamics model | temporal frequency principle in world models | model-based reinforcement learning | ODE world model"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.24279"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.24279",
+    "open_access_url": "https://arxiv.org/pdf/2612.24279",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.24276",
+    "title": "Action as anchor: Constructing global structure through closed loops from the inside-out",
+    "abstract": "Without an external reference frame, an individual receives only local sensations and its own movements, yet has to form a consistent account of the world while bringing internal modules into agreement. Rather than inferring preset external variables from sensory features, we propose an inside-out paradigm that anchors sensation onto self-generated action. When sensory change conforms to the composition law of action, action can explain sensation, and meeting this condition rests on loop matching: a recurring sensation forms a sensory loop; if the accumulated actions also return to their origin, the sensory and action loops correspond one-to-one to form a unified explanation, whereas if the sensation recurs before the actions return, this discrepancy indicates symmetries in body--environment interaction. Formalizing this principle yields an action-group code in which any starting point serves equally well as reference, a local energy that measures disagreement across transitions, and online relaxation dynamics that bring neighboring estimates into mutual agreement while automatically merging states indistinguishable under interaction. Compared experimentally with outside-in world models, action anchoring composes untraveled routes and aligns modules through group structure, adapts rapidly by re-anchoring new sensations onto unchanged action laws, and represents objects through interaction symmetries to prune futile moves in search.",
+    "authors": [
+      "Siyi Lyu",
+      "Feng Yan"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.24276",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "search_topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "world model",
+      "world models"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.AI"
+    ],
+    "topic_matches": [
+      {
+        "topic": "World Models 与连续时间/潜变量动力学",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "OR: world models | action-conditioned world model | latent dynamics | continuous-time dynamics model | temporal frequency principle in world models | model-based reinforcement learning | ODE world model"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.24276"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.24276",
+    "open_access_url": "https://arxiv.org/pdf/2612.24276",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.24203",
+    "title": "AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity",
+    "abstract": "Uncertainty in Language Model (LM) answers is commonly decomposed into aleatoric uncertainty, arising from ambiguity in the question, and epistemic uncertainty, arising from missing model knowledge. Evaluating such decompositions requires a benchmark on which the two sources can be measured separately. Existing ambiguous-question datasets do not allow this: at best, they provide ground truth for ambiguity, and they lack an independent measure of knowledge difficulty for each clarification, so a method's aleatoric and epistemic estimates cannot be checked against separate references. We introduce Ambiguity and Uncertainty Benchmarking Wiki (AUB-Wiki), a benchmark of referentially ambiguous questions generated deterministically from Wikidata without any language model in the loop. Each question is paired with the complete set of clarifications implied by the knowledge graph, and each clarification has a verified answer and a model-independent coverage score. Most questions also have a matched unambiguous control. The number of clarifications and their coverage form two near-independent axes of ambiguity and knowledge difficulty. We use AUB-Wiki to benchmark uncertainty quantification and uncertainty decomposition methods across several open-weight language models, evaluating whether they attribute uncertainty to ambiguity or to incomplete knowledge. The benchmark and generation pipeline are released to support controlled evaluation of uncertainty decomposition.",
+    "authors": [
+      "Azza Jenane",
+      "Nassim Walha",
+      "Florian Buettner"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-15",
+    "preprint_updated_date": "2026-12-15",
+    "arxiv_id": "2612.24203",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "search_topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "language model",
+      "control"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "topic_matches": [
+      {
+        "topic": "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）",
+        "role": "exploratory",
+        "weight": 0.5,
+        "query_term": "OR: transformer world model | transformer dynamics model | transformer for planning | vision transformer world model | vision-language action model | vision-language model planning | language model for planning | language model for control | language model combinatorial optimization | transformer combinatorial optimization | diffusion model combinatorial optimization | graph neural network combinatorial optimization | transformer neural operator | foundation model for control | multimodal world model | planning with learned dynamics | planning in world models | model-based control with learned dynamics | action-conditioned predictive model | world models for optimization | dynamics-aware combinatorial optimization"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.24203"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.24203",
+    "open_access_url": "https://arxiv.org/pdf/2612.24203",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.23105",
+    "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+    "abstract": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA? Existing work shows that added text can help, but bundles text cues, phrasings, and training recipes together without isolating what actually matters. To uncover the properties of context conditioning in VLAs, we decompose context into four levels (perception, knowledge, memory, and prediction) and vary one factor at a time across six VLA families and three benchmarks through controlled experiments. Across the tested settings, we find that (1) visible details fail and only unobserved information helps when trained in, (2) VLAs encode useless text anyway, with layer-wise probing showing even zero-gain text carried into action prediction, (3) redundant context is not free, as longer rewrites and alternative formats add no consistent gain, yet success can still drop by up to 91 points when it is removed, and (4) in our main comparison on seven RoboMME tasks, training VLAs on full outputs from 9B and 27B planners improves success by 15 to 35 points over instruction only. When only the current subgoal is passed, VLAs trained on ground-truth subgoals also benefit from both planners. These findings suggest passing concise, action-relevant information the policy cannot see or infer and matching training to the context provided at deployment.",
+    "authors": [
+      "Shuai Liu",
+      "Jiawei Gu",
+      "Li Siyao",
+      "Lingdong Kong",
+      "Jingkang Yang",
+      "Ziwei Liu"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-14",
+    "preprint_updated_date": "2026-12-14",
+    "arxiv_id": "2612.23105",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "search_topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "language model",
+      "vision-language model",
+      "vision-language action",
+      "control",
+      "robotics"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "topic_matches": [
+      {
+        "topic": "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）",
+        "role": "exploratory",
+        "weight": 0.5,
+        "query_term": "OR: transformer world model | transformer dynamics model | transformer for planning | vision transformer world model | vision-language action model | vision-language model planning | language model for planning | language model for control | language model combinatorial optimization | transformer combinatorial optimization | diffusion model combinatorial optimization | graph neural network combinatorial optimization | transformer neural operator | foundation model for control | multimodal world model | planning with learned dynamics | planning in world models | model-based control with learned dynamics | action-conditioned predictive model | world models for optimization | dynamics-aware combinatorial optimization"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.23105"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.23105",
+    "open_access_url": "https://arxiv.org/pdf/2612.23105",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
   },
   {
     "uid": "arxiv:2612.21649",
@@ -10280,6 +11932,79 @@
     ],
     "paper_url": "https://arxiv.org/abs/2612.22806",
     "open_access_url": "https://arxiv.org/pdf/2612.22806",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "arXiv",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "journal_ref": "",
+        "doi": ""
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "2026-12-16",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "arxiv:2612.23320",
+    "title": "Online Automatic Preconditioning for Physics-Informed Training of Neural Operators",
+    "abstract": "Neural operators learn the solution maps of parametric partial differential equations (PDEs), and their training relies on solver data for supervision. Purely physics-informed, i.e., label-free, training minimizes the residual of the discretized PDE instead, and one of its major bottlenecks is the ill-conditioning of this loss, under which a small residual is not a small error. Manually designed preconditioners remove this bottleneck for certain PDEs, but they face two challenges: (1) each design is specific to one PDE, and (2) even for a known PDE, a fixed preconditioner cannot follow conditioning that changes with the state. In this paper, we propose an online automatic preconditioning method in which a two-level preconditioner is learned jointly with the neural operator. Unlike offline training approaches, it does not rely on the generalization of a trained neural network to new PDE instances. It is therefore agnostic to the PDE, and it adjusts to state-dependent conditioning without an iterative solver inside the training loop. We demonstrate the method on five PDEs: the Helmholtz, nonlinear diffusion, Burgers, Allen--Cahn and steady Navier--Stokes equations. The learned preconditioner substantially improves label-free training. (1) Where a manually designed preconditioner is available, the learned one performs comparably. (2) Where no cheap one exists, it brings label-free training to the accuracy of supervised training. (3) It also lets label-free training truly exploit its unlimited training data, so that on some PDEs it even outperforms supervised training. Overall, this work provides an initial exploration of general-purpose, problem-agnostic and automatic preconditioners for the physics-informed training of neural operators.",
+    "authors": [
+      "Chang He",
+      "Shancong Mou"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "",
+    "preprint_date": "2026-12-14",
+    "preprint_updated_date": "2026-12-14",
+    "arxiv_id": "2612.23320",
+    "doi": "",
+    "work_type": "preprint",
+    "citation_count": null,
+    "topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "search_topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "neural operator",
+      "partial differential equation",
+      "PDE"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [
+      "math.OC",
+      "cs.LG"
+    ],
+    "topic_matches": [
+      {
+        "topic": "PDE、Neural Operators、谱方法与最优控制",
+        "role": "adjacent",
+        "weight": 0.8,
+        "query_term": "OR: neural operator | operator learning | PDE-driven world model | learning PDE dynamics | adaptive spectral method | neural spectral method | PDE-constrained optimal control | optimal control with neural operators"
+      }
+    ],
+    "source_names": [
+      "arXiv"
+    ],
+    "source_urls": [
+      "https://arxiv.org/abs/2612.23320"
+    ],
+    "paper_url": "https://arxiv.org/abs/2612.23320",
+    "open_access_url": "https://arxiv.org/pdf/2612.23320",
     "is_open_access": true,
     "status_signals": [
       {
@@ -20934,7 +22659,8 @@
     "title": "A Machine-Checked Proof of White-Box/Black-Box Equivalence for PDE Solvers—The Three-Layer Algebraic World Model Framework in Lean 4: Convection, Heat, Burgers and Fisher Equations",
     "abstract": "This paper upgrades the engineering claim that “a white-box finite-difference solver is equivalent to its black-box neural-network encapsulation” from “the two agree on a handful of inputs under torch.allclose” to theorems checked by the Lean 4 kernel. We first set out the verification framework itself as normative content (Section 8: the behavioural, structural and formal layers, and five verification requirements), then, following the treatment of FTCS and dense layers in our earlier work on the heat equation [1, 2], work through the three equation classes the framework puts forward: upwinding versus a fixed Conv1d kernel for convection, central differences plus a pointwise nonlinearity for Burgers, and a diffusion term plus a reaction term for Fisher, with the one-dimensional heat equation as the baseline. The technical route is still “executable object — structural reduction — formal proof”: the state space is Fin (n+2) → ℝ, so that the boundary is part of the type rather than a run-time if convention; the white box calls only prev/next (take a neighbouring point) and the black box calls only convStep (a matrix multiply), and the two sides share no intermediate definition. All equivalences reduce to ten local equations in the Gate layer and three structural lemmas: the kernel (−1/2h, 0, 1/2h) convolves to the central difference, the kernel (1/h², −2/h², 1/h²) convolves to the second difference, and the transpose of a convolution matrix is convolution with the flipped kernel. On this basis we obtain six groups of results: (1) single-step equivalence, for every state and every parameter; (2) multi-step equivalence, k steps being the k-th power of the kernel matrix (linear schemes) or the k-fold composite of the transition function (semi-linear schemes); (3) a discrete maximum principle for explicit stability, i.e. the CFL conditions 0 ≤ C ≤ 1 and 0 ≤ r ≤ 1/2 proved as checkable inequalities; (4) equivalence of backpropagation, namely the adjoint identity and its specialisations — gradient agreement; (5) differentiability of the layer with respect to physical parameters, with closed-form derivatives independent of the parameter (the second derivative vanishing identically); (6) boundaries generalised from zero padding to periodic and Neumann: the periodic case only replaces the Gate-layer shift matrix, and (shlC)ᵀ = shrC keeps “backward = flipped-kernel convolution” intact, whereas the Neumann mirror matrix is not self-adjoint and its transpose moves the wrap term to (1, 0) instead of (n+1, n) — a difference we prove as a theorem, showing that “flipped kernel” cannot be used indiscriminately for every boundary. Item (4) yields an easily overlooked structural fact: masks and convolutions do not commute, so the adjoint of the heat layer is Kᵀ(Mg) rather than M(Kᵀg) — exactly the kind of defect that is invisible to a forward-only comparison and shows up only in the backward pass, and which here becomes an equation the kernel can reject. We also provide 84 executable cross-checks (two-dimensional ones included) as corroborating evidence. Everything is formalised in 12 modules plus a root module, 175 theorems/lemmas and 94 definitions, with zero sorry, zero native_decide, and a clean local build in 85.0 s.",
     "authors": [
-      "Tong Haibin"
+      "Tong Haibin",
+      "Haibin Tong"
     ],
     "institutions": [],
     "affiliations": [],
@@ -20979,9 +22705,10 @@
       "Crossref"
     ],
     "source_urls": [
-      "https://doi.org/10.20944/preprints202612.0587.v1"
+      "https://doi.org/10.20944/preprints202612.0587.v1",
+      "https://doi.org/10.20944/preprints202612.0587.v2"
     ],
-    "paper_url": "https://doi.org/10.20944/preprints202612.0587.v1",
+    "paper_url": "https://doi.org/10.20944/preprints202612.0587.v2",
     "open_access_url": "",
     "is_open_access": null,
     "status_signals": [
@@ -20992,6 +22719,14 @@
         "venue_type": "",
         "date": "2026-12-07",
         "doi": "10.20944/preprints202612.0587.v1"
+      },
+      {
+        "source": "Crossref",
+        "work_type": "posted-content",
+        "venue": "",
+        "venue_type": "",
+        "date": "2026-12-16",
+        "doi": "10.20944/preprints202612.0587.v2"
       }
     ],
     "first_seen": "2026-12-08",
@@ -30556,6 +32291,80 @@
     "relevance_exclusion_reasons": []
   },
   {
+    "uid": "doi:10.1016/j.jval.2026.09.2261",
+    "title": "MSR43 CAN A LARGE LANGUAGE MODEL QUALITY CONTROL A HEALTH-ECONOMIC MODEL? RELIABILITY AND FAILURE MODES OF A LARGE LANGUAGE MODEL AS A QUALITY-CONTROL REVIEWER OF HEALTH-ECONOMIC MODELS",
+    "abstract": "",
+    "authors": [
+      "Daniel Ribes",
+      "Agota Szende",
+      "Frank Cinfio",
+      "Alasdair D. Henry",
+      "Marko Zivkovic"
+    ],
+    "institutions": [],
+    "affiliations": [],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "Value in Health",
+    "publication_status": "已发表/有期刊或会议记录（建议核验）",
+    "status_evidence": [
+      "Crossref：journal-article；Value in Health；日期 2026-12-01"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2026-12-01",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "10.1016/j.jval.2026.09.2261",
+    "work_type": "journal-article",
+    "citation_count": null,
+    "topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "search_topics": [
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "language model",
+      "large language model",
+      "control"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）",
+        "role": "exploratory",
+        "weight": 0.5,
+        "query_term": "language model for control"
+      }
+    ],
+    "source_names": [
+      "Crossref"
+    ],
+    "source_urls": [
+      "https://doi.org/10.1016/j.jval.2026.09.2261"
+    ],
+    "paper_url": "https://doi.org/10.1016/j.jval.2026.09.2261",
+    "open_access_url": "",
+    "is_open_access": null,
+    "status_signals": [
+      {
+        "source": "Crossref",
+        "work_type": "journal-article",
+        "venue": "Value in Health",
+        "venue_type": "",
+        "date": "2026-12-01",
+        "doi": "10.1016/j.jval.2026.09.2261"
+      }
+    ],
+    "first_seen": "2026-12-16",
+    "last_status_checked": "",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
     "uid": "doi:10.1016/j.neunet.2026.109269",
     "title": "LLM-Driven Regime-Adaptive strategy synthesis for Polymorphic Network routing",
     "abstract": "",
@@ -32817,7 +34626,11 @@
       "Abdallah Bensayah",
       "Hadjira Benzair",
       "Tahar Boudjedaa",
-      "Mahmoud Merad"
+      "Mahmoud Merad",
+      "A Bensayah",
+      "H Benzair",
+      "T Boudjedaa",
+      "M Merad"
     ],
     "institutions": [
       {
@@ -32843,6 +34656,27 @@
       },
       {
         "name": "Oum El Bouaghi University Faculty of Exact Sciences and Natural and Life Sciences",
+        "country_code": "",
+        "sources": [
+          "Crossref"
+        ]
+      },
+      {
+        "name": "Kasdi Merbah University",
+        "country_code": "",
+        "sources": [
+          "Crossref"
+        ]
+      },
+      {
+        "name": "University of Jijel",
+        "country_code": "",
+        "sources": [
+          "Crossref"
+        ]
+      },
+      {
+        "name": "University of Oum el Bouaghi",
         "country_code": "",
         "sources": [
           "Crossref"
@@ -32873,6 +34707,30 @@
         "institution": "Oum El Bouaghi University Faculty of Exact Sciences and Natural and Life Sciences",
         "country_code": "",
         "source": "Crossref"
+      },
+      {
+        "author": "A Bensayah",
+        "institution": "Kasdi Merbah University",
+        "country_code": "",
+        "source": "Crossref"
+      },
+      {
+        "author": "H Benzair",
+        "institution": "Kasdi Merbah University",
+        "country_code": "",
+        "source": "Crossref"
+      },
+      {
+        "author": "T Boudjedaa",
+        "institution": "University of Jijel",
+        "country_code": "",
+        "source": "Crossref"
+      },
+      {
+        "author": "M Merad",
+        "institution": "University of Oum el Bouaghi",
+        "country_code": "",
+        "source": "Crossref"
       }
     ],
     "institution_countries": [],
@@ -32880,7 +34738,8 @@
     "venue": "Physica Scripta",
     "publication_status": "已发表/有期刊或会议记录（建议核验）",
     "status_evidence": [
-      "Crossref：journal-article；Physica Scripta；日期 2026-12-01"
+      "Crossref：journal-article；Physica Scripta；日期 2026-12-01",
+      "Crossref：journal-article；Physica Scripta；日期 2026-12-16"
     ],
     "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
     "publication_date": "2026-12-01",
@@ -32927,6 +34786,14 @@
         "venue": "Physica Scripta",
         "venue_type": "",
         "date": "2026-12-01",
+        "doi": "10.1088/1402-4896/aec8cf"
+      },
+      {
+        "source": "Crossref",
+        "work_type": "journal-article",
+        "venue": "Physica Scripta",
+        "venue_type": "",
+        "date": "2026-12-16",
         "doi": "10.1088/1402-4896/aec8cf"
       }
     ],
