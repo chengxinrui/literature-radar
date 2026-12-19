@@ -9587,7 +9587,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -9668,7 +9668,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -9815,7 +9815,151 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
+    "uid": "doi:10.1088/1361-6633/aed008",
+    "title": "Physics-informed machine learning in spintronics: From modeling and inverse problems to neuromorphic and autonomous systems",
+    "abstract": "Recent advances at the intersection of condensed matter physics and artificial intelligence are opening new directions in spintronics. As magnetic devices approach the nanometer scale, continued scaling is increasingly limited by superparamagnetic instability and Joule heating, posing challenges for conventional magnetic memory technologies and motivating the exploration of more complex magnetic phenomena, including topological spin textures and ultrafast antiferromagnetic dynamics. Traditional numerical methods face growing challenges due to rising computational costs and limited capabilities for inverse design. This topical review presents a roadmap for integrating Physics-Informed Neural Networks (PINNs) and Scientific Machine Learning (SciML) into spintronic research. Recent advances in differentiable micromagnetics, exemplified by NeuralMAG, are discussed alongside geometric deep-learning foundation models such as DeepH-pack, which enable efficient discovery of magnetic materials and estimation of Hamiltonian parameters from experimental imaging. Moving from modeling to engineering, the review highlights emerging approaches to inverse design, in which physics-constrained optimization enables the automated development of spintronic devices, including magnonic logic gates and skyrmion-based storage devices. The convergence of artificial intelligence and hardware is also examined, as spintronic devices evolve into neuromorphic platforms capable of implementing physical neural networks and stochastic solvers such as NeuroPDE. Finally, key challenges including spectral bias and stiff dynamics are discussed, together with emerging directions such as autonomous laboratories and quantum physics-informed learning.",
+    "authors": [
+      "Fengjun Zhuo",
+      "Zhenyu Dai",
+      "Mengchao Jiang",
+      "Aurélien Manchon",
+      "Hongxin Yang",
+      "Zhenxiang Cheng"
+    ],
+    "institutions": [
+      {
+        "name": "Zhejiang University",
+        "country_code": "CN",
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "name": "University of Houston",
+        "country_code": "US",
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "name": "Aix-Marseille Université",
+        "country_code": "FR",
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "name": "University of Wollongong",
+        "country_code": "AU",
+        "sources": [
+          "OpenAlex"
+        ]
+      }
+    ],
+    "affiliations": [
+      {
+        "author": "Fengjun Zhuo",
+        "institution": "Zhejiang University",
+        "country_code": "CN",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Zhenyu Dai",
+        "institution": "University of Houston",
+        "country_code": "US",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Mengchao Jiang",
+        "institution": "University of Houston",
+        "country_code": "US",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Aurélien Manchon",
+        "institution": "Aix-Marseille Université",
+        "country_code": "FR",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Hongxin Yang",
+        "institution": "Zhejiang University",
+        "country_code": "CN",
+        "source": "OpenAlex"
+      },
+      {
+        "author": "Zhenxiang Cheng",
+        "institution": "University of Wollongong",
+        "country_code": "AU",
+        "source": "OpenAlex"
+      }
+    ],
+    "institution_countries": [
+      "AU",
+      "CN",
+      "FR",
+      "US"
+    ],
+    "home_scope": "国内+国外合作",
+    "venue": "Reports on Progress in Physics",
+    "publication_status": "已发表/有期刊或会议记录（建议核验）",
+    "status_evidence": [
+      "OpenAlex：journal 来源 Reports on Progress in Physics；日期 2026-12-17"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2026-12-17",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "10.1088/1361-6633/aed008",
+    "work_type": "article",
+    "citation_count": 0,
+    "topics": [
+      "PDE、Neural Operators、谱方法与最优控制"
+    ],
+    "search_topics": [
+      "Neural Combinatorial Optimization 与神经搜索"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "physics-informed neural"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "Neural Combinatorial Optimization 与神经搜索",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "autoregressive combinatorial optimization"
+      }
+    ],
+    "source_names": [
+      "OpenAlex"
+    ],
+    "source_urls": [
+      "https://doi.org/10.1088/1361-6633/aed008"
+    ],
+    "paper_url": "https://doi.org/10.1088/1361-6633/aed008",
+    "open_access_url": "https://arxiv.org/pdf/2612.21899",
+    "is_open_access": true,
+    "status_signals": [
+      {
+        "source": "OpenAlex",
+        "work_type": "article",
+        "venue": "Reports on Progress in Physics",
+        "venue_type": "journal",
+        "date": "2026-12-17",
+        "doi": "10.1088/1361-6633/aed008"
+      }
+    ],
+    "first_seen": "2026-12-19",
+    "last_status_checked": "",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -9902,7 +10046,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -9988,7 +10132,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10062,7 +10206,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10142,7 +10286,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10216,7 +10360,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10292,7 +10436,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10373,7 +10517,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10451,7 +10595,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10526,7 +10670,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10604,7 +10748,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10687,7 +10831,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10763,7 +10907,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10837,7 +10981,7 @@
       }
     ],
     "first_seen": "2026-12-17",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11251,7 +11395,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11482,7 +11626,7 @@
       }
     ],
     "first_seen": "2026-12-17",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11637,7 +11781,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12161,7 +12305,7 @@
       }
     ],
     "first_seen": "2026-12-18",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12467,7 +12611,7 @@
       }
     ],
     "first_seen": "2026-12-17",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12854,7 +12998,7 @@
       }
     ],
     "first_seen": "2026-12-16",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -14283,7 +14427,7 @@
       }
     ],
     "first_seen": "2026-12-16",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -14440,7 +14584,7 @@
       }
     ],
     "first_seen": "2026-12-16",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -14745,7 +14889,7 @@
       }
     ],
     "first_seen": "2026-12-16",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -14899,7 +15043,7 @@
       }
     ],
     "first_seen": "2026-12-16",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -16304,7 +16448,7 @@
       }
     ],
     "first_seen": "2026-12-16",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -41758,7 +41902,7 @@
       }
     ],
     "first_seen": "2026-11-30",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -47914,7 +48058,7 @@
     "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
     "publication_date": "",
     "preprint_date": "2026-11-18",
-    "preprint_updated_date": "2026-11-18",
+    "preprint_updated_date": "2026-11-19",
     "arxiv_id": "2611.24869",
     "doi": "",
     "work_type": "preprint",
@@ -47961,7 +48105,7 @@
       }
     ],
     "first_seen": "2026-11-19",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -48031,7 +48175,7 @@
       }
     ],
     "first_seen": "2026-11-19",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -48472,7 +48616,7 @@
       }
     ],
     "first_seen": "2026-11-21",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -48548,7 +48692,7 @@
       }
     ],
     "first_seen": "2026-11-19",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -48624,7 +48768,7 @@
       }
     ],
     "first_seen": "2026-11-19",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -48700,7 +48844,7 @@
       }
     ],
     "first_seen": "2026-11-19",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -49033,7 +49177,7 @@
       }
     ],
     "first_seen": "2026-11-19",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -49107,7 +49251,7 @@
       }
     ],
     "first_seen": "2026-11-19",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -49182,7 +49326,7 @@
       }
     ],
     "first_seen": "2026-11-19",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -49261,7 +49405,7 @@
       }
     ],
     "first_seen": "2026-11-19",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -49337,7 +49481,7 @@
       }
     ],
     "first_seen": "2026-11-19",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -49412,7 +49556,7 @@
       }
     ],
     "first_seen": "2026-11-19",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -49569,7 +49713,7 @@
       }
     ],
     "first_seen": "2026-11-19",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -49731,7 +49875,7 @@
       }
     ],
     "first_seen": "2026-11-19",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -49883,7 +50027,7 @@
       }
     ],
     "first_seen": "2026-11-18",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -51070,7 +51214,7 @@
       }
     ],
     "first_seen": "2026-11-18",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -52293,7 +52437,7 @@
       }
     ],
     "first_seen": "2026-11-18",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -54268,7 +54412,7 @@
       }
     ],
     "first_seen": "2026-11-17",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -55591,7 +55735,7 @@
       }
     ],
     "first_seen": "2026-11-17",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -64192,6 +64336,113 @@
     "my_notes": ""
   },
   {
+    "uid": "doi:10.64898/2026.11.06.764976",
+    "title": "SPARK: Physiology-informed inference of latent cardiac autonomic dynamics from RR intervals",
+    "abstract": "Abstract Cardiac autonomic activity is observed only through beat-to-beat (RR) intervals, and separating it into parasym-pathetic-like and sympathetic-like components is an inverse problem that RR alone is not expected to solve uniquely. We introduce SPARK (Stochastic Phase-domain Autonomic Reconstruction Kinetics), a state-space model in which two independent, mean-reverting latent drives modulate heart rate through an integrate-and-fire pacemaker. The model is combined with exact continuous-time Kalman filtering and with an explicit physiological identification structure: time-scale priors, a kinetic ordering and a spectral partition of heart rate variability. SPARK offers a model-conditional description of autonomic trajectories that complements conventional heart rate variability; its latent states are reconstructions, not measurements of neural activity. Across recordings, fitting each recording from many different starting points gave a median of 23.5 distinct solutions without physiological information versus 1.0 with it, and one process absorbed essentially all the variability in 75% versus 4% of the fits; the fit diagnostics showed residual structure in most recordings. Reconstructions were then examined: in 10 tilt-table recordings, the vagal-like state decreased and the sympathetic-like state increased in 10 of 10; exploratory comparisons between 20 young and 20 older adults showed differences in reconstructed variability and faster-component kinetics, although several latent summaries were mathematically redundant; and in 263 exercise recordings, median recovery times, which are closely tied to the fitted time constants, were 42 s (vagal-like) and 341 s (sympathetic-like). How a stressor-induced change is split between the two drives remained sensitive to the spectral anchor. Highlights RR alone may leave vagal-like and sympathetic-like drives ambiguous A phase-domain state-space model filters irregular RR intervals in continuous time Physiological priors and a spectral anchor restrict the set of latent solutions Latent states are examined during tilt, across aging and in exercise recovery How change is split between the two drives remains conditional on the anchor",
+    "authors": [
+      "Matías Castillo-Aguilar",
+      "Noah Beelders",
+      "Cristian Núñez-Espinosa"
+    ],
+    "institutions": [
+      {
+        "name": "Escuela de Medicina, Universidad de Magallanes, Avenida Bulnes 01855, Punta Arenas, Chile",
+        "country_code": "",
+        "sources": [
+          "Crossref"
+        ]
+      },
+      {
+        "name": "Department of Mathematics, Ludwig-Maximilians-Universität München, Theresienstraße 39, 80333, Munich, Germany",
+        "country_code": "DE",
+        "sources": [
+          "Crossref"
+        ]
+      }
+    ],
+    "affiliations": [
+      {
+        "author": "Matías Castillo-Aguilar",
+        "institution": "Escuela de Medicina, Universidad de Magallanes, Avenida Bulnes 01855, Punta Arenas, Chile",
+        "country_code": "",
+        "source": "Crossref"
+      },
+      {
+        "author": "Noah Beelders",
+        "institution": "Department of Mathematics, Ludwig-Maximilians-Universität München, Theresienstraße 39, 80333, Munich, Germany",
+        "country_code": "DE",
+        "source": "Crossref"
+      },
+      {
+        "author": "Cristian Núñez-Espinosa",
+        "institution": "Escuela de Medicina, Universidad de Magallanes, Avenida Bulnes 01855, Punta Arenas, Chile",
+        "country_code": "",
+        "source": "Crossref"
+      }
+    ],
+    "institution_countries": [
+      "DE"
+    ],
+    "home_scope": "国外",
+    "venue": "",
+    "publication_status": "arXiv/预印本（暂未检出正式出版记录）",
+    "status_evidence": [
+      "发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2026-11-09",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "10.64898/2026.11.06.764976",
+    "work_type": "posted-content",
+    "citation_count": null,
+    "topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "search_topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "state-space model",
+      "state space model"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "World Models 与连续时间/潜变量动力学",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "latent dynamics"
+      }
+    ],
+    "source_names": [
+      "Crossref"
+    ],
+    "source_urls": [
+      "https://doi.org/10.64898/2026.11.06.764976"
+    ],
+    "paper_url": "https://doi.org/10.64898/2026.11.06.764976",
+    "open_access_url": "",
+    "is_open_access": null,
+    "status_signals": [
+      {
+        "source": "Crossref",
+        "work_type": "posted-content",
+        "venue": "",
+        "venue_type": "",
+        "date": "2026-11-09",
+        "doi": "10.64898/2026.11.06.764976"
+      }
+    ],
+    "first_seen": "2026-12-19",
+    "last_status_checked": "",
+    "reading_status": "未读",
+    "my_notes": ""
+  },
+  {
     "uid": "arxiv:2611.13359",
     "title": "Reconstructing Boundary Layer Wind Profiles with Machine Learning: A Comparative Study on IGRA Radiosonde Data",
     "abstract": "Wind profiles in the atmospheric boundary layer (ABL) drive short-range forecasting and wind-energy siting, yet sparse radiosonde coverage forces practitioners to interpolate them from a handful of physical predictors. We benchmark modern tabular learners against analytical parameterizations on 158,097 IGRA soundings. CatBoost, TabM, and FT-Transformer reduce RMSE to 1.3-1.6 m/s, against approximately 3 m/s for power-law and Monin-Obukhov fits; once the predictor set is fixed the three architectures differ by less than 0.05 m/s, so accuracy is driven by predictors rather than architecture. A cohort analysis of within-bin profile dispersion places an empirical floor of approximately 1.77 m/s on any point-wise predictor that uses standard radiosonde features, consistent with prior eddy-viscosity inversions. A one-dimensional Fourier Neural Operator applied as a post-hoc corrector to frozen tabular predictions reduces near-surface RMSE on U.S. stations from 1.5 to 1.2 m/s, while leaving upper-layer error unchanged. Further gains should come from new predictors rather than larger models.",
@@ -64754,7 +65005,7 @@
       }
     ],
     "first_seen": "2026-11-10",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -66364,7 +66615,7 @@
       }
     ],
     "first_seen": "2026-11-10",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -85169,7 +85420,7 @@
       }
     ],
     "first_seen": "2026-11-03",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -104418,7 +104669,7 @@
       }
     ],
     "first_seen": "2026-10-21",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -106359,7 +106610,7 @@
     "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
     "publication_date": "",
     "preprint_date": "2026-10-19",
-    "preprint_updated_date": "2026-10-20",
+    "preprint_updated_date": "2026-11-23",
     "arxiv_id": "2610.25600",
     "doi": "",
     "work_type": "preprint",
@@ -106410,7 +106661,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -106490,7 +106741,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -106642,7 +106893,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -106836,7 +107087,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -106925,7 +107176,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -107277,7 +107528,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -107402,7 +107653,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-12-18",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -107823,7 +108074,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -108378,7 +108629,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -108552,7 +108803,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -108625,7 +108876,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -109624,7 +109875,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -109793,7 +110044,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -112237,7 +112488,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -112487,7 +112738,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -112726,7 +112977,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -113012,7 +113263,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -114678,7 +114929,7 @@
   {
     "uid": "arxiv:2610.22713",
     "title": "Spectral Limits of Polynomial Graph Filters on the Long-Range Ising Model Benchmark",
-    "abstract": "The Long-Range Ising Model benchmark (LRIM) guarantees long-range dependence by construction: each label is the node's spin times the spin field convolved with a power-law coupling, so any model's distance from the target is measurable. We prove that a readout whose filter is a polynomial in the adjacency, the linear core of isotropic message passing and spectral graph networks, leaves an error floor that no degree lowers, because the target varies along a level set of the spectrum on which every such filter is constant. Computed exactly, the floor and the best filter of each degree predict two spectral networks adapted from published architectures to within a tenth of a decade. A filter escapes the floor only if it weighs separately the offsets the adjacency lumps together, and must still resolve the coupling across the whole lattice. A strided filter of about fifty coefficients does both: fitted to the training labels, its test error is 52 times below the best published network's. A dilated convolutional network beats the best published result at 256 nodes, matches it at 1,024, and gives the first in-domain results at the three larger sizes, while a Fourier neural operator with its standard modes falls further behind as the lattice grows. At its standard budget the dilated network stays two to four orders of magnitude short of a larger strided filter fitted to the labels. The analysis carries over to the benchmark's second coupling.",
+    "abstract": "Spectral graph networks, and the linear part of message passing, apply functions of the adjacency; translation-invariant targets commute with it but need not be such functions. On abelian Cayley graphs every such function's error is a fitting term plus a floor, the input-weighted variance of the target's frequency response within eigenspaces, which also bounds quadratic readouts of spins and node-wise readouts of filtered Gaussian inputs. On square tori no nonzero eigenvalue adds to the floor of any target with the square's symmetries if and only if none of 12, 30 and 42 divides the side. With independent inputs the floor vanishes as the side grows, but at fixed degree the error, up to the target's tail, stops depending on the side above twice the degree and tends with the degree to a limit, positive for power-law couplings: the limits do not commute. For these targets the diagonal adjacency, a second shift the graph defines, removes the floor and the limit. On the Long-Range Ising Model (LRIM) benchmark, whose labels are spins times spin convolutions, a diagonal edge type lowers message passing's mean squared error by 0.51 orders of magnitude. Dilated CNNs and full-frequency Fourier neural operators match or beat the best published graph network and learn the target's linear part: at most 5 percent of their error is linear in the spins. Tied to the square's symmetries, the dilated CNN becomes a graph network with two edge types per dilation that beats the best published one at both couplings.",
     "authors": [
       "Amin Najafgholizadeh",
       "Mohsen Afsharchi"
@@ -114695,7 +114946,7 @@
     "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
     "publication_date": "",
     "preprint_date": "2026-10-15",
-    "preprint_updated_date": "2026-10-15",
+    "preprint_updated_date": "2026-12-09",
     "arxiv_id": "2610.22713",
     "doi": "",
     "work_type": "preprint",
@@ -114742,7 +114993,7 @@
       }
     ],
     "first_seen": "2026-10-20",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -145290,6 +145541,12 @@
         "role": "core",
         "weight": 1.0,
         "query_term": "reduction-based combinatorial optimization"
+      },
+      {
+        "topic": "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）",
+        "role": "exploratory",
+        "weight": 0.5,
+        "query_term": "dynamics-aware combinatorial optimization"
       }
     ],
     "source_names": [
@@ -145318,7 +145575,8 @@
     "search_topics": [
       "主线B：Neural Combinatorial Optimization 与神经搜索",
       "交叉探索：学到的动力学如何支持规划、控制与优化",
-      "Neural Combinatorial Optimization 与神经搜索"
+      "Neural Combinatorial Optimization 与神经搜索",
+      "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
     ],
     "relevance_anchors": [
       "combinatorial optimization"
@@ -148485,7 +148743,7 @@
       }
     ],
     "first_seen": "2026-10-11",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": "",
     "search_topics": [
@@ -160112,7 +160370,7 @@
       }
     ],
     "first_seen": "2026-10-11",
-    "last_status_checked": "2026-11-19",
+    "last_status_checked": "2026-12-19",
     "reading_status": "未读",
     "my_notes": "",
     "search_topics": [
