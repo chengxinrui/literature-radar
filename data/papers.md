@@ -1,7 +1,7 @@
 # Awesome 文献雷达｜2026-06 至 2026-12
 
-更新日期：2026-12-19（Asia/Shanghai）。滚动窗口：最近 183 天。
-共收录精选论文/预印本 928 篇；其中正式 venue 精选 38 篇，预印本观察 890 篇。
+更新日期：2026-12-20（Asia/Shanghai）。滚动窗口：最近 183 天。
+共收录精选论文/预印本 927 篇；其中正式 venue 精选 38 篇，预印本观察 889 篇。
 滚动窗口内另有 311 条已归档候选未命中主题锚点：仅保留在 `papers.json` 供审计，不进入精选页或 CSV。
 > 正式发表区仅显示 CCF-A 或配置中的跨领域强 venue；已知 CCF-B/C 和未进入白名单的正式 venue 不进入本 Markdown。预印本单列且不等于质量已验证。
 > 主题类别还需命中 `relevance_policy` 中的标题/摘要锚点；单独命中宽泛检索词不够。偏高精度规则可能漏掉措辞不同的相关论文，可在配置中补充锚点。
@@ -3729,7 +3729,7 @@
 - **日期：**发表 2026-11-12；预印本首发 —；收录月份 2026-11
 - **类别：**PDE、Neural Operators、谱方法与最优控制
 - **主题锚点：**optimal control
-- **引用：**5（约 4.1/月，OpenAlex）；优先机构信号：Princeton University
+- **引用：**5（约 4.0/月，OpenAlex）；优先机构信号：Princeton University
 - **venue：**SIAM Review　**作者：**Rene A. Carmona、Mathieu Laurière
 - **机构：**Princeton University (美国 (US))；New York University Shanghai (中国 (CN))；East China Normal University (中国 (CN))
 - **元数据来源：**OpenAlex
@@ -3846,7 +3846,7 @@
 - **日期：**发表 2026-11-11；预印本首发 —；收录月份 2026-11
 - **类别：**PDE、Neural Operators、谱方法与最优控制
 - **主题锚点：**neural operator、operator learning、fourier neural operator
-- **引用：**4（约 3.2/月，OpenAlex）
+- **引用：**4（约 3.1/月，OpenAlex）
 - **venue：**Research Square　**作者：**Muhammad Abid、Omer San
 - **机构：**University of Tennessee at Knoxville (美国 (US))
 - **元数据来源：**OpenAlex
@@ -4989,7 +4989,7 @@
 - **日期：**发表 2026-11-03；预印本首发 —；收录月份 2026-11
 - **类别：**World Models 与连续时间/潜变量动力学
 - **主题锚点：**latent dynamics、state-space model、state space model
-- **引用：**1（约 0.7/月，OpenAlex）
+- **引用：**1（约 0.6/月，OpenAlex）
 - **venue：**SIAM Journal on Scientific Computing　**作者：**Xin T. Tong、Yanyan Wang、Liang Yan
 - **机构：**National University of Singapore (新加坡 (SG))；Southeast University (中国 (CN))
 - **元数据来源：**OpenAlex
@@ -7319,7 +7319,7 @@
 - **日期：**发表 2026-11-13；预印本首发 —；收录月份 2026-11
 - **类别：**交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
 - **主题锚点：**foundation model、control
-- **引用：**2（约 1.7/月，OpenAlex）
+- **引用：**2（约 1.6/月，OpenAlex）
 - **venue：**International Journal of Computer Vision　**作者：**Turhan Can Kargin、Wojciech Jasiński、Adam Pardyl、Bartosz Zieliński、Marcin Przewięźlikowski
 - **机构：**Jagiellonian University (PL (PL))；AGH University of Krakow (PL (PL))；IDEAS Research Institute (PL (PL))；NASK National Research Institute (PL (PL))
 - **元数据来源：**OpenAlex
@@ -9802,7 +9802,7 @@
 - **日期：**发表 2026-10-16；预印本首发 —；收录月份 2026-10
 - **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
 - **主题锚点：**world model、language model
-- **引用：**2（约 1.0/月，OpenAlex）
+- **引用：**2（约 0.9/月，OpenAlex）
 - **venue：**Zenodo (CERN European Organization for Nuclear Research)　**作者：**Muhammet Ali Güz
 - **机构：**未提供/未识别
 - **元数据来源：**OpenAlex
@@ -13171,23 +13171,3 @@
 - **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Recognition-Gated%20Workspace%20Steering%3A%20Pratyabhij%C3%B1%C4%81%20as%20an%20Engineering%20Specification%20for%20Language%20Model%20Control&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
 - **DOI：**[10.20944/preprints202607.0895.v1](https://doi.org/10.20944/preprints202607.0895.v1)
 - **摘要：**Recent interpretability work established that a language model’s functional global workspace is defined by verbalizable representations, and released a linear instrument, the Jacobian lens, that reads any residual-stream state as a ranked token distribution. The field therefore possesses an actuator without a doctrine of use. This paper derives such a doctrine from Pratyabhijñā, a ninth-century recognition philosophy…
-
-## 2026-06
-
-### Neural Combinatorial Optimization 与神经搜索
-
-#### 前沿预印本｜未经过正式 venue 验证
-
-#### 1. [Adversarial Instance Generation and Robust Training for Neural Combinatorial Optimization with Multiple Objectives](https://doi.org/10.21203/rs.3.rs-9899562/v1)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 2026-06-19；预印本首发 —；收录月份 2026-06
-- **类别：**Neural Combinatorial Optimization 与神经搜索
-- **主题锚点：**neural combinatorial、combinatorial optimization、vehicle routing、routing problem
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Wei Liu、Yaoxin Wu、Yingqian Zhang、Thomas Bäck、Yingjie Fan
-- **机构：**Leiden University；Eindhoven University of Technology
-- **元数据来源：**Crossref
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Adversarial%20Instance%20Generation%20and%20Robust%20Training%20for%20Neural%20Combinatorial%20Optimization%20with%20Multiple%20Objectives&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **DOI：**[10.21203/rs.3.rs-9899562/v1](https://doi.org/10.21203/rs.3.rs-9899562/v1)
-- **摘要：**Abstract Deep reinforcement learning (DRL) has shown great promise in addressing multi-objective combinatorial optimization problems (MOCOPs). Nevertheless, the robustness of these learning-based solvers has remained insufficiently explored, especially across diverse and complex problem distributions. In this paper, we propose a unified robustness-oriented framework for preference-conditioned DRL solvers for MOCOPs.…
