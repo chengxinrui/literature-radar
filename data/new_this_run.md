@@ -1,242 +1,284 @@
-# 2026-12-21｜本轮首次收录的精选文献 17 篇
+# 2026-12-22｜本轮首次收录的精选文献 20 篇
 
-查询窗口起点：2026-06-21。
+查询窗口起点：2026-06-22。
 > 本文件按本轮首次入库日期汇总；首次六个月回溯可能集中录入历史论文，请按论文发表/预印本日期理解，不代表它们都在今天发表。
 
-#### 1. [TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control](https://arxiv.org/abs/2612.30622)
+#### 1. [REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation](https://arxiv.org/abs/2612.35153)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
-- **类别：**World Models 与连续时间/潜变量动力学
-- **主题锚点：**world model、world models、model-based reinforcement learning、model based reinforcement learning
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Zhaoyang Liu、Shutong Ding、Panxin Tao、Yimiao Zhou、Jingya Wang、Ye Shi
-- **机构：**未提供/未识别
-- **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=TacMimic%3A%20Tactile-Aware%20World%20Model%20Is%20All%20You%20Need%20for%20Dexterous%20Hand-Object%20Tracking%20Control&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.30622)　[PDF](https://arxiv.org/pdf/2612.30622)
-- **摘要：**Recent advances in model-based reinforcement learning (MBRL) have enabled robots to track complex motions with high precision. However, extending this success to dexterous hand-object tracking remains challenging due to its inherently contact-rich dynamics. Even subtle changes in finger actions can trigger abrupt contact transitions, making it difficult for world models to accurately capture the sensitivity of object…
-
-#### 2. [Solis: Streaming Unified World Models for Robotic Interaction](https://arxiv.org/abs/2612.30630)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
 - **类别：**World Models 与连续时间/潜变量动力学
 - **主题锚点：**world model、world models
 - **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Chenming Zhang、Wenzhao Zheng、Ruiqi Song、Ruilin Wang、Long Chen、Nanning Zheng
+- **venue：**—　**作者：**Xinyuan Lv、Zhen Zhao、Bowei Zhang、Shuanghao Bai、Xinhua Wang、Shufang Zhang、Jian Tang、Lei Sun 等
 - **机构：**未提供/未识别
 - **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Solis%3A%20Streaming%20Unified%20World%20Models%20for%20Robotic%20Interaction&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.30630)　[PDF](https://arxiv.org/pdf/2612.30630)
-- **摘要：**Robotic interaction couples actions, changes in the environment, and progress toward a task. Modeling these modalities jointly offers a foundation for both generating actions toward desired outcomes and anticipating the consequences of actions. We present Solis, a streaming unified world model that learns a joint distribution over observations, actions, and progress-derived values using a single video diffusion trans…
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=REARVIEW%3A%20A%20Memory-Augmented%20World-Action%20Model%20with%20Key-Moment%20Lookahead%20for%20Humanoid%20Whole-Body%20Manipulation&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.35153)　[PDF](https://arxiv.org/pdf/2612.35153)
+- **摘要：**World-action models (WAMs) generate robot actions from predictions of how a scene will evolve. Most WAMs condition on only a short window of recent frames, which is insufficient for long-horizon humanoid whole-body manipulation. As a humanoid turns its torso, task-relevant cues leave the head-camera view, and similar views recur at different task stages. Retaining the full history is impractical, as context length an…
 
-#### 3. [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](https://arxiv.org/abs/2612.31328)
+#### 2. [Neural Time-Spectral Compensation for Uniformly Accurate Integrators from Relativistic to Nonrelativistic Multiscale Regimes](https://arxiv.org/abs/2612.34668)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
-- **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
-- **主题锚点：**world model、language model、large language model、LLM
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Ethan Mendes、Syrine Belakaria、Alan Ritter、Jennifer Neville、Jihoon Tack
-- **机构：**未提供/未识别
-- **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=SOLO%3A%20Self-Supervised%20On-Policy%20RL%20from%20Offline%20Agent%20Interactions&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.31328)　[PDF](https://arxiv.org/pdf/2612.31328)
-- **摘要：**Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervis…
-
-#### 4. [RoLT: Robot Learning with Text](https://arxiv.org/abs/2612.30082)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
-- **类别：**交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
-- **主题锚点：**language model、LLM、vision-language model、vision-language action
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Zhipeng Cai、Shugao Ma、Xitong Yang、Beibei Liu、Sizhe An、Robert Wang、Jakob Julian Engel
-- **机构：**未提供/未识别
-- **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=RoLT%3A%20Robot%20Learning%20with%20Text&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.30082)　[PDF](https://arxiv.org/pdf/2612.30082)
-- **摘要：**Language models achieve impressive general intelligence leveraging universal text supervisions and large scale training. However, direct robot learning with text is still considered sub-optimal. State-of-the-art (SOTA) relies on vision language action models (VLAs) with extra architectures/losses not compatible with standard vision language model (VLM) training. This work rethinks the necessity of VLAs and proposes R…
-
-#### 5. [Res-JEPA: Residual Prediction for Latent World Modeling](https://arxiv.org/abs/2612.30832)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
-- **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
-- **主题锚点：**world model、world models、latent dynamics、action-conditioned
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Dongao Cai、Bohan Hou、Jiahua Dong、Jiuning Gu、Xianjing Han、Na Zheng、Jianfei Yang、Xuemeng Song
-- **机构：**未提供/未识别
-- **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Res-JEPA%3A%20Residual%20Prediction%20for%20Latent%20World%20Modeling&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.30832)　[PDF](https://arxiv.org/pdf/2612.30832)
-- **摘要：**Latent world models enable visual goal-conditioned planning by predicting future latent representations conditioned on candidate action sequences. Existing latent world models typically predict complete future latent representations entangling persistent scene content with action-induced changes and making it less direct to focus on the changes that determine task progress. To address this limitation, we propose Res-…
-
-#### 6. [Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction](https://arxiv.org/abs/2612.30937)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
-- **类别：**World Models 与连续时间/潜变量动力学
-- **主题锚点：**world model、world models
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Yunxuan Fang、Zeshan Ma、Yangyang Zuo
-- **机构：**未提供/未识别
-- **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Propagation-Aware%20Roll-in%20Training%20for%20Long-Horizon%20World%20Model%20Prediction&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.30937)　[PDF](https://arxiv.org/pdf/2612.30937)
-- **摘要：**World models support planning and decision-making by predicting the future consequences of actions, yet their reliability over extended horizons depends on how errors evolve under recursive prediction. We investigate this process by separating newly introduced prediction errors from the propagation of existing errors and distinguishing physical perturbations from model-generated deviations. This analysis motivates pr…
-
-#### 7. [Physiological world models need an explicit model of observation](https://arxiv.org/abs/2612.31082)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
-- **类别：**World Models 与连续时间/潜变量动力学
-- **主题锚点：**world model、world models
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Nicholas Konz、Geffen Cooper、Jie Peng、Tianlong Chen、Radu Marculescu
-- **机构：**未提供/未识别
-- **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Physiological%20world%20models%20need%20an%20explicit%20model%20of%20observation&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.31082)　[PDF](https://arxiv.org/pdf/2612.31082)
-- **摘要：**Physiological world models (PWMs) represent a person's evolving internal physiological state from incomplete measurements. By predicting how variables such as blood pressure, heart rate, or glucose evolve between observations and respond to treatments, behavioral changes, or environmental exposures, PWMs could anticipate clinically significant physiological changes. Yet, clinical decisions, sensor conditions, and res…
-
-#### 8. [PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose](https://arxiv.org/abs/2612.30626)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
-- **类别：**World Models 与连续时间/潜变量动力学
-- **主题锚点：**world model
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Keyu Ji
-- **机构：**未提供/未识别
-- **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=PhyRes%3A%20Retargeting%20Humanoid%20Motion%20for%20the%20Controller%2C%20Not%20the%20Pose&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.30626)　[PDF](https://arxiv.org/pdf/2612.30626)
-- **摘要：**A humanoid commanded into a perfectly balanced single-leg pose can still fall: the compliant whole-body controller that tracks the command never reaches it, but sags under gravity and carries the executed center of mass (CoM) off the stance foot. We argue that the command that keeps the executed robot balanced is neither the kinematic pose targeted by retargeters nor the executed state imitated by distillation-based…
-
-#### 9. [FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires](https://arxiv.org/abs/2612.31316)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
 - **类别：**PDE、Neural Operators、谱方法与最优控制
 - **主题锚点：**neural operator
 - **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Niklas Christoph Koser、Patryk Bartkowiak、Helge Wrede、Enrico Ronchi、Wojtek Pałubicki、S{ö}ren Pirk
+- **venue：**—　**作者：**Zhangyong Liang、Huanhuan Gao
 - **机构：**未提供/未识别
 - **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=FireWatch%3A%20Dense%20Spatiotemporal%20Survival%20Prediction%20of%20Wildfires&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.31316)　[PDF](https://arxiv.org/pdf/2612.31316)
-- **摘要：**Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. Our model, FireWatch, uses a spatiotemporal transformer with a neural operator head and a survival loss trained on Earth observation data. This lets us predict the probability of first active-fire detection for each pixel…
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Neural%20Time-Spectral%20Compensation%20for%20Uniformly%20Accurate%20Integrators%20from%20Relativistic%20to%20Nonrelativistic%20Multiscale%20Regimes&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.34668)　[PDF](https://arxiv.org/pdf/2612.34668)
+- **摘要：**In this paper, we propose Neural Time-Spectral Compensation (NeuralTSC), a hybrid Schur-residual preconditioner for parallel-in-time integration of dispersive wave equations. As the multiscale parameter $\varepsilon$ decreases from the relativistic regime ($\varepsilon\to1$) to the nonrelativistic limit ($\varepsilon\to0$), the carrier frequencies scale as $\mathcal{O}(\varepsilon^{-2})$. At a fixed time step, classi…
 
-#### 10. [FOCO: Test-Time Refinement for PDE Surrogates via Flow Corrector](https://arxiv.org/abs/2612.30221)
+#### 3. [Neural Subdomain Solvers for Schwarz Methods: A Study of Generalization and Convergence](https://arxiv.org/abs/2612.35305)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
 - **类别：**PDE、Neural Operators、谱方法与最优控制
-- **主题锚点：**neural operator、PDE
+- **主题锚点：**neural operator、fourier neural operator、partial differential equation
 - **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Yaozhong Shi、Zichang Wang、Siavash Rahimi、Zachary E. Ross、Yisong Yue
+- **venue：**—　**作者：**Yujie Gong、Axel Klawonn、Martin Lanser、Janine Weber-Hamacher
 - **机构：**未提供/未识别
 - **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=FOCO%3A%20Test-Time%20Refinement%20for%20PDE%20Surrogates%20via%20Flow%20Corrector&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.30221)　[PDF](https://arxiv.org/pdf/2612.30221)
-- **摘要：**Neural PDE surrogates have emerged as powerful tools for accelerating scientific and engineering simulations, but are typically deployed as single-pass predictors with limited ability to refine their initial predictions. Inspired by flow-based learning and on-policy training, we introduce Flow Corrector (FOCO), a computationally-efficient general framework that improves frozen PDE surrogates through iterative test-ti…
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Neural%20Subdomain%20Solvers%20for%20Schwarz%20Methods%3A%20A%20Study%20of%20Generalization%20and%20Convergence&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.35305)　[PDF](https://arxiv.org/pdf/2612.35305)
+- **摘要：**Domain decomposition methods are widely used for the efficient solution of large-scale systems of partial differential equations with additive Schwarz methods being among the established approaches for constructing scalable preconditioners. In this work, neural surrogate models are investigated as replacements for local subdomain solvers in one- and two-level additive Schwarz preconditioners. Instead of explicitly ap…
 
-#### 11. [ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](https://arxiv.org/abs/2612.31059)
+#### 4. [LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models](https://arxiv.org/abs/2612.35269)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
-- **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
-- **主题锚点：**world model、LLM
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Zikai Wang、Zhilu Zhang、Zhixiong Ma、Hongzhi Zhang、Hui Li、Wangmeng Zuo
-- **机构：**未提供/未识别
-- **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=ExecWorld%3A%20Sim-Ready%20World%20Modeling%20from%20Embodied%20Videos%20via%20Task-Execution%20Feedback&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.31059)　[PDF](https://arxiv.org/pdf/2612.31059)
-- **摘要：**Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes the refinement loop…
-
-#### 12. [Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics](https://arxiv.org/abs/2612.31136)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
-- **类别：**World Models 与连续时间/潜变量动力学、PDE、Neural Operators、谱方法与最优控制
-- **主题锚点：**world model、world models、latent dynamics、optimal control
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Avirup Das、Jaeyoung Lee、Samuel Kaski
-- **机构：**未提供/未识别
-- **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Designing%20JEPAs%20for%20Control%3A%20Spectral%20Geometry%20and%20Controllable%20Affine%20Dynamics&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.31136)　[PDF](https://arxiv.org/pdf/2612.31136)
-- **摘要：**Joint-embedding predictive world models learn visual representations and latent dynamics without reconstructing observations, offering a compact space for planning and optimal control. However, their suitability for control depends on the geometry of the learned coordinates and the structure of the induced dynamics. We study these properties using a relation-Dirichlet objective to shape the geometry of the learned re…
-
-#### 13. [Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data](https://arxiv.org/abs/2612.31040)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
-- **类别：**PDE、Neural Operators、谱方法与最优控制、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
-- **主题锚点：**neural operator、partial differential equation、PDE、physics-informed neural
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Cuong T. Nguyen、Suvranu De
-- **机构：**未提供/未识别
-- **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Convergence-theory-aligned%20learning%20for%20multigrid%20smoothers%3A%20generalization%20from%20minimal%20data&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.31040)　[PDF](https://arxiv.org/pdf/2612.31040)
-- **摘要：**Machine learning for partial differential equations has largely sought to replace numerical solvers with learned approximations. Physics-informed neural networks require problem-specific optimization; neural operators learn solution maps over problem families but need substantial offline solution data; neither inherits the convergence and error-control properties of classical methods. A complementary strategy keeps t…
-
-#### 14. [BRAID: Weaving Multiple Solution Branches in Multi-Modal PDEs](https://arxiv.org/abs/2612.30443)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
-- **类别：**PDE、Neural Operators、谱方法与最优控制
-- **主题锚点：**neural operator、PDE、physics-informed neural
-- **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Sawan Kumar、Souvik Chakraborty
-- **机构：**未提供/未识别
-- **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=BRAID%3A%20Weaving%20Multiple%20Solution%20Branches%20in%20Multi-Modal%20PDEs&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.30443)　[PDF](https://arxiv.org/pdf/2612.30443)
-- **摘要：**Multi-modal PDEs induce a mixture-like distribution over solutions, because several isolated solution branches can satisfy the same governing equations under the same physical parameters. Standard physics-informed neural solvers, neural operators, and single-branch variational posteriors often fail in this setting, collapsing to one branch and underestimating uncertainty. We introduce BRAID (Branch-aware Amortized In…
-
-#### 15. [A scalable architecture for learning economic world models](https://arxiv.org/abs/2612.31123)
-- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
-- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
 - **类别：**World Models 与连续时间/潜变量动力学
 - **主题锚点：**world model、world models
 - **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Arnau Quera-Bofarull、Sebastian Towers、Sophia Davies、Maarten Scholl、José Moran、François Lafond、Luca Mungo、Anton Pichler 等
+- **venue：**—　**作者：**Shengxi Zhang、Yanpeng Hu
 - **机构：**未提供/未识别
 - **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=A%20scalable%20architecture%20for%20learning%20economic%20world%20models&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.31123)　[PDF](https://arxiv.org/pdf/2612.31123)
-- **摘要：**The economy is an evolving self-organized complex adaptive system for which improvements in prediction and control would enable better public policy, business, and financial decisions. Despite this, the accuracy of macroeconomic forecasts has hardly improved in the last fifty years. While the AI revolution has led to breakthroughs in many other domains, this has not yet happened in economics. This paper discusses the…
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=LoopSync%3A%20Kinematics-Aligned%20Retrieval%20and%20Zero-Leakage%20KV%20Attention%20for%20Persistent%20Video%20World%20Models&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.35269)　[PDF](https://arxiv.org/pdf/2612.35269)
+- **摘要：**Interactive video world models generate long 3D scenes chunk by chunk from camera or keyboard inputs. However, when the camera turns away and returns, frozen models often forget the scene or snap abruptly between incompatible views. Frame-level diagnosis traces this failure to two coupled causes. Across 5B-14B models, symmetric return turns overshoot by 1.39x to 4.9x, while stale recent keys and high-frequency tempor…
 
-#### 16. [A Stochastic Approximation Method with Gradient Reuse and Optimal Convergence Rates](https://arxiv.org/abs/2612.30759)
+#### 5. [Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs](https://arxiv.org/abs/2612.33829)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-18；收录月份 2026-12
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
 - **类别：**PDE、Neural Operators、谱方法与最优控制
-- **主题锚点：**PDE、PDE-constrained、optimal control
+- **主题锚点：**operator learning、partial differential equation、PDE
 - **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Caroline Geiersbach、Lukas Pflug、Andrian Uihlein
+- **venue：**—　**作者：**Bingcheng Hu、Bingqian Jiang、Zhaoxiang Li
 - **机构：**未提供/未识别
 - **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=A%20Stochastic%20Approximation%20Method%20with%20Gradient%20Reuse%20and%20Optimal%20Convergence%20Rates&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.30759)　[PDF](https://arxiv.org/pdf/2612.30759)
-- **摘要：**We introduce a stochastic gradient method that attains a minimax-optimal rate in terms of stochastic gradient evaluations, using only a single new evaluation per iteration. CARGO (Corrected Aggregation of Reused Gradient Observations) exploits regularity of stochastic gradients by reusing previously computed sample information through a nearest-neighbor surrogate model with a correction at one fresh sample, yielding…
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Linear%20Attention%20Is%20Not%20All%20You%20Need%3A%20Rethinking%20Field%20Memory%20for%20Stochastic%20PDEs&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.33829)　[PDF](https://arxiv.org/pdf/2612.33829)
+- **摘要：**Learning solution operators for stochastic partial differential equations (SPDEs) requires capturing the accumulated effects of nonlinear interactions over time. While linear attention enables efficient memory aggregation, instantaneous field associations may fail to capture interactions between consecutive observations. We show that, even under piecewise linear interpolation, such associations overlook a correction…
 
-#### 17. [STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models](https://arxiv.org/abs/2612.29539)
+#### 6. [Language-Reasoning JEPA: A Latent World Model for Planning over Language](https://arxiv.org/abs/2612.35332)
 - **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
 - **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
-- **日期：**发表 —；预印本首发 2026-12-17；收录月份 2026-12
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
 - **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
-- **主题锚点：**world model、vision-language action
+- **主题锚点：**world model、world models、action-conditioned、language model
 - **引用：**暂无数据（OpenAlex 未提供/未查询）
-- **venue：**—　**作者：**Youssef Ghallab、Asif Hanif、Shreya Shukla、Liang Ma、Xiaodan Liang、Fakhri Karray、Ivan Laptev
+- **venue：**—　**作者：**Filipe Laitenberger、Patrick Haller、Alan Akbik
 - **机构：**未提供/未识别
 - **元数据来源：**arXiv
-- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=STAGE-WAM%3A%20Hierarchical%20Generative%20Replay%20for%20Continual%20Robot%20Learning%20with%20World%20Action%20Models&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
-- **arXiv：**[摘要页](https://arxiv.org/abs/2612.29539)　[PDF](https://arxiv.org/pdf/2612.29539)
-- **摘要：**Vision-language-action models can perform diverse manipulation tasks but tend to forget previously learned skills when learning new behaviors. World-action models can rehearse these skills by generating observations and actions, but prediction errors accumulate over full-episode rollouts, degrading replay and introducing errors in task learning. We introduce STAGE-WAM, a hierarchical generative replay method that exp…
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Language-Reasoning%20JEPA%3A%20A%20Latent%20World%20Model%20for%20Planning%20over%20Language&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.35332)　[PDF](https://arxiv.org/pdf/2612.35332)
+- **摘要：**Language models solve reasoning problems by generating one step after another, each according to its likelihood, without an explicit prediction of what a step would lead to before it is taken. In visual planning, such predictions are provided by action-conditioned joint-embedding predictive architectures (JEPAs), which predict the latent representation of the state that follows an action, so that a planner can search…
+
+#### 7. [Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation](https://arxiv.org/abs/2612.34622)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学
+- **主题锚点：**world model、world models
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**HyWorld Team
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Hy%20World%203%3A%20Towards%20High-Resolution%2C%20Large-Scale%2C%20and%20Editable%203D%20Worlds%20Generation&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.34622)　[PDF](https://arxiv.org/pdf/2612.34622)
+- **摘要：**We introduce \textbf{Hy-World 3}, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 brings these capabilities together through three complementary modules: generator, reconstructor, and composer.…
+
+#### 8. [From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering](https://arxiv.org/abs/2612.35255)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学
+- **主题锚点：**world model、world models
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Ashraf Abdul-Muumin、Yuxin Zi、Kaushik Roy
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=From%20Imagining%20Questions%20to%20Imagining%20Tools%3A%20Building%20Executable%20World%20Models%20for%20Simulation%20Question%20Answering&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.35255)　[PDF](https://arxiv.org/pdf/2612.35255)
+- **摘要：**Simulation question answering (QA) tests which properties of a simulated outcome an agent can predict from partial observations. Which computations should an agent prepare if it can acquire only a few tools before it sees the question? We study question imagination to anticipate demand for tools and tool imagination to extend what the agent can compute. The agent links each proposed tool to an imagined question, impl…
+
+#### 9. [From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery](https://arxiv.org/abs/2612.35238)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学
+- **主题锚点：**world model
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Shihe Zhou、Yichao Zhong、Haoguang Mai、Zhiqiang Zhang、Hongyang Li、Zhenjie Yang
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=From%20Dive%20to%20Rise%3A%20Motion-Driven%20Humanoid%20Goalkeeping%20with%20Diving%20Saves%20and%20Whole-Body%20Recovery&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.35238)　[PDF](https://arxiv.org/pdf/2612.35238)
+- **摘要：**Humanoid goalkeeping needs fast ball prediction, dynamic whole-body saves that may end on the ground, and a way back up for the next shot. We present a goalkeeping system for the Booster K1 humanoid that dives for hand-thrown balls, gets up after the dive, and hands over to walking, without motion capture and without a camera in the loop. A LiDAR behind the goal tracks the ball and three markers on the robot. A balli…
+
+#### 10. [Formal Theorem Proving with Lean World Models](https://arxiv.org/abs/2612.34760)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**world model、world models、LLM
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Lazar Milikic、Etienne Bamas、Vladyslav Shashkov、Rares-Darius Buhai、Radu Vintan、Ola Svensson、Emmanuel Abbe、Viktor Kunčak
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Formal%20Theorem%20Proving%20with%20Lean%20World%20Models&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.34760)　[PDF](https://arxiv.org/pdf/2612.34760)
+- **摘要：**Most recent neural provers write a whole formal proof before Lean checks it, so they run open-loop: without intermediate observations, a wrong assumption about the proof state can derail the attempt. Many also use informal reasoning distilled from larger, more expensive models before writing Lean proofs. We propose to train a \emph{Lean world model}, where the prover predicts Lean's goal states and error messages alo…
+
+#### 11. [Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering](https://arxiv.org/abs/2612.35256)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**world model、LLM
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Yuxin Zi、Ashraf Abdul-Muumin、Kaushik Roy
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Evaluating%20Direct%20and%20Latent%20Fallback%20Predictors%20in%20Budget-Constrained%2C%20Anticipatory%20Tool-Based%20Simulation%20Question%20Answering&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.35256)　[PDF](https://arxiv.org/pdf/2612.35256)
+- **摘要：**Simulation question answering (QA) tests how accurately a method predicts future states, object interactions, and counterfactual outcomes. Specialized tools compute exact target dynamics. Yet allowing a QA-agent to pick tools after seeing the question rewards task-specific matching rather than genuine understanding of the environment. We test world-model understanding through anticipatory, budget-constrained tool acq…
+
+#### 12. [Do World Models Simulate Time Internally?](https://arxiv.org/abs/2612.35304)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学
+- **主题锚点：**world model、world models
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Mark Obozov
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Do%20World%20Models%20Simulate%20Time%20Internally%3F&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.35304)　[PDF](https://arxiv.org/pdf/2612.35304)
+- **摘要：**A world model can predict the outcome of an entire plan in one call. Does it simulate the plan step by step? In transformers trained to predict the final orientation of a rotating object, we find evidence for temporal order but can rule out a simple form of simulation. If each layer passed on just the orientation at a particular step, two routes through that orientation at that step would be interchangeable. We test…
+
+#### 13. [DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision](https://arxiv.org/abs/2612.35193)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**world model、world models、vision-language action、control
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Yonghao Wang、Yunpeng Zhang、Dalong Du、Shuai Shen、Yang Li
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=DR-JEPA%3A%20Dead%20Reckoning%20with%20JEPA%20World%20Models%20for%20Long-Horizon%20Manipulation%20under%20Unreliable%20Vision&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.35193)　[PDF](https://arxiv.org/pdf/2612.35193)
+- **摘要：**JEPA world models learn to predict the consequences of actions in a compact latent space. However, most existing methods focus on short-horizon visual goal reaching. Recent methods combine JEPA with behavior cloning to solve more complex tasks, making it difficult to isolate the contribution of the world model itself. Moreover, the predictive ability of JEPA remains underused during execution, which still relies heav…
+
+#### 14. [Closer is not always better: evaluating latent predictions for video world models](https://arxiv.org/abs/2612.35131)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学
+- **主题锚点：**world model、world models
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Alessandro Rozza、Davide Mambelli、Juri Taresch、Lass Najmuldeen、Steven Motta
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Closer%20is%20not%20always%20better%3A%20evaluating%20latent%20predictions%20for%20video%20world%20models&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.35131)　[PDF](https://arxiv.org/pdf/2612.35131)
+- **摘要：**When does a smaller error in latent space not indicate a better video forecast? We study V-JEPA 2, frozen and fine-tuned, and train DINO-Foresight on each of three video datasets. On Something-Something v2, a constant shared by all videos and V-JEPA 2 have nearly the same relative error under the training loss (0.77 and 0.76). Using the same distance to rank five continuations from videos with similar prefixes, they…
+
+#### 15. [Analytical Neural Operator (ANNO): Learning Reusable Analytical Structures for Time Evolution in PDE Families](https://arxiv.org/abs/2612.34523)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
+- **类别：**PDE、Neural Operators、谱方法与最优控制
+- **主题锚点：**neural operator、PDE
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Zhixuan Wu、Hongkai、Zhao、Haomiao Li、Xiaoying Zhuang、Zicheng Liu、Anhao Zuo、Liming Chang 等
+- **机构：**Lance
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Analytical%20Neural%20Operator%20%28ANNO%29%3A%20Learning%20Reusable%20Analytical%20Structures%20for%20Time%20Evolution%20in%20PDE%20Families&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.34523)　[PDF](https://arxiv.org/pdf/2612.34523)
+- **摘要：**Neural operators have emerged as an efficient framework for learning solution operators of PDE families. For time-dependent PDEs, existing learning-based solvers typically learn temporal responses from transient trajectories, either by predicting full spatiotemporal solution fields or by learning recursive propagators. For systems governed by known PDEs, however, the temporal evolution is already constrained by the g…
+
+#### 16. [Adaptive Frame Modulation for Neural Operators](https://arxiv.org/abs/2612.34710)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-21；收录月份 2026-12
+- **类别：**PDE、Neural Operators、谱方法与最优控制
+- **主题锚点：**neural operator、partial differential equation
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Chenhui Zhu、Fei Wang
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Adaptive%20Frame%20Modulation%20for%20Neural%20Operators&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.34710)　[PDF](https://arxiv.org/pdf/2612.34710)
+- **摘要：**We propose Adaptive Frame Modulation (AFM), which constructs input-dependent analysis and synthesis functions by applying two independently learned spatial multipliers to a reference frame. In the Fourier realization, both modulations are performed in physical space, so the spectral layer retains one forward and one inverse FFT per channel. For a moving-interface operator family in dimensions $d=1,2,3$, we prove that…
+
+#### 17. [Action-Conditioned Predictive Control Accommodation for Reliable Quadrotor UAV Flight](https://doi.org/10.21203/rs.3.rs-12035730/v1)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 2026-12-21；预印本首发 —；收录月份 2026-12
+- **类别：**World Models 与连续时间/潜变量动力学
+- **主题锚点：**action-conditioned
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Mohsen Rostami、Julian Bardin、Alessandro Ciniello、Joon Chung
+- **机构：**Toronto Metropolitan University
+- **元数据来源：**Crossref
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Action-Conditioned%20Predictive%20Control%20Accommodation%20for%20Reliable%20Quadrotor%20UAV%20Flight&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **DOI：**[10.21203/rs.3.rs-12035730/v1](https://doi.org/10.21203/rs.3.rs-12035730/v1)
+- **摘要：**Abstract Reliable quadrotor operation under time-varying payload, wind, and actuator degradation requires control accommodation that accounts for future mission requirements. Although continuously applied compensation can improve reliability, it also introduces additional control effort in missions that may succeed without intervention. This motivates selective accommodation that preserves mission reliability while r…
+
+#### 18. [Towards Foundation Search Models for Routing Problems: A Constraint-Handling Perspective](https://arxiv.org/abs/2612.33022)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-20；收录月份 2026-12
+- **类别：**Neural Combinatorial Optimization 与神经搜索、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**neural combinatorial、combinatorial optimization、vehicle routing、routing problem
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Jiayuan Ding、Jieyi Bi、Yining Ma、Zhiguang Cao、Yue-Jiao Gong
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Towards%20Foundation%20Search%20Models%20for%20Routing%20Problems%3A%20A%20Constraint-Handling%20Perspective&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.33022)　[PDF](https://arxiv.org/pdf/2612.33022)
+- **摘要：**Recent advances toward foundation models for Vehicle Routing Problems (VRPs) predominantly focus on constructive methods, often overlooking the superior optimality of iterative search backed by decades of heuristic wisdom. While Learning-to-Search (L2S) offers a powerful alternative, its extension to multi-task routing is severely impeded by an inability to handle complex, heterogeneous constraints. To overcome this…
+
+#### 19. [Physics-Informed Neural Operator Surrogate for 3+1D Viscous Hydrodynamic Evolution of the Quark-Gluon Plasma](https://arxiv.org/abs/2612.33735)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-20；收录月份 2026-12
+- **类别：**PDE、Neural Operators、谱方法与最优控制
+- **主题锚点：**neural operator、fourier neural operator、partial differential equation、physics-informed neural
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Seungjun Lee、Björn Schenke、Chun Shen、Yeonju Go、Yihui Ren、Jin Huang、Maria Chamizo-Llatas
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=Physics-Informed%20Neural%20Operator%20Surrogate%20for%203%2B1D%20Viscous%20Hydrodynamic%20Evolution%20of%20the%20Quark-Gluon%20Plasma&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.33735)　[PDF](https://arxiv.org/pdf/2612.33735)
+- **摘要：**Simulations of the hydrodynamic evolution of the quark-gluon plasma (QGP) require solving computationally expensive partial differential equations. A single rapidity-dependent (3+1D) viscous event takes approximately ten CPU core-hours, and global analyses of heavy-ion data require of order $10^4$ events at each of hundreds of points in parameter space. Neural operators can learn such spatiotemporal dynamics, but neu…
+
+#### 20. [EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations](https://arxiv.org/abs/2612.33358)
+- **质量/状态：**预印本候选（尚未由正式 venue 验证）；arXiv/预印本（暂未检出正式出版记录）
+- **状态依据：**发现预印本记录；未从当前来源检出正式出版信息，这不等于确定未发表。
+- **日期：**发表 —；预印本首发 2026-12-20；收录月份 2026-12
+- **类别：**PDE、Neural Operators、谱方法与最优控制、交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）
+- **主题锚点：**operator learning、partial differential equation、PDE、physics-informed neural
+- **引用：**暂无数据（OpenAlex 未提供/未查询）
+- **venue：**—　**作者：**Davide Gallon、Philippe von Wurstemberger
+- **机构：**未提供/未识别
+- **元数据来源：**arXiv
+- **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=EQUIP%3A%20Towards%20a%20Diffusion%20Foundation%20Model%20for%20PDEs%20under%20Partial%20Observations&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **arXiv：**[摘要页](https://arxiv.org/abs/2612.33358)　[PDF](https://arxiv.org/pdf/2612.33358)
+- **摘要：**Diffusion models can solve partial differential equation (PDE) problems in which only partial observations are available, but they are typically trained for one fixed equation. We introduce EQUIP, a latent diffusion model which is trained on a whole class of PDEs and receives a symbolic representation of the equation as conditioning input. To the best of our knowledge, EQUIP is the first generative model for PDEs who…
