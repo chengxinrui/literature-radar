@@ -1,6 +1,6 @@
 # Awesome 文献雷达｜2026-06 至 2026-12
 
-更新日期：2026-12-25（Asia/Shanghai）。滚动窗口：最近 183 天。
+更新日期：2026-12-26（Asia/Shanghai）。滚动窗口：最近 183 天。
 共收录精选论文/预印本 1020 篇；其中正式 venue 精选 39 篇，预印本观察 981 篇。
 滚动窗口内另有 305 条已归档候选未命中主题锚点：仅保留在 `papers.json` 供审计，不进入精选页或 CSV。
 > 正式发表区仅显示 CCF-A 或配置中的跨领域强 venue；已知 CCF-B/C 和未进入白名单的正式 venue 不进入本 Markdown。预印本单列且不等于质量已验证。
@@ -41,6 +41,7 @@
 - **机构：**Zhejiang University (中国 (CN))
 - **元数据来源：**arXiv、OpenAlex
 - **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=CARGO%3A%20Capacity-Aligned%20Routing%20via%20Generated%20Orders%20for%20the%20k-Delivery%20Traveling%20Salesman%20Problem&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **DOI：**[10.48550/arxiv.2612.40635](https://doi.org/10.48550/arxiv.2612.40635)
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.40635)　[PDF](https://arxiv.org/pdf/2612.40635)
 - **摘要：**Bike-sharing rebalancing requires short routes that move bicycles from surplus to deficit stations without exceeding vehicle capacity. The k-delivery Traveling Salesman Problem (k-dTSP) models this task with interchangeable units. A capacity-K vehicle must serve every pickup or delivery event exactly once, keep its load between 0 and K throughout the tour, and minimize travel distance. Existing neural combinatorial o…
 
@@ -3890,6 +3891,7 @@
 - **机构：**未提供/未识别
 - **元数据来源：**OpenAlex、arXiv
 - **代码线索：**[在 GitHub 搜索项目名](https://github.com/search?q=GRAM%3A%20Geometric%20Relational%20Action%20Model%20for%20Robotic%20Manipulation&type=repositories)（搜索结果需自行核对，非已确认官方仓库）
+- **DOI：**[10.48550/arxiv.2612.40603](https://doi.org/10.48550/arxiv.2612.40603)
 - **arXiv：**[摘要页](https://arxiv.org/abs/2612.40603)　[PDF](https://arxiv.org/pdf/2612.40603)
 - **摘要：**Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial generalization, and these shortcuts continue to dominate even when additional geometric information is provided. To address this limitation, we pr…
 
@@ -5155,7 +5157,7 @@
 - **日期：**发表 2026-11-11；预印本首发 —；收录月份 2026-11
 - **类别：**PDE、Neural Operators、谱方法与最优控制
 - **主题锚点：**neural operator、operator learning、fourier neural operator
-- **引用：**4（约 2.8/月，OpenAlex）
+- **引用：**4（约 2.7/月，OpenAlex）
 - **venue：**Research Square　**作者：**Muhammad Abid、Omer San
 - **机构：**University of Tennessee at Knoxville (美国 (US))
 - **元数据来源：**OpenAlex

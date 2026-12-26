@@ -1290,7 +1290,7 @@
     "arxiv_id": "",
     "doi": "10.1145/3845814.3850089",
     "work_type": "conference-paper",
-    "citation_count": 8,
+    "citation_count": 9,
     "topics": [
       "交叉探索：计算机方法迁移（CV/NLP/Transformer × 动力学、规划、控制与优化）"
     ],
@@ -9755,7 +9755,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -9835,7 +9835,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -9918,7 +9918,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -9991,7 +9991,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10072,7 +10072,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10158,7 +10158,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10304,7 +10304,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10406,7 +10406,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10483,7 +10483,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10555,7 +10555,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10632,7 +10632,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10706,7 +10706,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10738,7 +10738,7 @@
     "preprint_date": "2026-12-24",
     "preprint_updated_date": "2026-12-24",
     "arxiv_id": "2612.40603",
-    "doi": "",
+    "doi": "10.48550/arxiv.2612.40603",
     "work_type": "preprint",
     "citation_count": 0,
     "topics": [
@@ -10779,7 +10779,8 @@
       "arXiv"
     ],
     "source_urls": [
-      "https://arxiv.org/abs/2612.40603"
+      "https://arxiv.org/abs/2612.40603",
+      "https://doi.org/10.48550/arxiv.2612.40603"
     ],
     "paper_url": "https://arxiv.org/abs/2612.40603",
     "open_access_url": "https://arxiv.org/pdf/2612.40603",
@@ -10799,10 +10800,18 @@
         "venue": "arXiv",
         "journal_ref": "",
         "doi": ""
+      },
+      {
+        "source": "OpenAlex",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "venue_type": "repository",
+        "date": "2026-12-24",
+        "doi": "10.48550/arxiv.2612.40603"
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10877,7 +10886,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10948,7 +10957,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -10990,7 +10999,7 @@
     "preprint_date": "2026-12-24",
     "preprint_updated_date": "2026-12-24",
     "arxiv_id": "2612.40635",
-    "doi": "",
+    "doi": "10.48550/arxiv.2612.40635",
     "work_type": "preprint",
     "citation_count": 0,
     "topics": [
@@ -11028,7 +11037,8 @@
       "OpenAlex"
     ],
     "source_urls": [
-      "https://arxiv.org/abs/2612.40635"
+      "https://arxiv.org/abs/2612.40635",
+      "https://doi.org/10.48550/arxiv.2612.40635"
     ],
     "paper_url": "https://arxiv.org/abs/2612.40635",
     "open_access_url": "https://arxiv.org/pdf/2612.40635",
@@ -11048,10 +11058,18 @@
         "venue_type": "repository",
         "date": "2026-12-24",
         "doi": ""
+      },
+      {
+        "source": "OpenAlex",
+        "work_type": "preprint",
+        "venue": "arXiv",
+        "venue_type": "repository",
+        "date": "2026-12-24",
+        "doi": "10.48550/arxiv.2612.40635"
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11124,7 +11142,7 @@
       }
     ],
     "first_seen": "2026-12-24",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11342,7 +11360,7 @@
       }
     ],
     "first_seen": "2026-12-24",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11487,7 +11505,7 @@
       }
     ],
     "first_seen": "2026-12-24",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11562,7 +11580,7 @@
       }
     ],
     "first_seen": "2026-12-24",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -11770,7 +11788,7 @@
       }
     ],
     "first_seen": "2026-12-25",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12238,7 +12256,7 @@
       }
     ],
     "first_seen": "2026-12-24",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12393,7 +12411,7 @@
       }
     ],
     "first_seen": "2026-12-24",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12849,7 +12867,7 @@
       }
     ],
     "first_seen": "2026-12-24",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -12923,7 +12941,7 @@
       }
     ],
     "first_seen": "2026-12-24",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -16043,7 +16061,7 @@
       }
     ],
     "first_seen": "2026-12-22",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -22569,7 +22587,7 @@
       }
     ],
     "first_seen": "2026-12-16",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -24433,7 +24451,7 @@
       }
     ],
     "first_seen": "2026-12-16",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -50216,7 +50234,7 @@
       }
     ],
     "first_seen": "2026-11-30",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -56950,7 +56968,7 @@
       }
     ],
     "first_seen": "2026-11-21",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -64069,7 +64087,7 @@
       }
     ],
     "first_seen": "2026-11-17",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -73339,7 +73357,7 @@
       }
     ],
     "first_seen": "2026-11-10",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -74956,7 +74974,7 @@
       }
     ],
     "first_seen": "2026-11-10",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -93811,7 +93829,7 @@
       }
     ],
     "first_seen": "2026-11-03",
-    "last_status_checked": "2026-12-25",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -101947,7 +101965,7 @@
       }
     ],
     "first_seen": "2026-10-27",
-    "last_status_checked": "2026-11-26",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -102027,7 +102045,7 @@
       }
     ],
     "first_seen": "2026-10-27",
-    "last_status_checked": "2026-11-26",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -103454,7 +103472,7 @@
       }
     ],
     "first_seen": "2026-10-27",
-    "last_status_checked": "2026-11-26",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -103539,7 +103557,7 @@
       }
     ],
     "first_seen": "2026-10-27",
-    "last_status_checked": "2026-11-26",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -103717,7 +103735,7 @@
       }
     ],
     "first_seen": "2026-10-27",
-    "last_status_checked": "2026-11-26",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -103746,7 +103764,7 @@
     "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
     "publication_date": "",
     "preprint_date": "2026-10-25",
-    "preprint_updated_date": "2026-11-17",
+    "preprint_updated_date": "2026-11-29",
     "arxiv_id": "2610.34593",
     "doi": "",
     "work_type": "preprint",
@@ -103792,7 +103810,7 @@
       }
     ],
     "first_seen": "2026-10-27",
-    "last_status_checked": "2026-11-26",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -104149,7 +104167,7 @@
       }
     ],
     "first_seen": "2026-10-27",
-    "last_status_checked": "2026-11-26",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -104546,7 +104564,7 @@
       }
     ],
     "first_seen": "2026-10-27",
-    "last_status_checked": "2026-11-26",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -106462,7 +106480,7 @@
       }
     ],
     "first_seen": "2026-10-26",
-    "last_status_checked": "2026-11-26",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -106972,7 +106990,7 @@
       }
     ],
     "first_seen": "2026-10-26",
-    "last_status_checked": "2026-11-26",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -107852,7 +107870,7 @@
       }
     ],
     "first_seen": "2026-10-26",
-    "last_status_checked": "2026-11-26",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -108360,7 +108378,7 @@
       }
     ],
     "first_seen": "2026-10-26",
-    "last_status_checked": "2026-11-26",
+    "last_status_checked": "2026-12-26",
     "reading_status": "未读",
     "my_notes": ""
   },
@@ -154194,6 +154212,126 @@
     "relevance_exclusion_reasons": [
       "标题/摘要未命中当前主题锚点"
     ]
+  },
+  {
+    "uid": "doi:10.1109/cvci71535.2026.11839750",
+    "title": "Receding-Horizon Diffusion Planner With Action-Conditioned World Models",
+    "abstract": "",
+    "authors": [
+      "Xiran Ni",
+      "Zhaosinuo Zhang",
+      "Yujin Wang",
+      "Jinlong Hong",
+      "Hongqing Chu",
+      "Bingzhao Gao"
+    ],
+    "institutions": [
+      {
+        "name": "College of Automotive and Energy Engineering, Tongji University",
+        "country_code": "",
+        "sources": [
+          "Crossref"
+        ]
+      }
+    ],
+    "affiliations": [
+      {
+        "author": "Xiran Ni",
+        "institution": "College of Automotive and Energy Engineering, Tongji University",
+        "country_code": "",
+        "source": "Crossref"
+      },
+      {
+        "author": "Zhaosinuo Zhang",
+        "institution": "College of Automotive and Energy Engineering, Tongji University",
+        "country_code": "",
+        "source": "Crossref"
+      },
+      {
+        "author": "Yujin Wang",
+        "institution": "College of Automotive and Energy Engineering, Tongji University",
+        "country_code": "",
+        "source": "Crossref"
+      },
+      {
+        "author": "Jinlong Hong",
+        "institution": "College of Automotive and Energy Engineering, Tongji University",
+        "country_code": "",
+        "source": "Crossref"
+      },
+      {
+        "author": "Hongqing Chu",
+        "institution": "College of Automotive and Energy Engineering, Tongji University",
+        "country_code": "",
+        "source": "Crossref"
+      },
+      {
+        "author": "Bingzhao Gao",
+        "institution": "College of Automotive and Energy Engineering, Tongji University",
+        "country_code": "",
+        "source": "Crossref"
+      }
+    ],
+    "institution_countries": [],
+    "home_scope": "未知",
+    "venue": "2026 10th CAA International Conference on Vehicular Control and Intelligence (CVCI)",
+    "publication_status": "已发表/有期刊或会议记录（建议核验）",
+    "status_evidence": [
+      "Crossref：proceedings-article；2026 10th CAA International Conference on Vehicular Control and Intelligence (CVCI)；日期 2026-10-01"
+    ],
+    "peer_review_status": "需人工核验；数据库出版记录不等同于审稿结论",
+    "publication_date": "2026-10-01",
+    "preprint_date": "",
+    "preprint_updated_date": "",
+    "arxiv_id": "",
+    "doi": "10.1109/cvci71535.2026.11839750",
+    "work_type": "proceedings-article",
+    "citation_count": null,
+    "topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "search_topics": [
+      "World Models 与连续时间/潜变量动力学"
+    ],
+    "relevance_status": "in_scope",
+    "relevance_anchors": [
+      "world model",
+      "world models",
+      "action-conditioned"
+    ],
+    "relevance_exclusion_reasons": [],
+    "categories": [],
+    "topic_matches": [
+      {
+        "topic": "World Models 与连续时间/潜变量动力学",
+        "role": "core",
+        "weight": 1.0,
+        "query_term": "action-conditioned world model"
+      }
+    ],
+    "source_names": [
+      "Crossref"
+    ],
+    "source_urls": [
+      "https://doi.org/10.1109/cvci71535.2026.11839750"
+    ],
+    "paper_url": "https://doi.org/10.1109/cvci71535.2026.11839750",
+    "open_access_url": "",
+    "is_open_access": null,
+    "status_signals": [
+      {
+        "source": "Crossref",
+        "work_type": "proceedings-article",
+        "venue": "2026 10th CAA International Conference on Vehicular Control and Intelligence (CVCI)",
+        "venue_type": "",
+        "date": "2026-10-01",
+        "doi": "10.1109/cvci71535.2026.11839750"
+      }
+    ],
+    "first_seen": "2026-12-26",
+    "last_status_checked": "",
+    "reading_status": "未读",
+    "my_notes": ""
   },
   {
     "uid": "doi:10.1016/j.camwa.2026.07.011",
